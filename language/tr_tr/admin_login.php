@@ -13,6 +13,7 @@ $lang['AdminLogin.!error.captcha.invalid'] = 'Girilen captcha geçersiz. Lütfen
 $lang['AdminLogin.!error.step_up_expired'] = 'Yükselme oturumunun süresi dolmuştur.';
 $lang['AdminLogin.!error.unknown_user'] = 'Bu kullanıcı adı tanınmıyor veya şifre sıfırlanamıyor.';
 $lang['AdminLogin.!info.otp'] = 'Bu kullanıcı için İki Faktörlü Kimlik Doğrulama gereklidir. Lütfen OTP\'nizi (Tek Kullanımlık Şifre) aşağıya girin.';
+$lang['AdminLogin.!info.otp_email'] = 'Yeni bir IP adresinden oturum açma girişi tespit edildi. Lütfen e-posta adresinize gönderilen doğrulama kodunu aşağıya girin.';
 $lang['AdminLogin.!info.reset_password'] = 'Kullanıcı adınızı aşağıya girin, yeni bir şifre belirleyebilmeniz için size zamana duyarlı bir bağlantı e-posta ile gönderilecektir.';
 $lang['AdminLogin.!info.step_up'] = 'Devam edebilmek için aşağıya şifrenizi girerek erişiminizi tekrar doğrulamanız gerekmektedir.';
 $lang['AdminLogin.!info.step_up_otp'] = 'Devam edebilmek için aşağıya OTP\'nizi (Tek Kullanımlık Şifre) girerek erişiminizi tekrar doğrulamanız gerekmektedir.';

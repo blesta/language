@@ -251,6 +251,7 @@ $lang['Internetbs.tab_whois.section_Admin'] = 'Διαχειριστής';
 $lang['Internetbs.tab_whois.section_Billing'] = 'Τιμολόγηση';
 $lang['Internetbs.tab_whois.section_Registrant'] = 'Καταχωρητής';
 $lang['Internetbs.tab_whois.section_Technical'] = 'Τεχνικό';
+$lang['Internetbs.transfer.Domain'] = 'Τομέας';
 $lang['Internetbs.transfer.transferAuthInfo'] = 'Κωδικός EPP';
 $lang['Internetbs.whois.Admin_City'] = 'Πόλη';
 $lang['Internetbs.whois.Admin_CountryCode'] = 'Κωδικός χώρας';

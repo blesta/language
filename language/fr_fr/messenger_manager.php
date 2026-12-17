@@ -13,5 +13,6 @@ $lang['MessengerManager.!error.company_id.valid'] = 'L\'identifiant de l\'entrep
 $lang['MessengerManager.!error.dir.valid'] = 'Le répertoire n\'est pas valide.';
 $lang['MessengerManager.!error.messenger.missing'] = 'Aucun messager n\'est configuré pour le type donné.';
 $lang['MessengerManager.!error.name.valid'] = 'Le nom n\'est pas valide.';
+$lang['MessengerManager.!error.upgrade.exception'] = 'La messagerie « %1$s » n\'a pas pu être mise à jour pour l\'entreprise n°%2$s: %3$s';
 $lang['MessengerManager.!error.version.valid'] = 'La version n\'est pas valide.';
 

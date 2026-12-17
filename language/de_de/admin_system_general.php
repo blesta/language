@@ -11,8 +11,13 @@
 
 $lang['AdminSystemGeneral.!error.cache_dir'] = 'Das Cache-Verzeichnis muss ein bestehendes beschreibbares Verzeichnis sein.';
 $lang['AdminSystemGeneral.!error.cache_dir_marker'] = 'Die Änderung des Cache-Verzeichnisses kann nicht durchgeführt werden, da die Markierungsdatei unter config/cache.dir.php nicht geschrieben oder entfernt werden kann. Erteilen Sie Schreibrechte für das config-Verzeichnis (und für die Markierungsdatei, falls sie existiert) und versuchen Sie es erneut.';
+$lang['AdminSystemGeneral.!error.dir_not_canonical'] = 'Die Webverzeichnisse „upload“, „temp“, „log“, „cache“ und „root“ müssen absolute Pfade sein und dürfen keine „.“- oder „..“-Segmente enthalten.';
 $lang['AdminSystemGeneral.!error.geoip_mbstring_required'] = 'Die mbstring-Erweiterung ist für diese Funktion erforderlich.';
-$lang['AdminSystemGeneral.!error.upload_dir'] = 'Das Upload-Verzeichnis muss vorhanden sein und sich außerhalb des Web-Root-Verzeichnisses befinden.';
+$lang['AdminSystemGeneral.!error.log_dir'] = 'Das Protokollverzeichnis muss sich außerhalb des Dokumentenstamms des Webservers und des Blesta-Installationsverzeichnisses befinden.';
+$lang['AdminSystemGeneral.!error.root_web_dir'] = 'Das Stammverzeichnis des Webservers muss das Dokumentenstammverzeichnis des Webservers sein, das diese Installation enthält.';
+$lang['AdminSystemGeneral.!error.root_web_dir_contains_dirs'] = 'Die Verzeichnisse „upload“, „temp“ und „log“ müssen sich außerhalb des Web-Stammverzeichnisses befinden.';
+$lang['AdminSystemGeneral.!error.temp_dir'] = 'Das temporäre Verzeichnis muss sich außerhalb des Dokumentenstamms des Webservers und des Blesta-Installationsverzeichnisses befinden.';
+$lang['AdminSystemGeneral.!error.upload_dir'] = 'Das Upload-Verzeichnis muss vorhanden sein und sich außerhalb des Dokumentenstamms des Webservers sowie des Blesta-Installationsverzeichnisses befinden.';
 $lang['AdminSystemGeneral.!notice.text_open_basedir_description'] = 'PHP open_basedir ist aktiviert. Der Dateizugriff ist beschränkt auf: %1$s. Auf Verzeichnisse außerhalb dieser Pfade kann nicht zugegriffen werden.';
 $lang['AdminSystemGeneral.!paymenttypes.is_lang'] = 'Markieren Sie dieses Feld nur, wenn Sie eine Sprachdefinition für diese Zahlungsart in der benutzerdefinierten Sprachdatei hinzugefügt haben.';
 $lang['AdminSystemGeneral.!paymenttypes.type'] = 'Bei der Einstellung "Soll" werden Transaktionen mit dieser Zahlungsart als einkommensabhängig betrachtet, während "Haben" nicht einkommensabhängig ist.';

@@ -11,6 +11,7 @@
 
 $lang['Orders.!success.order_canceled'] = 'L\'ordine è stato annullato con successo.';
 $lang['Orders.index.boxtitle_orders'] = 'Storia dell\'ordine';
+$lang['Orders.index.confirm_cancel'] = 'Sei sicuro di voler annullare questo ordine?';
 $lang['Orders.index.heading_date_ordered'] = 'Data dell\'ordine';
 $lang['Orders.index.heading_invoice_number'] = 'Fattura #';
 $lang['Orders.index.heading_options'] = 'Azioni';
@@ -21,7 +22,7 @@ $lang['Orders.index.heading_total'] = 'Totale';
 $lang['Orders.index.no_results'] = 'Non avete ordini.';
 $lang['Orders.index.option_cancel'] = 'Annullamento';
 $lang['Orders.index.option_view'] = 'Vista';
-$lang['Orders.view.boxtitle_view_order'] = 'Visualizza l\'ordine';
+$lang['Orders.view.boxtitle_view_order'] = 'Numero d\'ordine #%1$s';
 $lang['Orders.view.field_back_order_history'] = 'Torna alla cronologia degli ordini';
 $lang['Orders.view.heading_amount'] = 'Importo';
 $lang['Orders.view.heading_applied'] = 'Applicato';
@@ -46,5 +47,6 @@ $lang['Orders.view.no_services'] = 'Non ci sono servizi associati a questo ordin
 $lang['Orders.view.no_transactions'] = 'Non ci sono transazioni associate a questo ordine.';
 $lang['Orders.view.option_manage'] = 'Gestire';
 $lang['Orders.view.option_view'] = 'Vista';
+$lang['Orders.view.page_title'] = 'Numero d\'ordine #%1$s';
 $lang['Orders.view.recurring_term'] = '%1$s %2$s @ %3$s';
 

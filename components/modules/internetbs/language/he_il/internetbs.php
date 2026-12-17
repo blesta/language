@@ -251,6 +251,7 @@ $lang['Internetbs.tab_whois.section_Admin'] = 'מנהל';
 $lang['Internetbs.tab_whois.section_Billing'] = 'חיוב';
 $lang['Internetbs.tab_whois.section_Registrant'] = 'הנרשם';
 $lang['Internetbs.tab_whois.section_Technical'] = 'טכני';
+$lang['Internetbs.transfer.Domain'] = 'דומיין';
 $lang['Internetbs.transfer.transferAuthInfo'] = 'קוד EPP';
 $lang['Internetbs.whois.Admin_City'] = 'עיר';
 $lang['Internetbs.whois.Admin_CountryCode'] = 'קוד המדינה';

@@ -11,6 +11,7 @@
 
 $lang['Orders.!success.order_canceled'] = 'De bestelling is met succes geannuleerd.';
 $lang['Orders.index.boxtitle_orders'] = 'Bestelgeschiedenis';
+$lang['Orders.index.confirm_cancel'] = 'Weet u zeker dat u deze bestelling wilt annuleren?';
 $lang['Orders.index.heading_date_ordered'] = 'Datum besteld';
 $lang['Orders.index.heading_invoice_number'] = 'Factuur #';
 $lang['Orders.index.heading_options'] = 'Acties';
@@ -21,7 +22,7 @@ $lang['Orders.index.heading_total'] = 'Totaal';
 $lang['Orders.index.no_results'] = 'Je hebt geen bestellingen.';
 $lang['Orders.index.option_cancel'] = 'Annuleren';
 $lang['Orders.index.option_view'] = 'Bekijk';
-$lang['Orders.view.boxtitle_view_order'] = 'Bestelling bekijken';
+$lang['Orders.view.boxtitle_view_order'] = 'Bestelnummer #%1$s';
 $lang['Orders.view.field_back_order_history'] = 'Terug naar bestelgeschiedenis';
 $lang['Orders.view.heading_amount'] = 'Bedrag';
 $lang['Orders.view.heading_applied'] = 'Toegepast';
@@ -46,5 +47,6 @@ $lang['Orders.view.no_services'] = 'Er zijn geen diensten verbonden aan deze bes
 $lang['Orders.view.no_transactions'] = 'Er zijn geen transacties gekoppeld aan deze bestelling.';
 $lang['Orders.view.option_manage'] = 'Beheer';
 $lang['Orders.view.option_view'] = 'Bekijk';
+$lang['Orders.view.page_title'] = 'Bestelnummer #%1$s';
 $lang['Orders.view.recurring_term'] = '%1$s %2$s @ %3$s';
 

@@ -47,6 +47,7 @@ $lang['Services.!error.prorate.format'] = 'O valor a ratear deve ser definido co
 $lang['Services.!error.qty.available'] = 'Limite de quantidade atingido. Se possível, selecionar uma quantidade inferior.';
 $lang['Services.!error.qty.format'] = 'A quantidade deve ser um número.';
 $lang['Services.!error.qty.length'] = 'O comprimento da quantidade não pode exceder 10 caracteres.';
+$lang['Services.!error.qty.min'] = 'A quantidade tem de ser, pelo menos, 1.';
 $lang['Services.!error.service_id.exists'] = 'ID de serviço inválido.';
 $lang['Services.!error.service_id.has_children'] = 'Este serviço não pode ser eliminado porque tem serviços infantis. Cancele ou elimine estes serviços e tente novamente.';
 $lang['Services.!error.status.format'] = 'Estado inválido.';

@@ -11,4 +11,5 @@
 
 $lang['ClientMaintenance.index.maintenance_heading'] = 'Režim údržby';
 $lang['ClientMaintenance.index.page_title'] = 'Údržba';
+$lang['ClientMaintenance.index.refresh'] = 'Obnovit stránku';
 

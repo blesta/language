@@ -15,5 +15,6 @@ $lang['GatewayManager.!error.currencies.not_default'] = 'שער תשלום זה 
 $lang['GatewayManager.!error.currencies[].exists'] = 'שער תשלום זה אינו מקבל לפחות מטבע אחד.';
 $lang['GatewayManager.!error.currencies[].in_use'] = 'נכון לעכשיו, לפחות מטבע אחד נמצא בשימוש על ידי שער תשלום אחר.';
 $lang['GatewayManager.!error.name.valid'] = 'השם אינו חוקי.';
+$lang['GatewayManager.!error.upgrade.exception'] = 'לא ניתן היה לשדרג את השער של %1$s עבור החברה מס\'%2$s: %3$s';
 $lang['GatewayManager.!error.version.valid'] = 'הגרסה אינה חוקית.';
 

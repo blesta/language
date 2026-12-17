@@ -15,5 +15,6 @@ $lang['GatewayManager.!error.currencies.not_default'] = 'Этот шлюз ис�
 $lang['GatewayManager.!error.currencies[].exists'] = 'По крайней мере одна валюта не принимается этим шлюзом.';
 $lang['GatewayManager.!error.currencies[].in_use'] = 'По крайней мере, одна валюта в настоящее время используется другим шлюзом.';
 $lang['GatewayManager.!error.name.valid'] = 'Имя недействительно.';
+$lang['GatewayManager.!error.upgrade.exception'] = 'Не удалось обновить шлюз %1$s для компании №%2$s: %3$s';
 $lang['GatewayManager.!error.version.valid'] = 'Версия недействительна.';
 

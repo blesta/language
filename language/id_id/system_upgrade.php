@@ -10,6 +10,7 @@
  */
 
 $lang['SystemUpgrade.!error.backup_db_failed'] = 'Pencadangan basis data gagal. Peningkatan tidak dapat dilanjutkan tanpa cadangan yang dapat diandalkan.';
+$lang['SystemUpgrade.!error.backup_dir_unsafe'] = 'Direktori cadangan %1$s tidak aman untuk digunakan: direktori tersebut harus dimiliki oleh pengguna server web agar dapat diatur menjadi privat (mode 0700).';
 $lang['SystemUpgrade.!error.backup_files_failed'] = 'Pencadangan file gagal. Peningkatan tidak dapat dilanjutkan tanpa cadangan yang dapat diandalkan.';
 $lang['SystemUpgrade.!error.download_failed'] = 'Gagal mengunduh file rilis.';
 $lang['SystemUpgrade.!error.environment_fail'] = 'Satu atau beberapa pemeriksaan lingkungan gagal. Selesaikan masalah sebelum melakukan upgrade.';
@@ -24,6 +25,7 @@ $lang['SystemUpgrade.!error.signature_missing'] = 'Rilis ini tidak menyertakan t
 $lang['SystemUpgrade.!error.upgrade_locked'] = 'Peningkatan sedang berlangsung (dimulai oleh ID staf %1$s di %2$s).';
 $lang['SystemUpgrade.!error.upgrader_crashed'] = 'Proses peningkatan tampaknya berhenti secara tidak terduga. Periksa jalur pencadangan di bawah ini untuk pemulihan.';
 $lang['SystemUpgrade.!error.upgrader_failed'] = 'Gagal mempersiapkan atau meluncurkan proses peningkatan.';
+$lang['SystemUpgrade.!error.workdir_failed'] = 'Gagal membuat direktori kerja pribadi untuk proses peningkatan versi. Pastikan pengaturan direktori sementara mengarah ke lokasi yang dapat ditulis, dan pastikan tidak ada proses peningkatan versi lain yang sedang berjalan pada saat yang sama.';
 $lang['SystemUpgrade.environment.config_fail'] = 'Konfigurasi: blesta.php tidak dapat ditulis.';
 $lang['SystemUpgrade.environment.config_pass'] = 'Konfigurasi: blesta.php dapat ditulis.';
 $lang['SystemUpgrade.environment.disk_pass'] = 'Ruang disk: %1$s tersedia.';
@@ -32,10 +34,12 @@ $lang['SystemUpgrade.environment.exec_fail'] = 'Akses shell: fungsi exec() dinon
 $lang['SystemUpgrade.environment.exec_pass'] = 'Akses shell: fungsi exec() tersedia.';
 $lang['SystemUpgrade.environment.mysqldump_fail'] = 'Pencadangan basis data: perintah mysqldump tidak tersedia. Silakan instal alat bantu mysql-client.';
 $lang['SystemUpgrade.environment.mysqldump_pass'] = 'Pencadangan basis data: perintah mysqldump tersedia.';
-$lang['SystemUpgrade.environment.os_fail'] = 'Peningkatan mandiri hanya didukung pada lingkungan Linux.';
-$lang['SystemUpgrade.environment.os_pass'] = 'Sistem operasi: Linux terdeteksi.';
+$lang['SystemUpgrade.environment.os_fail'] = 'Pembaruan mandiri hanya didukung di lingkungan Linux dan macOS.';
+$lang['SystemUpgrade.environment.os_pass'] = 'Sistem operasi: lingkungan yang didukung telah terdeteksi.';
 $lang['SystemUpgrade.environment.ownership_fail'] = 'Kepemilikan berkas: %1$s direktori utama tidak dimiliki oleh pengguna server web.';
 $lang['SystemUpgrade.environment.ownership_pass'] = 'Kepemilikan file: Semua direktori utama dimiliki oleh pengguna server web.';
+$lang['SystemUpgrade.environment.posix_fail'] = 'Pemeriksaan kepemilikan berkas: Ekstensi PHP POSIX tidak tersedia. Ekstensi ini diperlukan untuk memverifikasi kepemilikan berkas pembaruan.';
+$lang['SystemUpgrade.environment.posix_pass'] = 'Pemeriksaan kepemilikan berkas: Ekstensi PHP POSIX tersedia.';
 $lang['SystemUpgrade.environment.rsync_fail'] = 'Sinkronisasi file: perintah rsync tidak tersedia. Silakan instal rsync.';
 $lang['SystemUpgrade.environment.rsync_pass'] = 'Sinkronisasi file: perintah rsync tersedia.';
 $lang['SystemUpgrade.environment.setsid_pass'] = 'Pelepasan proses: perintah setsid tersedia.';

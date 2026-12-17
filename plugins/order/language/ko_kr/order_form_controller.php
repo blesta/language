@@ -10,4 +10,5 @@
  */
 
 $lang['OrderFormController.!notice.items_removed'] = '패키지 제한으로 인해 일부 품목이 장바구니에서 삭제되었습니다.';
+$lang['OrderFormController.domain_group.name'] = '도메인';
 

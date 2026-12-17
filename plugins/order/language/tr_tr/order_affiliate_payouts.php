@@ -18,6 +18,7 @@ $lang['OrderAffiliatePayouts.!error.payout_id.exists'] = 'Geçersiz ödeme kimli
 $lang['OrderAffiliatePayouts.!error.requested_amount.format'] = 'Talep edilen miktar bir sayı olmalıdır.';
 $lang['OrderAffiliatePayouts.!error.requested_amount.valid'] = 'Talep edilen tutar ödeme limitlerinin dışındadır.';
 $lang['OrderAffiliatePayouts.!error.requested_currency.length'] = 'Talep edilen para birimi kodu 3 karakter uzunluğunda olmalıdır.';
+$lang['OrderAffiliatePayouts.!error.requested_currency.valid'] = 'İstenen para birimi, para çekme işlemleri için kullanılamamaktadır.';
 $lang['OrderAffiliatePayouts.!error.status.valid'] = 'Lütfen geçerli bir ödeme durumu seçin.';
 $lang['OrderAffiliatePayouts.bell.payout_requested.message'] = '%1$s bir ödeme talep etti %2$s';
 $lang['OrderAffiliatePayouts.bell.payout_requested.title'] = 'Talep Edilen Ödeme';

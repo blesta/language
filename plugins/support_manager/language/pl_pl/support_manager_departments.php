@@ -11,6 +11,7 @@
 
 $lang['SupportManagerDepartments.!error.attachment_types.length'] = 'Lista typów załączników nie może przekraczać 255 znaków.';
 $lang['SupportManagerDepartments.!error.auto_delete.format'] = 'To, czy dane pola mają być automatycznie usuwane po zamknięciu zgłoszenia, musi być ustawione na 0 lub 1.';
+$lang['SupportManagerDepartments.!error.box_name.exists'] = 'Folder skrzynki pocztowej „%1$s ” nie istnieje.';
 $lang['SupportManagerDepartments.!error.client_add.format'] = 'Zezwolenie klientowi na dodawanie musi być ustawione na 0 lub 1.';
 $lang['SupportManagerDepartments.!error.clients_only.format'] = 'Zezwolenie klientom na otwieranie zgłoszeń lub odpowiadanie na nie musi być ustawione na 0 lub 1.';
 $lang['SupportManagerDepartments.!error.close_ticket_interval.format'] = 'Wybierz prawidłowy interwał zamknięcia biletu.';

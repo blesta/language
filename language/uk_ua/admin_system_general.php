@@ -11,8 +11,13 @@
 
 $lang['AdminSystemGeneral.!error.cache_dir'] = 'Каталог кешу має бути доступним для запису.';
 $lang['AdminSystemGeneral.!error.cache_dir_marker'] = 'Зміна каталогу кешу не може бути застосована, оскільки файл маркера за адресою config/cache.dir.php не може бути записаний або видалений. Надайте дозвіл на запис до каталогу config (і до файлу маркера, якщо він існує) і спробуйте ще раз.';
+$lang['AdminSystemGeneral.!error.dir_not_canonical'] = 'Веб-каталоги upload, temp, log, cache та root повинні бути вказані як абсолютні шляхи і не повинні містити сегментів «.» або «..».';
 $lang['AdminSystemGeneral.!error.geoip_mbstring_required'] = 'Для цієї функції потрібне розширення mbstring.';
-$lang['AdminSystemGeneral.!error.upload_dir'] = 'Каталог для завантаження повинен існувати і знаходитися поза кореневим каталогом веб-сторінки.';
+$lang['AdminSystemGeneral.!error.log_dir'] = 'Каталог журналів повинен знаходитися поза кореневим каталогом веб-сервера та каталогом інсталяції Blesta.';
+$lang['AdminSystemGeneral.!error.root_web_dir'] = 'Кореневий веб-каталог повинен бути кореневим каталогом веб-сервера, що містить цю інсталяцію.';
+$lang['AdminSystemGeneral.!error.root_web_dir_contains_dirs'] = 'Каталоги «upload», «temp» та «log» повинні знаходитися поза кореневим веб-каталогом.';
+$lang['AdminSystemGeneral.!error.temp_dir'] = 'Тимчасовий каталог повинен знаходитися поза кореневим каталогом веб-сервера та каталогом інсталяції Blesta.';
+$lang['AdminSystemGeneral.!error.upload_dir'] = 'Каталог для завантаження файлів повинен існувати та знаходитися поза кореневим каталогом веб-сервера та каталогом інсталяції Blesta.';
 $lang['AdminSystemGeneral.!notice.text_open_basedir_description'] = 'PHP open_basedir увімкнено. Доступ до файлів обмежено до: %1$s. Доступ до каталогів поза цими шляхами неможливий.';
 $lang['AdminSystemGeneral.!paymenttypes.is_lang'] = 'Установіть цей прапорець лише в тому випадку, якщо ви додали визначення мови для цього типу платежу в користувацькому мовному файлі.';
 $lang['AdminSystemGeneral.!paymenttypes.type'] = 'Якщо встановлено на дебет, транзакції з використанням цього типу платежу вважаються дохідними, тоді як кредитні транзакції не є дохідними.';

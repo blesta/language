@@ -10,6 +10,7 @@
  */
 
 $lang['ClientMain.index.any'] = 'Elke';
+$lang['ClientMain.index.boxtitle_recent_tickets'] = 'Recente supporttickets';
 $lang['ClientMain.index.boxtitle_tickets'] = 'Tickets';
 $lang['ClientMain.index.category_closed'] = 'Gesloten';
 $lang['ClientMain.index.category_open'] = 'Open';
@@ -32,5 +33,6 @@ $lang['ClientMain.index.minutes'] = '%1$s minuten';
 $lang['ClientMain.index.no_results'] = 'Er zijn momenteel geen tickets met deze status.';
 $lang['ClientMain.index.option_close'] = 'Sluit';
 $lang['ClientMain.index.option_reply'] = 'Antwoord';
+$lang['ClientMain.index.option_view'] = 'Bekijken';
 $lang['ClientMain.index.page_title'] = 'Ondersteuning > Tickets';
 

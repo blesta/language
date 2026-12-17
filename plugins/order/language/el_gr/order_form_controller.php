@@ -10,4 +10,5 @@
  */
 
 $lang['OrderFormController.!notice.items_removed'] = 'Ορισμένα προϊόντα έχουν αφαιρεθεί από το καλάθι σας λόγω περιορισμών συσκευασίας';
+$lang['OrderFormController.domain_group.name'] = 'Διαδικτυακοί τομείς';
 

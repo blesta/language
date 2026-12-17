@@ -11,6 +11,7 @@
 
 $lang['Orders.!success.order_canceled'] = 'Η παραγγελία ακυρώθηκε επιτυχώς.';
 $lang['Orders.index.boxtitle_orders'] = 'Ιστορικό παραγγελιών';
+$lang['Orders.index.confirm_cancel'] = 'Είστε σίγουροι ότι θέλετε να ακυρώσετε αυτή την παραγγελία;';
 $lang['Orders.index.heading_date_ordered'] = 'Ημερομηνία παραγγελίας';
 $lang['Orders.index.heading_invoice_number'] = 'Τιμολόγιο #';
 $lang['Orders.index.heading_options'] = 'Δράσεις';
@@ -21,7 +22,7 @@ $lang['Orders.index.heading_total'] = 'Σύνολο';
 $lang['Orders.index.no_results'] = 'Δεν έχετε καμία παραγγελία.';
 $lang['Orders.index.option_cancel'] = 'Ακύρωση';
 $lang['Orders.index.option_view'] = 'Προβολή';
-$lang['Orders.view.boxtitle_view_order'] = 'Προβολή παραγγελίας';
+$lang['Orders.view.boxtitle_view_order'] = 'Αριθμός παραγγελίας #%1$s';
 $lang['Orders.view.field_back_order_history'] = 'Πίσω στο Ιστορικό παραγγελιών';
 $lang['Orders.view.heading_amount'] = 'Ποσό';
 $lang['Orders.view.heading_applied'] = 'Εφαρμοσμένο';
@@ -46,5 +47,6 @@ $lang['Orders.view.no_services'] = 'Δεν υπάρχουν υπηρεσίες �
 $lang['Orders.view.no_transactions'] = 'Δεν υπάρχουν συναλλαγές που σχετίζονται με αυτή την παραγγελία.';
 $lang['Orders.view.option_manage'] = 'Διαχείριση';
 $lang['Orders.view.option_view'] = 'Προβολή';
+$lang['Orders.view.page_title'] = 'Αριθμός παραγγελίας #%1$s';
 $lang['Orders.view.recurring_term'] = '%1$s %2$s @ %3$s';
 

@@ -30,6 +30,7 @@ $lang['Transactions.!error.name.length'] = 'Το μήκος του ονόματ�
 $lang['Transactions.!error.parent_transaction_id.length'] = 'Το μήκος του Parent Transaction ID δεν μπορεί να υπερβαίνει τους 128 χαρακτήρες.';
 $lang['Transactions.!error.reference_id.length'] = 'Το μήκος του αναγνωριστικού αναφοράς δεν μπορεί να υπερβαίνει τους 128 χαρακτήρες.';
 $lang['Transactions.!error.status.format'] = 'Μη έγκυρη κατάσταση συναλλαγής.';
+$lang['Transactions.!error.transaction_id.client_matches'] = 'Τα ποσά των τιμολογίων δεν ήταν δυνατό να καταχωρηθούν, καθώς ένα ή περισσότερα τιμολόγια δεν ανήκουν στον πελάτη της συναλλαγής.';
 $lang['Transactions.!error.transaction_id.currency_matches'] = 'Τα ποσά του τιμολογίου δεν ήταν δυνατόν να εφαρμοστούν επειδή δεν αντιστοιχούν στο νόμισμα της συναλλαγής.';
 $lang['Transactions.!error.transaction_id.exists'] = 'Μη έγκυρο αναγνωριστικό συναλλαγής.';
 $lang['Transactions.!error.transaction_id.length'] = 'Το μήκος του αναγνωριστικού συναλλαγής δεν μπορεί να υπερβαίνει τους 128 χαρακτήρες.';

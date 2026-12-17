@@ -62,6 +62,7 @@ $lang['AdminCompanyPlugins.settings.event.clients.delete'] = 'Denna händelse ut
 $lang['AdminCompanyPlugins.settings.event.clients.deletenote'] = 'Denna händelse utlöses när en kundanteckning raderas.';
 $lang['AdminCompanyPlugins.settings.event.clients.edit'] = 'Denna händelse utlöses när en klient uppdateras.';
 $lang['AdminCompanyPlugins.settings.event.clients.editnote'] = 'Denna händelse utlöses när en kundanteckning uppdateras.';
+$lang['AdminCompanyPlugins.settings.event.clientsearch.getresults'] = 'Denna händelse utlöses när en kund gör en sökning i kundportalen.';
 $lang['AdminCompanyPlugins.settings.event.companies.add'] = 'Denna händelse utlöses när ett företag skapas.';
 $lang['AdminCompanyPlugins.settings.event.companies.delete'] = 'Denna händelse utlöses när ett företag raderas.';
 $lang['AdminCompanyPlugins.settings.event.companies.edit'] = 'Denna händelse utlöses när ett företag uppdateras.';

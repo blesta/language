@@ -11,8 +11,13 @@
 
 $lang['AdminSystemGeneral.!error.cache_dir'] = 'Каталог кэша должен быть существующим каталогом, доступным для записи.';
 $lang['AdminSystemGeneral.!error.cache_dir_marker'] = 'Изменение каталога кэша не может быть применено, потому что файл маркера по адресу config/cache.dir.php не может быть записан или удален. Предоставьте разрешение на запись в каталог config (и в файл маркера, если он существует) и повторите попытку.';
+$lang['AdminSystemGeneral.!error.dir_not_canonical'] = 'Пути к веб-каталогам upload, temp, log, cache и root должны быть абсолютными и не должны содержать сегментов «.» или «..».';
 $lang['AdminSystemGeneral.!error.geoip_mbstring_required'] = 'Для этой функции требуется расширение mbstring.';
-$lang['AdminSystemGeneral.!error.upload_dir'] = 'Каталог загрузки должен существовать и находиться вне корневого веб-каталога.';
+$lang['AdminSystemGeneral.!error.log_dir'] = 'Каталог журналов должен находиться за пределами корневого каталога веб-сервера и каталога установки Blesta.';
+$lang['AdminSystemGeneral.!error.root_web_dir'] = 'Корневой веб-каталог должен быть корневым каталогом веб-сервера, в котором расположена данная установка.';
+$lang['AdminSystemGeneral.!error.root_web_dir_contains_dirs'] = 'Каталоги «upload», «temp» и «log» должны находиться за пределами корневого веб-каталога.';
+$lang['AdminSystemGeneral.!error.temp_dir'] = 'Временный каталог должен находиться за пределами корневого каталога веб-сервера и каталога установки Blesta.';
+$lang['AdminSystemGeneral.!error.upload_dir'] = 'Каталог для загрузки файлов должен существовать и находиться за пределами корневого каталога веб-сервера и каталога установки Blesta.';
 $lang['AdminSystemGeneral.!notice.text_open_basedir_description'] = 'PHP open_basedir включен. Доступ к файлам ограничен: %1$s. Доступ к каталогам за пределами этих путей невозможен.';
 $lang['AdminSystemGeneral.!paymenttypes.is_lang'] = 'Установите этот флажок, только если вы добавили определение языка для этого типа платежа в пользовательский языковой файл.';
 $lang['AdminSystemGeneral.!paymenttypes.type'] = 'Если установлено дебетовое значение, операции с использованием этого типа платежа считаются основанными на доходах, а кредитные - не основанными на доходах.';

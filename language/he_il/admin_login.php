@@ -13,6 +13,7 @@ $lang['AdminLogin.!error.captcha.invalid'] = 'הקפטצ\'ה שהוזנה אינ
 $lang['AdminLogin.!error.step_up_expired'] = 'תקופת תוקף המפגש הסתיימה.';
 $lang['AdminLogin.!error.unknown_user'] = 'שם המשתמש אינו מוכר או שלא ניתן לאפס את הסיסמה.';
 $lang['AdminLogin.!info.otp'] = 'נדרשת אימות דו-שלבי עבור משתמש זה. אנא הזן את ה-OTP (סיסמה חד-פעמית) שלך למטה.';
+$lang['AdminLogin.!info.otp_email'] = 'זוהתה כניסה מכתובת IP חדשה. אנא הזן את קוד האימות שנשלח לכתובת הדוא"ל שלך, כפי שמופיע להלן.';
 $lang['AdminLogin.!info.reset_password'] = 'הזן את שם המשתמש שלך למטה, וקישור לזמן מוגבל יישלח אליך בדוא"ל כדי שתוכל להגדיר סיסמה חדשה.';
 $lang['AdminLogin.!info.step_up'] = 'כדי להמשיך, עליך לאמת את הגישה שלך שוב על ידי הזנת הסיסמה שלך למטה.';
 $lang['AdminLogin.!info.step_up_otp'] = 'כדי להמשיך, עליך לאמת את הגישה שלך שוב על ידי הזנת ה-OTP (סיסמה חד-פעמית) שלך למטה.';

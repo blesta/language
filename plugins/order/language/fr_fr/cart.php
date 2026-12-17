@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['Cart.!error.cart_stale'] = 'Votre panier a changé depuis le chargement de cette page. Veuillez le vérifier et réessayer.';
 $lang['Cart.!error.coupon_applied'] = 'Le coupon n\'a pas pu être appliqué.';
 $lang['Cart.!success.all_items_removed'] = 'Tous les articles ont été supprimés de votre panier.';
 $lang['Cart.!success.coupon_applied'] = 'Le coupon a été appliqué avec succès.';

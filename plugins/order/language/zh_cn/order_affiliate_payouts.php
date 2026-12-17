@@ -18,6 +18,7 @@ $lang['OrderAffiliatePayouts.!error.payout_id.exists'] = '无效支付 ID。';
 $lang['OrderAffiliatePayouts.!error.requested_amount.format'] = '申请的金额必须是一个数字。';
 $lang['OrderAffiliatePayouts.!error.requested_amount.valid'] = '申请金额超出赔付限额。';
 $lang['OrderAffiliatePayouts.!error.requested_currency.length'] = '申请的货币代码长度必须为 3 个字符。';
+$lang['OrderAffiliatePayouts.!error.requested_currency.valid'] = '您要求的货币无法用于提现。';
 $lang['OrderAffiliatePayouts.!error.status.valid'] = '请选择有效的付款状态。';
 $lang['OrderAffiliatePayouts.bell.payout_requested.message'] = '%1$s 要求支付%2$s';
 $lang['OrderAffiliatePayouts.bell.payout_requested.title'] = '要求的付款';

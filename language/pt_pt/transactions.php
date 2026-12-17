@@ -30,6 +30,7 @@ $lang['Transactions.!error.name.length'] = 'O comprimento do nome não pode exce
 $lang['Transactions.!error.parent_transaction_id.length'] = 'O comprimento do ID da transação dos pais não pode exceder 128 caracteres.';
 $lang['Transactions.!error.reference_id.length'] = 'O comprimento do ID de referência não pode exceder 128 caracteres.';
 $lang['Transactions.!error.status.format'] = 'Estado da transação inválido.';
+$lang['Transactions.!error.transaction_id.client_matches'] = 'Os montantes das faturas não puderam ser aplicados porque uma ou mais faturas não pertencem ao cliente da transação.';
 $lang['Transactions.!error.transaction_id.currency_matches'] = 'Os montantes da fatura não puderam ser aplicados porque não correspondem à moeda da transação.';
 $lang['Transactions.!error.transaction_id.exists'] = 'ID de transação inválido.';
 $lang['Transactions.!error.transaction_id.length'] = 'O comprimento do ID da transação não pode exceder 128 caracteres.';

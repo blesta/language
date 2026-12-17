@@ -9,12 +9,15 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['Checkout.!error.empty_cart'] = 'Το καλάθι σας είναι άδειο, οπότε δεν υπάρχει τίποτα να παραγγείλετε.';
 $lang['Checkout.!error.invalid_agree_recurring_consent'] = 'Πρέπει να συναινέσετε στην επαναλαμβανόμενη χρέωση για να συνεχίσετε.';
 $lang['Checkout.!error.invalid_agree_tos'] = 'Πρέπει να επιβεβαιώσετε ότι συμφωνείτε με τους όρους και τις προϋποθέσεις.';
 $lang['Checkout.!error.no_payment_info'] = 'Πρέπει να επιλέξετε μια μέθοδο πληρωμής για να συνεχίσετε.';
 $lang['Checkout.!error.not_client_owner'] = 'Πρέπει να συνδεθείτε ως ιδιοκτήτης του πελάτη για να συνεχίσετε.';
+$lang['Checkout.!error.order_not_created'] = 'Δεν ήταν δυνατή η δημιουργία της παραγγελίας σας. Ελέγξτε το καλάθι σας και δοκιμάστε ξανά.';
 $lang['Checkout.!error.payment_authorize'] = 'Η πληρωμή δεν μπόρεσε να εγκριθεί για τον επιλεγμένο λογαριασμό πληρωμών.  Παρακαλούμε επιλέξτε έναν άλλο λογαριασμό ή δοκιμάστε ξανά.';
 $lang['Checkout.!info.ach_verification'] = 'Πρέπει να επαληθεύσετε αυτόν τον λογαριασμό πριν τον χρησιμοποιήσετε για να πραγματοποιήσετε μια πληρωμή. Αυτή η διαδικασία θα σας ανακατευθύνει μακριά από την τρέχουσα σελίδα.';
+$lang['Checkout.!info.payment_in_progress'] = 'Η συγκεκριμένη πληρωμή βρίσκεται ήδη σε επεξεργασία. Παρακαλώ περιμένετε και δοκιμάστε ξανά.';
 $lang['Checkout.!info.unverified_email'] = 'Ένας σύνδεσμος εστάλη στη διεύθυνση ηλεκτρονικού ταχυδρομείου που δώσατε. Παρακαλούμε κάντε κλικ στο σύνδεσμο του email για να επαληθεύσετε τη διεύθυνση email σας πριν προχωρήσετε στην πληρωμή.';
 $lang['Checkout.!info.unverified_email_button'] = 'Επαναποστολή email επαλήθευσης';
 $lang['Checkout.ach_info.field_accountnum'] = 'Αριθμός λογαριασμού';
@@ -30,6 +33,13 @@ $lang['Checkout.cc_info.tooltip_code'] = 'Ο 3- ή 4-ψήφιος κωδικός
 $lang['Checkout.cc_info.tooltip_savedetails'] = 'Τα αποθηκευμένα στοιχεία πληρωμής μπορούν να χρησιμοποιηθούν για πληρωμές στο μέλλον, χωρίς να χρειάζεται να εισάγετε τα στοιχεία κάθε φορά.';
 $lang['Checkout.complete.almost_complete_description'] = 'Η παραγγελία σας έχει παραληφθεί, εν αναμονή της πληρωμής σας παρακάτω.';
 $lang['Checkout.complete.complete_description'] = 'Σας ευχαριστούμε για την παραγγελία σας! Η παραγγελία σας έχει ολοκληρωθεί.';
+$lang['Checkout.complete.header_almost_complete'] = 'Σχεδόν φτάσαμε...';
+$lang['Checkout.complete.header_complete'] = 'Η παραγγελία ολοκληρώθηκε';
+$lang['Checkout.complete.next_invoices'] = 'Τιμολόγηση';
+$lang['Checkout.complete.next_invoices_link'] = 'Προβολή τιμολογίων';
+$lang['Checkout.complete.next_order'] = 'Χρειάζεστε κάτι άλλο;';
+$lang['Checkout.complete.next_services'] = 'Διαχείριση υπηρεσιών';
+$lang['Checkout.complete.next_services_link'] = 'Δείτε τις υπηρεσίες';
 $lang['Checkout.complete.order_number'] = 'Παραγγελία #%1$s';
 $lang['Checkout.complete.quantity'] = '%1$s @';
 $lang['Checkout.complete.table_description'] = 'Περιγραφή';
@@ -53,10 +63,12 @@ $lang['Checkout.getpaymentaccounts.paymentaccount_ach'] = 'Λογαριασμο�
 $lang['Checkout.getpaymentaccounts.paymentaccount_cc'] = 'Λογαριασμοί πιστωτικών καρτών';
 $lang['Checkout.index.description_invoice'] = 'Τιμολόγιο #%1$s';
 $lang['Checkout.index.field_agree_recurring_consent'] = 'Εξουσιοδοτώ το %1$s να αποθηκεύει τη μέθοδο πληρωμής μου και να χρεώνει το %2$s από σήμερα μέχρι την ακύρωσή μου. Μπορώ να ακυρώσω οποιαδήποτε στιγμή online μέσω του λογαριασμού μου.';
+$lang['Checkout.index.field_agree_recurring_consent_heading'] = 'Εξουσιοδότηση για επαναλαμβανόμενη χρέωση';
 $lang['Checkout.index.field_agree_tos'] = 'Έχω διαβάσει και συμφωνώ με τους <a href="%1$s" target="_blank">Όρους και Προϋποθέσεις</a>';
 $lang['Checkout.index.recurring_and'] = 'και';
 $lang['Checkout.index.recurring_every'] = 'κάθε %1$s';
 $lang['Checkout.index.recurring_every_term'] = 'κάθε %1$s %2$s';
+$lang['Checkout.index.secure_note'] = 'Τα στοιχεία πληρωμής σας μεταδίδονται με ασφάλεια.';
 $lang['Checkout.index.totals.credit'] = 'Πίστωση:';
 $lang['Checkout.index.totals.discount'] = 'Έκπτωση:';
 $lang['Checkout.index.totals.paid'] = 'Πληρώθηκε:';

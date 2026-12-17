@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['Alipay.!error.failed.response'] = 'İşlem doğrulanamadı.';
 $lang['Alipay.!error.merchant_email.valid'] = 'Geçerli bir e-posta adresi girmelisiniz.';
 $lang['Alipay.!error.merchant_uid.valid'] = 'Geçerli bir Satıcı UID/PID\'si girmelisiniz.';
 $lang['Alipay.!error.signature_key.valid'] = 'Geçerli bir imza anahtarı girmelisiniz.';

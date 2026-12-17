@@ -11,6 +11,7 @@
 
 $lang['Orders.!success.order_canceled'] = 'Tilaus peruutettiin onnistuneesti.';
 $lang['Orders.index.boxtitle_orders'] = 'Tilaushistoria';
+$lang['Orders.index.confirm_cancel'] = 'Haluatko varmasti peruuttaa tämän tilauksen?';
 $lang['Orders.index.heading_date_ordered'] = 'Tilauspäivä';
 $lang['Orders.index.heading_invoice_number'] = 'Laskun numero';
 $lang['Orders.index.heading_options'] = 'Toimenpiteet';
@@ -21,7 +22,7 @@ $lang['Orders.index.heading_total'] = 'Yhteensä';
 $lang['Orders.index.no_results'] = 'Sinulla ei ole tilauksia.';
 $lang['Orders.index.option_cancel'] = 'Peruuta';
 $lang['Orders.index.option_view'] = 'Näytä';
-$lang['Orders.view.boxtitle_view_order'] = 'Tarkastele tilausta';
+$lang['Orders.view.boxtitle_view_order'] = 'Tilausnumero #%1$s';
 $lang['Orders.view.field_back_order_history'] = 'Takaisin tilaushistoriaan';
 $lang['Orders.view.heading_amount'] = 'Määrä';
 $lang['Orders.view.heading_applied'] = 'Sovellettu';
@@ -46,5 +47,6 @@ $lang['Orders.view.no_services'] = 'Tähän tilaukseen ei liity palveluja.';
 $lang['Orders.view.no_transactions'] = 'Tähän tilaukseen ei liity yhtään tapahtumaa.';
 $lang['Orders.view.option_manage'] = 'Hallinnoi';
 $lang['Orders.view.option_view'] = 'Näytä';
+$lang['Orders.view.page_title'] = 'Tilausnumero #%1$s';
 $lang['Orders.view.recurring_term'] = '%1$s %2$s @ %3$s';
 

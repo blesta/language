@@ -11,6 +11,7 @@
 
 $lang['Orders.!success.order_canceled'] = 'Comanda a fost anulată cu succes.';
 $lang['Orders.index.boxtitle_orders'] = 'Istoricul comenzilor';
+$lang['Orders.index.confirm_cancel'] = 'Ești sigur că vrei să anulezi această comandă?';
 $lang['Orders.index.heading_date_ordered'] = 'Data comenzii';
 $lang['Orders.index.heading_invoice_number'] = 'Factura #';
 $lang['Orders.index.heading_options'] = 'Acțiuni';
@@ -21,7 +22,7 @@ $lang['Orders.index.heading_total'] = 'Total';
 $lang['Orders.index.no_results'] = 'Nu aveți nicio comandă.';
 $lang['Orders.index.option_cancel'] = 'Anulează';
 $lang['Orders.index.option_view'] = 'Vezi';
-$lang['Orders.view.boxtitle_view_order'] = 'Vezi comanda';
+$lang['Orders.view.boxtitle_view_order'] = 'Număr de comandă #%1$s';
 $lang['Orders.view.field_back_order_history'] = 'Înapoi la Istoricul comenzilor';
 $lang['Orders.view.heading_amount'] = 'Suma';
 $lang['Orders.view.heading_applied'] = 'Aplicată';
@@ -46,5 +47,6 @@ $lang['Orders.view.no_services'] = 'Nu există servicii asociate cu această com
 $lang['Orders.view.no_transactions'] = 'Nu există tranzacții asociate cu această comandă.';
 $lang['Orders.view.option_manage'] = 'Gestionați';
 $lang['Orders.view.option_view'] = 'Vezi';
+$lang['Orders.view.page_title'] = 'Număr de comandă #%1$s';
 $lang['Orders.view.recurring_term'] = '%1$s %2$s @ %3$s';
 

@@ -30,6 +30,7 @@ $lang['Transactions.!error.name.length'] = 'Navnets længde må ikke overstige 3
 $lang['Transactions.!error.parent_transaction_id.length'] = 'Længden på Parent Transaction ID må ikke overstige 128 tegn.';
 $lang['Transactions.!error.reference_id.length'] = 'Reference-ID-længden må ikke overstige 128 tegn.';
 $lang['Transactions.!error.status.format'] = 'Ugyldig transaktionsstatus.';
+$lang['Transactions.!error.transaction_id.client_matches'] = 'Fakturabeløbene kunne ikke bogføres, da en eller flere fakturaer ikke tilhører transaktionens kunde.';
 $lang['Transactions.!error.transaction_id.currency_matches'] = 'Fakturabeløbene kunne ikke anvendes, fordi de ikke stemmer overens med transaktionens valuta.';
 $lang['Transactions.!error.transaction_id.exists'] = 'Ugyldigt transaktions-ID.';
 $lang['Transactions.!error.transaction_id.length'] = 'Transaktions-ID\'ets længde må ikke overstige 128 tegn.';

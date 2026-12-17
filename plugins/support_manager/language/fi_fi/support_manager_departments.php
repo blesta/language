@@ -11,6 +11,7 @@
 
 $lang['SupportManagerDepartments.!error.attachment_types.length'] = 'Liitetiedostotyyppien luettelon pituus ei saa ylittää 255 merkkiä.';
 $lang['SupportManagerDepartments.!error.auto_delete.format'] = 'Onko kentän tiedot poistettava automaattisesti tiketin sulkemisen jälkeen, on asetettava arvoksi 0 tai 1.';
+$lang['SupportManagerDepartments.!error.box_name.exists'] = 'Postilaatikkokansiota ”%1$s ” ei ole olemassa.';
 $lang['SupportManagerDepartments.!error.client_add.format'] = 'Asetuksen ”Sallitaanko asiakkaan lisätä” arvoksi on asetettava joko 0 tai 1.';
 $lang['SupportManagerDepartments.!error.clients_only.format'] = 'Asetuksen, joka määrittää, saavatko asiakkaat avata tai vastata tukipyyntöihin, arvoksi on asetettava joko 0 tai 1.';
 $lang['SupportManagerDepartments.!error.close_ticket_interval.format'] = 'Valitse kelvollinen aikaväli lipun sulkemiselle.';

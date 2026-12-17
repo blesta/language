@@ -9,9 +9,15 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['AdminCompanyGateways.!error.oauth_gateway_invalid'] = 'O gateway para autorização não existe.';
+$lang['AdminCompanyGateways.!error.oauth_not_supported'] = 'O gateway não oferece suporte a esse tipo de autorização.';
+$lang['AdminCompanyGateways.!error.oauth_request_invalid'] = 'A solicitação de autorização é inválida.';
 $lang['AdminCompanyGateways.!success.default_gateways_updated'] = 'Os gateways padrão do comerciante foram atualizados com sucesso.';
 $lang['AdminCompanyGateways.!success.installed'] = 'O gateway foi instalado com sucesso.';
 $lang['AdminCompanyGateways.!success.manage_updated'] = 'O gateway foi atualizado com sucesso.';
+$lang['AdminCompanyGateways.!success.oauth_cancelled'] = 'A autorização em andamento foi cancelada.';
+$lang['AdminCompanyGateways.!success.oauth_disconnected'] = 'O gateway foi desconectado com sucesso.';
+$lang['AdminCompanyGateways.!success.oauth_revocations_retried'] = 'A conta que estava conectada foi desconectada.';
 $lang['AdminCompanyGateways.!success.uninstalled'] = 'O gateway foi desinstalado com sucesso.';
 $lang['AdminCompanyGateways.!success.upgraded'] = 'O gateway foi atualizado com sucesso.';
 $lang['AdminCompanyGateways.!tab.available'] = 'Disponível';
@@ -28,6 +34,8 @@ $lang['AdminCompanyGateways.available.text_merchant_none'] = 'Não há gateways 
 $lang['AdminCompanyGateways.available.text_merchantach'] = 'ACH';
 $lang['AdminCompanyGateways.available.text_merchantachform'] = 'Formulário personalizado ACH';
 $lang['AdminCompanyGateways.available.text_merchantachoffsite'] = 'ACH fora do local';
+$lang['AdminCompanyGateways.available.text_merchantachstatus'] = 'Status do ACH';
+$lang['AdminCompanyGateways.available.text_merchantachverification'] = 'Verificação do ACH';
 $lang['AdminCompanyGateways.available.text_merchantcc'] = 'Cartão de crédito';
 $lang['AdminCompanyGateways.available.text_merchantccform'] = 'Formulário personalizado de cartão de crédito';
 $lang['AdminCompanyGateways.available.text_merchantccoffsite'] = 'Cartão de crédito offsite';
@@ -40,6 +48,9 @@ $lang['AdminCompanyGateways.installed.btn_save'] = 'Atualização';
 $lang['AdminCompanyGateways.installed.btn_uninstall'] = 'Desinstalação';
 $lang['AdminCompanyGateways.installed.btn_upgrade'] = 'Upgrade';
 $lang['AdminCompanyGateways.installed.confirm_uninstall'] = 'Tem certeza de que deseja desinstalar esse gateway?';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite'] = 'Este gateway armazena os detalhes de pagamento externamente, e uma ou mais contas de pagamen %1$s mente armazenadas estão vinculadas a ele. A reinstalação do gateway atribui a ele um novo ID; portanto, essas contas de pagamento não estarão mais associadas a ele e os pagamentos falharão. Tem certeza de que deseja desinstalar este gateway?';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite_button'] = 'Desinstalar mesmo assim';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite_title'] = 'As contas de pagamento deixarão de funcionar';
 $lang['AdminCompanyGateways.installed.heading_default_gateways'] = 'Gateways de comerciante padrão';
 $lang['AdminCompanyGateways.installed.heading_merchant'] = 'Comerciante';
 $lang['AdminCompanyGateways.installed.heading_nonmerchant'] = 'Não comerciante';
@@ -52,6 +63,8 @@ $lang['AdminCompanyGateways.installed.text_merchant_none'] = 'Não há gateways 
 $lang['AdminCompanyGateways.installed.text_merchantach'] = 'ACH';
 $lang['AdminCompanyGateways.installed.text_merchantachform'] = 'Formulário personalizado ACH';
 $lang['AdminCompanyGateways.installed.text_merchantachoffsite'] = 'ACH fora do local';
+$lang['AdminCompanyGateways.installed.text_merchantachstatus'] = 'Status do ACH';
+$lang['AdminCompanyGateways.installed.text_merchantachverification'] = 'Verificação do ACH';
 $lang['AdminCompanyGateways.installed.text_merchantcc'] = 'Cartão de crédito';
 $lang['AdminCompanyGateways.installed.text_merchantccform'] = 'Formulário personalizado de cartão de crédito';
 $lang['AdminCompanyGateways.installed.text_merchantccoffsite'] = 'Cartão de crédito offsite';

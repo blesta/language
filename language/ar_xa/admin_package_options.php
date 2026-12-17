@@ -10,6 +10,8 @@
  */
 
 $lang['AdminPackageOptions.!error.import_file.missing'] = 'يرجى تحميل خيار حزمة للاستيراد.';
+$lang['AdminPackageOptions.!error.import_module.missing'] = 'يرجى اختيار وحدة لاستيراد البيانات منها.';
+$lang['AdminPackageOptions.!error.import_module.not_found'] = 'لا تحتوي الوحدة النمطية المحددة على خيارات قابلة للاستيراد.';
 $lang['AdminPackageOptions.!error.option_delete_in_use'] = 'لا يمكن حذف خيار الحزمة لأن واحدة أو أكثر من قيمها قيد الاستخدام من قبل خدمة ما.';
 $lang['AdminPackageOptions.!error.value_image.type'] = 'يجب أن تكون صورة قيمة الخيار ملف JPEG أو PNG أو GIF أو WebP.';
 $lang['AdminPackageOptions.!error.value_image.upload'] = 'تعذر تحميل صورة قيمة الخيار.';
@@ -86,15 +88,21 @@ $lang['AdminPackageOptions.addgroup.field_addgroupsubmit'] = 'إنشاء مجم�
 $lang['AdminPackageOptions.addgroup.field_description'] = 'الوصف';
 $lang['AdminPackageOptions.addgroup.field_import_file'] = 'ملف الاستيراد';
 $lang['AdminPackageOptions.addgroup.field_importgroupsubmit'] = 'مجموعة الاستيراد';
+$lang['AdminPackageOptions.addgroup.field_importmodulesubmit'] = 'الاستيراد من الوحدة النمطية';
+$lang['AdminPackageOptions.addgroup.field_module'] = 'الوحدة';
 $lang['AdminPackageOptions.addgroup.field_name'] = 'الاسم';
 $lang['AdminPackageOptions.addgroup.heading_basic'] = 'الأساسيات';
 $lang['AdminPackageOptions.addgroup.heading_import'] = 'مجموعة الاستيراد';
+$lang['AdminPackageOptions.addgroup.heading_import_file'] = 'الاستيراد من ملف';
+$lang['AdminPackageOptions.addgroup.heading_import_module'] = 'الاستيراد من الوحدة النمطية';
 $lang['AdminPackageOptions.addgroup.heading_packages'] = 'عضوية الباقة';
 $lang['AdminPackageOptions.addgroup.page_title'] = 'مجموعة خيارات الحزمة الجديدة';
 $lang['AdminPackageOptions.addgroup.tab_add'] = 'إضافة مجموعة';
 $lang['AdminPackageOptions.addgroup.tab_import'] = 'مجموعة الاستيراد';
 $lang['AdminPackageOptions.addgroup.text_availablepackages'] = 'الباقات المتاحة';
+$lang['AdminPackageOptions.addgroup.text_import_module_info'] = 'اختر وحدة لتستورد خياراتها القابلة للتكوين تلقائيًّا كمجموعة جديدة.';
 $lang['AdminPackageOptions.addgroup.text_memberpackages'] = 'باقات الأعضاء';
+$lang['AdminPackageOptions.addgroup.text_no_modules'] = 'لا توجد وحدات تحتوي على خيارات قابلة للتكوين.';
 $lang['AdminPackageOptions.edit.boxtitle_editoption'] = 'خيار تحديث الحزمة';
 $lang['AdminPackageOptions.edit.categorylink_editoption'] = 'إضافة خيار إضافي';
 $lang['AdminPackageOptions.edit.field_addable'] = 'يمكن للعميل إضافة';

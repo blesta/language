@@ -47,6 +47,7 @@ $lang['Services.!error.prorate.format'] = 'Om prorata ska användas måste anges
 $lang['Services.!error.qty.available'] = 'Kvantitetsgräns uppnådd. Om möjligt, vänligen välj en mindre kvantitet.';
 $lang['Services.!error.qty.format'] = 'Antal måste vara ett tal.';
 $lang['Services.!error.qty.length'] = 'Kvantiteten får inte överstiga 10 tecken.';
+$lang['Services.!error.qty.min'] = 'Antalet måste vara minst 1.';
 $lang['Services.!error.service_id.exists'] = 'Ogiltigt service-ID.';
 $lang['Services.!error.service_id.has_children'] = 'Denna tjänst får inte raderas eftersom den har barntjänster. Avbryt eller radera dessa tjänster och försök igen.';
 $lang['Services.!error.status.format'] = 'Ogiltig status.';

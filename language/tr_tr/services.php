@@ -47,6 +47,7 @@ $lang['Services.!error.prorate.format'] = 'Prorasyon yapılıp yapılmayacağı 
 $lang['Services.!error.qty.available'] = 'Miktar sınırına ulaşıldı. Mümkünse, lütfen daha küçük bir miktar seçin.';
 $lang['Services.!error.qty.format'] = 'Miktar bir sayı olmalıdır.';
 $lang['Services.!error.qty.length'] = 'Miktar uzunluğu 10 karakteri geçemez.';
+$lang['Services.!error.qty.min'] = 'Miktar en az 1 olmalıdır.';
 $lang['Services.!error.service_id.exists'] = 'Geçersiz hizmet kimliği.';
 $lang['Services.!error.service_id.has_children'] = 'Bu hizmet, çocuk hizmetleri olduğu için silinemeyebilir. Lütfen bu hizmetleri iptal edin veya silin ve tekrar deneyin.';
 $lang['Services.!error.status.format'] = 'Geçersiz durum.';

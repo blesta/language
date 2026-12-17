@@ -11,6 +11,7 @@
 
 $lang['SupportManagerDepartments.!error.attachment_types.length'] = 'רשימת סוגי הקבצים המצורפים לא תעלה על 255 תווים.';
 $lang['SupportManagerDepartments.!error.auto_delete.format'] = 'יש להגדיר את האפשרות \'מחיקה אוטומטית של נתוני השדה לאחר סגירת כרטיס\' לערך 0 או 1.';
+$lang['SupportManagerDepartments.!error.box_name.exists'] = 'תיקיית הדואר "%1$s" אינה קיימת.';
 $lang['SupportManagerDepartments.!error.client_add.format'] = 'יש להגדיר את האפשרות \'האם לאפשר ללקוח להוסיף\' כ-0 או 1.';
 $lang['SupportManagerDepartments.!error.clients_only.format'] = 'יש להגדיר את האפשרות \'האם לאפשר ללקוחות לפתוח או להשיב לכרטיסים\' כ-0 או 1.';
 $lang['SupportManagerDepartments.!error.close_ticket_interval.format'] = 'אנא בחר טווח זמן תקף לסגירת כרטיס.';

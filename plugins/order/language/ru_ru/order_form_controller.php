@@ -10,4 +10,5 @@
  */
 
 $lang['OrderFormController.!notice.items_removed'] = 'Некоторые товары были удалены из вашей корзины из-за ограничений на упаковку';
+$lang['OrderFormController.domain_group.name'] = 'Домены';
 

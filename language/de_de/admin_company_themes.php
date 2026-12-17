@@ -12,6 +12,7 @@
 $lang['AdminCompanyThemes.!error.import_file.missing'] = 'Bitte laden Sie ein Thema zum Importieren hoch.';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_admin'] = 'Das importierte Thema ist kein Thema für die Verwaltungsoberfläche.';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_client'] = 'Das importierte Thema ist kein Thema für die Client-Schnittstelle.';
+$lang['AdminCompanyThemes.!notice.theme_not_applied'] = 'Die Meridian-Client-Vorlage wendet derzeit keine Designfarben oder benutzerdefiniertes CSS an, sodass die hier festgelegten Farben und das benutzerdefinierte CSS im Client-Bereich keine Wirkung zeigen. Um sie anzuwenden, aktivieren Sie unter <a href="%1$s">„Darstellung“ &gt; „Vorlage“</a> die Option „Designfarben und benutzerdefiniertes CSS anwenden“.';
 $lang['AdminCompanyThemes.!success.theme_added'] = 'Das Thema "%1$s" wurde erfolgreich hinzugefügt.';
 $lang['AdminCompanyThemes.!success.theme_deleted'] = 'Das Thema "%1$s" wurde erfolgreich gelöscht.';
 $lang['AdminCompanyThemes.!success.theme_updated'] = 'Das Thema "%1$s" wurde erfolgreich aktualisiert.';

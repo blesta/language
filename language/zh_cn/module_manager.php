@@ -21,5 +21,6 @@ $lang['ModuleManager.!error.module_rows[].valid'] = '指定的一行或多行不
 $lang['ModuleManager.!error.name.empty'] = '您必须为组指定一个名称。';
 $lang['ModuleManager.!error.name.valid'] = '名称无效。';
 $lang['ModuleManager.!error.type_id.valid'] = '类型 ID 无效。';
+$lang['ModuleManager.!error.upgrade.exception'] = '无法为公司编号 #%2$s 升级%1$s 模块：%3$s';
 $lang['ModuleManager.!error.version.valid'] = '版本无效。';
 

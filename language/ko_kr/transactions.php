@@ -30,6 +30,7 @@ $lang['Transactions.!error.name.length'] = '이름 길이는 32자를 초과할 
 $lang['Transactions.!error.parent_transaction_id.length'] = '상위 트랜잭션 ID의 길이는 128자를 초과할 수 없습니다.';
 $lang['Transactions.!error.reference_id.length'] = '참조 ID 길이는 128자를 초과할 수 없습니다.';
 $lang['Transactions.!error.status.format'] = '잘못된 거래 상태입니다.';
+$lang['Transactions.!error.transaction_id.client_matches'] = '하나 이상의 청구서가 해당 거래의 고객과 관련이 없기 때문에 청구서 금액을 적용할 수 없습니다.';
 $lang['Transactions.!error.transaction_id.currency_matches'] = '인보이스 금액이 거래 통화와 일치하지 않아서 적용할 수 없습니다.';
 $lang['Transactions.!error.transaction_id.exists'] = '잘못된 거래 ID입니다.';
 $lang['Transactions.!error.transaction_id.length'] = '트랜잭션 ID 길이는 128자를 초과할 수 없습니다.';

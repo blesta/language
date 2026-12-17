@@ -11,6 +11,7 @@
 
 $lang['Orders.!success.order_canceled'] = 'Заказ был успешно отменен.';
 $lang['Orders.index.boxtitle_orders'] = 'История заказов';
+$lang['Orders.index.confirm_cancel'] = 'Вы уверены, что хотите отменить этот заказ?';
 $lang['Orders.index.heading_date_ordered'] = 'Дата заказа';
 $lang['Orders.index.heading_invoice_number'] = 'Счет-фактура №';
 $lang['Orders.index.heading_options'] = 'Действия';
@@ -21,7 +22,7 @@ $lang['Orders.index.heading_total'] = 'Всего';
 $lang['Orders.index.no_results'] = 'У вас нет никаких заказов.';
 $lang['Orders.index.option_cancel'] = 'Отмена';
 $lang['Orders.index.option_view'] = 'Посмотреть';
-$lang['Orders.view.boxtitle_view_order'] = 'Посмотреть заказ';
+$lang['Orders.view.boxtitle_view_order'] = 'Номер заказа:%1$s';
 $lang['Orders.view.field_back_order_history'] = 'Назад к истории заказов';
 $lang['Orders.view.heading_amount'] = 'Сумма';
 $lang['Orders.view.heading_applied'] = 'Прикладная';
@@ -46,5 +47,6 @@ $lang['Orders.view.no_services'] = 'С этим заказом не связан
 $lang['Orders.view.no_transactions'] = 'С этим заказом не связано никаких операций.';
 $lang['Orders.view.option_manage'] = 'Управление';
 $lang['Orders.view.option_view'] = 'Посмотреть';
+$lang['Orders.view.page_title'] = 'Номер заказа:%1$s';
 $lang['Orders.view.recurring_term'] = '%1$s %2$s @ %3$s';
 

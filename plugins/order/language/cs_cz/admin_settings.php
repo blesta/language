@@ -11,6 +11,7 @@
 
 $lang['AdminSettings.!success.settings_updated'] = 'Nastavení poboček bylo aktualizováno.';
 $lang['AdminSettings.settings.boxtitle_settings'] = 'Obecná nastavení';
+$lang['AdminSettings.settings.field_allow_currency_selection'] = 'Povolit výběr měny pro výplatu';
 $lang['AdminSettings.settings.field_commission_amount'] = 'Výše provize';
 $lang['AdminSettings.settings.field_commission_type'] = 'Typ provize';
 $lang['AdminSettings.settings.field_cookie_tld'] = 'Doba trvání souboru cookie (ve dnech)';
@@ -24,6 +25,7 @@ $lang['AdminSettings.settings.field_withdrawal_currency'] = 'Měna výběru';
 $lang['AdminSettings.settings.submit_cancel'] = 'Zrušit';
 $lang['AdminSettings.settings.submit_settings'] = 'Uložit nastavení';
 $lang['AdminSettings.settings.text_inheritance'] = 'Nastavení pobočky společnosti jsou děděna nově vytvořenými pobočkami, ale poté jsou přepsána nastavením jednotlivých poboček.';
+$lang['AdminSettings.settings.tooltip_allow_currency_selection'] = 'Zda mohou partneři požádat o výplatu v jiné měně, než je měna výběru. Měnu lze vybrat pouze v případě, že je pro danou společnost nastavena a její směnný kurz se liší od kurzu měny výběru, protože měny se stejným kurzem se vyplácejí v poměru 1:1.';
 $lang['AdminSettings.settings.tooltip_commission_type'] = 'Metoda výpočtu použitá pro stanovení provize za postoupení.  Buď pevná hodnota za objednávku, nebo procento z celkové objednávky.';
 $lang['AdminSettings.settings.tooltip_cookie_tld'] = 'Dny, po které zůstává affiliate cookie platný po následování odkazu.';
 $lang['AdminSettings.settings.tooltip_maturity_days'] = 'Počet dní, po kterých je doporučení splatné a je k dispozici pro výplatu.';

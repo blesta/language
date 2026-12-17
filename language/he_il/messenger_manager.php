@@ -13,5 +13,6 @@ $lang['MessengerManager.!error.company_id.valid'] = 'מספר הזיהוי של 
 $lang['MessengerManager.!error.dir.valid'] = 'הספרייה אינה חוקית.';
 $lang['MessengerManager.!error.messenger.missing'] = 'אין שליח שהוגדר עבור הסוג הנתון.';
 $lang['MessengerManager.!error.name.valid'] = 'השם אינו חוקי.';
+$lang['MessengerManager.!error.upgrade.exception'] = 'לא ניתן היה לשדרג את תוכנת המסרים " %1$s " עבור החברה מס\'%2$s: %3$s';
 $lang['MessengerManager.!error.version.valid'] = 'הגרסה אינה חוקית.';
 

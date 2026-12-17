@@ -11,4 +11,5 @@
 
 $lang['ClientMaintenance.index.maintenance_heading'] = 'Tryb konserwacji';
 $lang['ClientMaintenance.index.page_title'] = 'Konserwacja';
+$lang['ClientMaintenance.index.refresh'] = 'Odśwież stronę';
 

@@ -10,6 +10,8 @@
  */
 
 $lang['AdminPackageOptions.!error.import_file.missing'] = 'Carregue uma opção de pacote para importar.';
+$lang['AdminPackageOptions.!error.import_module.missing'] = 'Selecione um módulo do qual deseja importar.';
+$lang['AdminPackageOptions.!error.import_module.not_found'] = 'O módulo selecionado não contém opções que possam ser importadas.';
 $lang['AdminPackageOptions.!error.option_delete_in_use'] = 'A opção de pacote não pode ser excluída porque um ou mais de seus valores estão sendo usados por um serviço.';
 $lang['AdminPackageOptions.!error.value_image.type'] = 'A imagem do valor da opção deve ser um arquivo JPEG, PNG, GIF ou WebP.';
 $lang['AdminPackageOptions.!error.value_image.upload'] = 'Não foi possível fazer o upload da imagem do valor da opção.';
@@ -86,15 +88,21 @@ $lang['AdminPackageOptions.addgroup.field_addgroupsubmit'] = 'Criar grupo';
 $lang['AdminPackageOptions.addgroup.field_description'] = 'Descrição';
 $lang['AdminPackageOptions.addgroup.field_import_file'] = 'Importar arquivo';
 $lang['AdminPackageOptions.addgroup.field_importgroupsubmit'] = 'Grupo de importação';
+$lang['AdminPackageOptions.addgroup.field_importmodulesubmit'] = 'Importar do módulo';
+$lang['AdminPackageOptions.addgroup.field_module'] = 'Módulo';
 $lang['AdminPackageOptions.addgroup.field_name'] = 'Nome';
 $lang['AdminPackageOptions.addgroup.heading_basic'] = 'Básico';
 $lang['AdminPackageOptions.addgroup.heading_import'] = 'Grupo de importação';
+$lang['AdminPackageOptions.addgroup.heading_import_file'] = 'Importar do arquivo';
+$lang['AdminPackageOptions.addgroup.heading_import_module'] = 'Importar do módulo';
 $lang['AdminPackageOptions.addgroup.heading_packages'] = 'Pacote de associação';
 $lang['AdminPackageOptions.addgroup.page_title'] = 'Novo grupo de opções de pacotes';
 $lang['AdminPackageOptions.addgroup.tab_add'] = 'Adicionar grupo';
 $lang['AdminPackageOptions.addgroup.tab_import'] = 'Grupo de importação';
 $lang['AdminPackageOptions.addgroup.text_availablepackages'] = 'Pacotes disponíveis';
+$lang['AdminPackageOptions.addgroup.text_import_module_info'] = 'Selecione um módulo para importar automaticamente suas opções configuráveis como um novo grupo.';
 $lang['AdminPackageOptions.addgroup.text_memberpackages'] = 'Pacotes para membros';
+$lang['AdminPackageOptions.addgroup.text_no_modules'] = 'Não há módulos com opções configuráveis disponíveis.';
 $lang['AdminPackageOptions.edit.boxtitle_editoption'] = 'Opção de pacote de atualização';
 $lang['AdminPackageOptions.edit.categorylink_editoption'] = 'Adicionar opção adicional';
 $lang['AdminPackageOptions.edit.field_addable'] = 'O cliente pode adicionar';

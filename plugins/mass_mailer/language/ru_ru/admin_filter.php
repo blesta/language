@@ -47,5 +47,6 @@ $lang['AdminFilter.index.form.service_statuses'] = 'Статусы обслуж�
 $lang['AdminFilter.index.heading.client_filters'] = 'Параметры фильтрации клиентов';
 $lang['AdminFilter.index.heading.service_filters'] = 'Параметры фильтрации услуг';
 $lang['AdminFilter.index.page_title'] = 'Рассылка > Фильтр';
+$lang['AdminFilter.index.text.package_keyboard_hint'] = 'Нажмите или воспользуйтесь клавишами со стрелками, чтобы выбрать пакеты; клавиша «Пробел» позволяет выбрать несколько пакетов, а клавиша «Enter» или клавиши со стрелками — перемещать их между списками.';
 $lang['AdminFilter.text.all'] = 'Все';
 

@@ -11,6 +11,7 @@
 
 $lang['AdminSettings.!success.settings_updated'] = 'Affiliate-inställningarna har uppdaterats.';
 $lang['AdminSettings.settings.boxtitle_settings'] = 'Allmänna inställningar';
+$lang['AdminSettings.settings.field_allow_currency_selection'] = 'Tillåt val av utbetalningsvaluta';
 $lang['AdminSettings.settings.field_commission_amount'] = 'Provision Belopp';
 $lang['AdminSettings.settings.field_commission_type'] = 'Typ av kommission';
 $lang['AdminSettings.settings.field_cookie_tld'] = 'Cookie Varaktighet (i dagar)';
@@ -24,6 +25,7 @@ $lang['AdminSettings.settings.field_withdrawal_currency'] = 'Valuta för uttag';
 $lang['AdminSettings.settings.submit_cancel'] = 'Avbryt';
 $lang['AdminSettings.settings.submit_settings'] = 'Spara inställningar';
 $lang['AdminSettings.settings.text_inheritance'] = 'Företagets affiliate-inställningar ärvs av nyskapade affiliates, men åsidosätts därefter av de individuella affiliate-inställningarna';
+$lang['AdminSettings.settings.tooltip_allow_currency_selection'] = 'Om affiliates kan begära utbetalning i en annan valuta än den som används för uttag. En valuta kan endast väljas om den är konfigurerad för detta företag och dess växelkurs skiljer sig från uttagsvalutans, eftersom valutor med samma växelkurs betalas ut i förhållandet 1:1.';
 $lang['AdminSettings.settings.tooltip_commission_type'] = 'Den beräkningsmetod som används för att fastställa remissprovisionen.  Antingen ett fast värde per order eller en procentandel av orderns totala värde.';
 $lang['AdminSettings.settings.tooltip_cookie_tld'] = 'De dagar som en affiliate-cookie förblir giltig efter att en hänvisningslänk har följts.';
 $lang['AdminSettings.settings.tooltip_maturity_days'] = 'Antal dagar efter betalning som en referens förfaller och blir tillgänglig för utbetalning.';

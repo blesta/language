@@ -13,6 +13,7 @@ $lang['AdminLogin.!error.captcha.invalid'] = 'Zadaná captcha byla neplatná. Zk
 $lang['AdminLogin.!error.step_up_expired'] = 'Relace Step up vypršela.';
 $lang['AdminLogin.!error.unknown_user'] = 'Toto uživatelské jméno není rozpoznáno nebo heslo nelze obnovit.';
 $lang['AdminLogin.!info.otp'] = 'Pro tohoto uživatele je vyžadováno dvoufaktorové ověřování. Níže zadejte své jednorázové heslo (OTP).';
+$lang['AdminLogin.!info.otp_email'] = 'Bylo zaznamenáno přihlášení z nové IP adresy. Zadejte prosím ověřovací kód, který vám byl zaslán na e-mailovou adresu uvedenou níže.';
 $lang['AdminLogin.!info.reset_password'] = 'Níže zadejte své uživatelské jméno a e-mailem vám bude zaslán časově omezený odkaz, abyste si mohli nastavit nové heslo.';
 $lang['AdminLogin.!info.step_up'] = 'Abyste mohli pokračovat, je nutné znovu ověřit svůj přístup zadáním hesla níže.';
 $lang['AdminLogin.!info.step_up_otp'] = 'Abyste mohli pokračovat, je nutné znovu ověřit svůj přístup zadáním jednorázového hesla (OTP) níže.';

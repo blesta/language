@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['Cart.!error.cart_stale'] = 'З моменту завантаження цієї сторінки вміст вашого кошика змінився. Будь ласка, перевірте його та спробуйте ще раз.';
 $lang['Cart.!error.coupon_applied'] = 'Купон не може бути застосований.';
 $lang['Cart.!success.all_items_removed'] = 'Всі товари було видалено з вашого кошика.';
 $lang['Cart.!success.coupon_applied'] = 'Купон успішно застосовано.';

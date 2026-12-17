@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['AdminCompose.!error.draft_changed'] = 'Το μήνυμα έχει αλλάξει από τη στιγμή που φορτώθηκε αυτή η προεπισκόπηση. Παρακαλούμε να ελέγξετε την ενημερωμένη προεπισκόπηση πριν από την αποστολή.';
 $lang['AdminCompose.!error.parse_error'] = 'Σφάλμα ανάλυσης προτύπου: %1$s';
 $lang['AdminCompose.!tooltip.log'] = 'Εάν είναι επιλεγμένο, όλα τα μηνύματα ηλεκτρονικού ταχυδρομείου που αποστέλλονται θα καταγράφονται στο Blesta.';
 $lang['AdminCompose.index.boxtitle'] = 'Σύνταξη αλληλογραφίας';
@@ -23,6 +24,9 @@ $lang['AdminCompose.index.heading_client_tags'] = 'Ετικέτες πελατώ
 $lang['AdminCompose.index.heading_service_tags'] = 'Ετικέτες υπηρεσιών';
 $lang['AdminCompose.index.link_back'] = 'Πίσω';
 $lang['AdminCompose.index.page_title'] = 'Mass Mailer > Σύνταξη';
+$lang['AdminCompose.index.text_copied'] = 'Αντιγραφή';
+$lang['AdminCompose.index.text_copy_tag'] = 'Αντιγραφή ετικέτας στο πρόχειρο';
+$lang['AdminCompose.index.text_tags'] = 'Διαθέσιμες ετικέτες';
 $lang['AdminCompose.index.text.note'] = 'Εάν δεν έχει οριστεί έκδοση κειμένου, θα δημιουργηθεί αυτόματα από την έκδοση HTML.';
 $lang['AdminCompose.preview.boxtitle'] = 'Προεπισκόπηση αλληλογραφίας';
 $lang['AdminCompose.preview.email_total'] = 'Συνολικές επαφές που θα αποσταλούν με email: %1$s';

@@ -18,6 +18,7 @@ $lang['OrderAffiliatePayouts.!error.payout_id.exists'] = 'Ogiltigt utbetalnings-
 $lang['OrderAffiliatePayouts.!error.requested_amount.format'] = 'Det begärda beloppet måste vara ett tal.';
 $lang['OrderAffiliatePayouts.!error.requested_amount.valid'] = 'Det begärda beloppet ligger utanför utbetalningsgränserna.';
 $lang['OrderAffiliatePayouts.!error.requested_currency.length'] = 'Den begärda valutakoden måste vara 3 tecken lång.';
+$lang['OrderAffiliatePayouts.!error.requested_currency.valid'] = 'Den valda valutan är inte tillgänglig för utbetalningar.';
 $lang['OrderAffiliatePayouts.!error.status.valid'] = 'Välj en giltig utbetalningsstatus.';
 $lang['OrderAffiliatePayouts.bell.payout_requested.message'] = '%1$s begärde en utbetalning på %2$s';
 $lang['OrderAffiliatePayouts.bell.payout_requested.title'] = 'Begärd utbetalning';

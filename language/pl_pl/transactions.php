@@ -30,6 +30,7 @@ $lang['Transactions.!error.name.length'] = 'Długość nazwy nie może przekracz
 $lang['Transactions.!error.parent_transaction_id.length'] = 'Długość Parent Transaction ID nie może przekraczać 128 znaków.';
 $lang['Transactions.!error.reference_id.length'] = 'Długość identyfikatora referencyjnego nie może przekraczać 128 znaków.';
 $lang['Transactions.!error.status.format'] = 'Nieprawidłowy status transakcji.';
+$lang['Transactions.!error.transaction_id.client_matches'] = 'Nie można było zaksięgować kwot z faktur, ponieważ jedna lub więcej faktur nie dotyczy klienta tej transakcji.';
 $lang['Transactions.!error.transaction_id.currency_matches'] = 'Kwoty faktury nie mogły zostać zastosowane, ponieważ nie pasują do waluty transakcji.';
 $lang['Transactions.!error.transaction_id.exists'] = 'Nieprawidłowy identyfikator transakcji.';
 $lang['Transactions.!error.transaction_id.length'] = 'Długość identyfikatora transakcji nie może przekraczać 128 znaków.';

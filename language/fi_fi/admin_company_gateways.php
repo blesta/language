@@ -9,9 +9,15 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['AdminCompanyGateways.!error.oauth_gateway_invalid'] = 'Valtuuttamiseen tarvittavaa yhdyskäytävää ei ole olemassa.';
+$lang['AdminCompanyGateways.!error.oauth_not_supported'] = 'Yhdyskäytävä ei tue tällaista valtuuttamista.';
+$lang['AdminCompanyGateways.!error.oauth_request_invalid'] = 'Valtuutuspyyntö on virheellinen.';
 $lang['AdminCompanyGateways.!success.default_gateways_updated'] = 'Oletusmaksuportaalit on päivitetty onnistuneesti.';
 $lang['AdminCompanyGateways.!success.installed'] = 'Yhdyskäytävä asennettiin onnistuneesti.';
 $lang['AdminCompanyGateways.!success.manage_updated'] = 'Yhdyskäytävä päivitettiin onnistuneesti.';
+$lang['AdminCompanyGateways.!success.oauth_cancelled'] = 'Käynnissä ollut valtuutus peruutettiin.';
+$lang['AdminCompanyGateways.!success.oauth_disconnected'] = 'Yhteys porttiin katkaistiin onnistuneesti.';
+$lang['AdminCompanyGateways.!success.oauth_revocations_retried'] = 'Aiemmin liitetty tili on irrotettu.';
 $lang['AdminCompanyGateways.!success.uninstalled'] = 'Yhdyskäytävä on poistettu onnistuneesti.';
 $lang['AdminCompanyGateways.!success.upgraded'] = 'Yhdyskäytävän päivitys onnistui.';
 $lang['AdminCompanyGateways.!tab.available'] = 'Saatavilla';
@@ -28,6 +34,8 @@ $lang['AdminCompanyGateways.available.text_merchant_none'] = 'Käytettävissä o
 $lang['AdminCompanyGateways.available.text_merchantach'] = 'ACH';
 $lang['AdminCompanyGateways.available.text_merchantachform'] = 'ACH-mukautettu lomake';
 $lang['AdminCompanyGateways.available.text_merchantachoffsite'] = 'ACH:n ulkopuolella';
+$lang['AdminCompanyGateways.available.text_merchantachstatus'] = 'ACH-tila';
+$lang['AdminCompanyGateways.available.text_merchantachverification'] = 'ACH-todentaminen';
 $lang['AdminCompanyGateways.available.text_merchantcc'] = 'Luottokortti';
 $lang['AdminCompanyGateways.available.text_merchantccform'] = 'Luottokortin mukautettu lomake';
 $lang['AdminCompanyGateways.available.text_merchantccoffsite'] = 'Luottokortti (ulkoinen sivusto)';
@@ -40,6 +48,9 @@ $lang['AdminCompanyGateways.installed.btn_save'] = 'Päivitys';
 $lang['AdminCompanyGateways.installed.btn_uninstall'] = 'Poista asennus';
 $lang['AdminCompanyGateways.installed.btn_upgrade'] = 'Päivitä';
 $lang['AdminCompanyGateways.installed.confirm_uninstall'] = 'Haluatko varmasti poistaa tämän yhdyskäytävän?';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite'] = 'Tämä maksuportti tallentaa maksutiedot palvelimen ulkopuolelle, ja %1$s -sivustolle tallennetut maksutilit on liitetty siihen. Portin uudelleenasennus antaa sille uuden tunnisteen, jolloin nämä maksutilit eivät enää liity siihen ja maksut epäonnistuvat. Haluatko varmasti poistaa tämän maksuportin?';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite_button'] = 'Poista silti';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite_title'] = 'Maksutilit lakkaavat toimimasta';
 $lang['AdminCompanyGateways.installed.heading_default_gateways'] = 'Oletusarvoiset maksupalveluntarjoajat';
 $lang['AdminCompanyGateways.installed.heading_merchant'] = 'Kauppias';
 $lang['AdminCompanyGateways.installed.heading_nonmerchant'] = 'Ei-kauppias';
@@ -52,6 +63,8 @@ $lang['AdminCompanyGateways.installed.text_merchant_none'] = 'Asennettuja maksup
 $lang['AdminCompanyGateways.installed.text_merchantach'] = 'ACH';
 $lang['AdminCompanyGateways.installed.text_merchantachform'] = 'ACH-mukautettu lomake';
 $lang['AdminCompanyGateways.installed.text_merchantachoffsite'] = 'ACH:n ulkopuolella';
+$lang['AdminCompanyGateways.installed.text_merchantachstatus'] = 'ACH-tila';
+$lang['AdminCompanyGateways.installed.text_merchantachverification'] = 'ACH-todentaminen';
 $lang['AdminCompanyGateways.installed.text_merchantcc'] = 'Luottokortti';
 $lang['AdminCompanyGateways.installed.text_merchantccform'] = 'Luottokortin mukautettu lomake';
 $lang['AdminCompanyGateways.installed.text_merchantccoffsite'] = 'Luottokortti (ulkopuolinen sivusto)';

@@ -30,6 +30,7 @@ $lang['Transactions.!error.name.length'] = 'Délka názvu nesmí překročit 32 
 $lang['Transactions.!error.parent_transaction_id.length'] = 'Délka ID nadřazené transakce nesmí překročit 128 znaků.';
 $lang['Transactions.!error.reference_id.length'] = 'Délka referenčního ID nesmí překročit 128 znaků.';
 $lang['Transactions.!error.status.format'] = 'Neplatný stav transakce.';
+$lang['Transactions.!error.transaction_id.client_matches'] = 'Částky faktur nebylo možné zaúčtovat, protože jedna nebo více faktur nepatří klientovi dané transakce.';
 $lang['Transactions.!error.transaction_id.currency_matches'] = 'Částky na faktuře nebylo možné použít, protože neodpovídají měně transakce.';
 $lang['Transactions.!error.transaction_id.exists'] = 'Neplatné ID transakce.';
 $lang['Transactions.!error.transaction_id.length'] = 'Délka ID transakce nesmí překročit 128 znaků.';

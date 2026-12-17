@@ -13,6 +13,7 @@ $lang['AdminLogin.!error.captcha.invalid'] = 'Captcha yang dimasukkan tidak vali
 $lang['AdminLogin.!error.step_up_expired'] = 'Sesi peningkatan telah berakhir.';
 $lang['AdminLogin.!error.unknown_user'] = 'Nama pengguna tersebut tidak dikenali atau kata sandi tidak dapat diatur ulang.';
 $lang['AdminLogin.!info.otp'] = 'Autentikasi Dua Faktor diperlukan untuk pengguna ini. Masukkan OTP (Kata Sandi Sekali Pakai) Anda di bawah ini.';
+$lang['AdminLogin.!info.otp_email'] = 'Telah terdeteksi upaya login dari alamat IP baru. Silakan masukkan kode verifikasi yang telah dikirimkan ke alamat email Anda di bawah ini.';
 $lang['AdminLogin.!info.reset_password'] = 'Masukkan nama pengguna Anda di bawah ini dan tautan sensitif waktu akan dikirimkan melalui email sehingga Anda dapat mengatur kata sandi baru.';
 $lang['AdminLogin.!info.step_up'] = 'Untuk melanjutkan, Anda perlu memverifikasi akses Anda lagi dengan memasukkan kata sandi di bawah ini.';
 $lang['AdminLogin.!info.step_up_otp'] = 'Untuk melanjutkan, Anda perlu memverifikasi akses Anda lagi dengan memasukkan OTP (Kata Sandi Sekali Pakai) Anda di bawah ini.';

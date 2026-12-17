@@ -62,6 +62,7 @@ $lang['AdminCompanyPlugins.settings.event.clients.delete'] = '이 이벤트는 �
 $lang['AdminCompanyPlugins.settings.event.clients.deletenote'] = '이 이벤트는 클라이언트 노트가 삭제될 때 트리거됩니다.';
 $lang['AdminCompanyPlugins.settings.event.clients.edit'] = '이 이벤트는 클라이언트가 업데이트될 때 트리거됩니다.';
 $lang['AdminCompanyPlugins.settings.event.clients.editnote'] = '이 이벤트는 클라이언트 노트가 업데이트될 때 트리거됩니다.';
+$lang['AdminCompanyPlugins.settings.event.clientsearch.getresults'] = '이 이벤트는 클라이언트가 클라이언트 포털에서 검색을 수행할 때 발생합니다.';
 $lang['AdminCompanyPlugins.settings.event.companies.add'] = '이 이벤트는 회사가 생성될 때 트리거됩니다.';
 $lang['AdminCompanyPlugins.settings.event.companies.delete'] = '이 이벤트는 회사가 삭제될 때 트리거됩니다.';
 $lang['AdminCompanyPlugins.settings.event.companies.edit'] = '이 이벤트는 회사가 업데이트될 때 트리거됩니다.';

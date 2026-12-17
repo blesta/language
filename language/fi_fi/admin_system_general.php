@@ -11,8 +11,13 @@
 
 $lang['AdminSystemGeneral.!error.cache_dir'] = 'Välimuistikansion on oltava olemassa oleva, kirjoitusoikeuksin varustettu kansio.';
 $lang['AdminSystemGeneral.!error.cache_dir_marker'] = 'Välimuistikansion muutosta ei voida toteuttaa, koska tiedostoa config/cache.dir.php ei voi kirjoittaa tai poistaa. Myönnä kirjoitusoikeudet config-kansioon (ja kyseiseen tiedostoon, jos sellainen on olemassa) ja yritä uudelleen.';
+$lang['AdminSystemGeneral.!error.dir_not_canonical'] = 'Upload-, temp-, log-, cache- ja root-verkkokansiot on määritettävä absoluuttisina polkuina, eivätkä ne saa sisältää ”.”- tai ”..”-segmenttejä.';
 $lang['AdminSystemGeneral.!error.geoip_mbstring_required'] = 'Tämän ominaisuuden käyttämiseen tarvitaan mbstring-laajennus.';
-$lang['AdminSystemGeneral.!error.upload_dir'] = 'Latauskansio on oltava olemassa ja sen on sijaittava verkkokansion juurikansion ulkopuolella.';
+$lang['AdminSystemGeneral.!error.log_dir'] = 'Lokihakemiston on sijaittava verkkopalvelimen asiakirjajuuren ja Blesta-asennushakemiston ulkopuolella.';
+$lang['AdminSystemGeneral.!error.root_web_dir'] = 'Verkkokansion juurikansio on oltava tämän asennuksen sisältävän verkkopalvelimen asiakirjajuurikansio.';
+$lang['AdminSystemGeneral.!error.root_web_dir_contains_dirs'] = 'Upload-, temp- ja log-kansiot on sijoitettava verkkokansion juurikansion ulkopuolelle.';
+$lang['AdminSystemGeneral.!error.temp_dir'] = 'Väliaikaisen kansion on sijaittava web-palvelimen asiakirjajuuren ja Blesta-asennuskansion ulkopuolella.';
+$lang['AdminSystemGeneral.!error.upload_dir'] = 'Latauskansion on oltava olemassa, ja sen on sijaittava verkkopalvelimen asiakirjajuurikansion ja Blesta-asennuskansion ulkopuolella.';
 $lang['AdminSystemGeneral.!notice.text_open_basedir_description'] = 'PHP:n open_basedir-asetus on käytössä. Tiedostoihin pääsee vain seuraavista poluista: %1$s. Näiden polkujen ulkopuolella oleviin kansioihin ei pääse.';
 $lang['AdminSystemGeneral.!paymenttypes.is_lang'] = 'Valitse tämä valintaruutu vain, jos olet lisännyt tämän maksutyypin kielimääritelmän mukautettuun kielitiedostoon.';
 $lang['AdminSystemGeneral.!paymenttypes.type'] = 'Kun asetuksena on ”veloitus”, tämän maksutyypin mukaiset tapahtumat katsotaan tulopohjaisiksi, kun taas ”hyvitys” ei ole tulopohjainen.';

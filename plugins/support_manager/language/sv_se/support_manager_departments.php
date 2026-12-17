@@ -11,6 +11,7 @@
 
 $lang['SupportManagerDepartments.!error.attachment_types.length'] = 'Listan över bilagetyper får inte vara längre än 255 tecken.';
 $lang['SupportManagerDepartments.!error.auto_delete.format'] = 'Om fältdata ska raderas automatiskt efter stängning av ett ärende måste ställas in på 0 eller 1.';
+$lang['SupportManagerDepartments.!error.box_name.exists'] = 'Mapp "%1$s" i inkorgen finns inte.';
 $lang['SupportManagerDepartments.!error.client_add.format'] = 'Om kunden ska tillåtas att lägga till måste vara 0 eller 1.';
 $lang['SupportManagerDepartments.!error.clients_only.format'] = 'Om klienter ska tillåtas att öppna eller svara på ärenden måste anges till 0 eller 1.';
 $lang['SupportManagerDepartments.!error.close_ticket_interval.format'] = 'Välj ett giltigt slutbiljettintervall.';

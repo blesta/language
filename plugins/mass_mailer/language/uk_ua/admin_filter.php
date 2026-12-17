@@ -47,5 +47,6 @@ $lang['AdminFilter.index.form.service_statuses'] = 'Службові стату�
 $lang['AdminFilter.index.heading.client_filters'] = 'Параметри фільтрації клієнтів';
 $lang['AdminFilter.index.heading.service_filters'] = 'Параметри фільтрації послуг';
 $lang['AdminFilter.index.page_title'] = 'Програма масової розсилки > Фільтр';
+$lang['AdminFilter.index.text.package_keyboard_hint'] = 'Натисніть або скористайтеся клавішами зі стрілками, щоб вибрати пакети; клавіша «Пробіл» — для вибору кількох пакетів; клавіша «Enter» або клавіші зі стрілками — для переміщення їх між списками.';
 $lang['AdminFilter.text.all'] = 'Усе.';
 

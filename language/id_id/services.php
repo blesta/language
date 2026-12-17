@@ -47,6 +47,7 @@ $lang['Services.!error.prorate.format'] = 'Apakah akan melakukan prorata harus d
 $lang['Services.!error.qty.available'] = 'Batas kuantitas tercapai. Jika memungkinkan, silakan pilih jumlah yang lebih kecil.';
 $lang['Services.!error.qty.format'] = 'Kuantitas harus berupa angka.';
 $lang['Services.!error.qty.length'] = 'Panjang kuantitas tidak boleh melebihi 10 karakter.';
+$lang['Services.!error.qty.min'] = 'Jumlahnya harus minimal 1.';
 $lang['Services.!error.service_id.exists'] = 'ID layanan tidak valid.';
 $lang['Services.!error.service_id.has_children'] = 'Layanan ini tidak dapat dihapus karena memiliki layanan anak. Harap batalkan atau hapus layanan ini dan coba lagi.';
 $lang['Services.!error.status.format'] = 'Status tidak valid.';

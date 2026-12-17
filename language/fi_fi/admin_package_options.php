@@ -10,6 +10,8 @@
  */
 
 $lang['AdminPackageOptions.!error.import_file.missing'] = 'Lataa tuontia varten pakettivaihtoehto.';
+$lang['AdminPackageOptions.!error.import_module.missing'] = 'Valitse moduuli, josta haluat tuoda tiedot.';
+$lang['AdminPackageOptions.!error.import_module.not_found'] = 'Valitussa moduulissa ei ole tuontikelpoisia vaihtoehtoja.';
 $lang['AdminPackageOptions.!error.option_delete_in_use'] = 'Pakettivaihtoehtoa ei voi poistaa, koska yksi tai useampi sen arvoista on palvelun käytössä.';
 $lang['AdminPackageOptions.!error.value_image.type'] = 'Asetuksen kuvan on oltava JPEG-, PNG-, GIF- tai WebP-tiedosto.';
 $lang['AdminPackageOptions.!error.value_image.upload'] = 'Optioarvon kuvaa ei voitu ladata.';
@@ -86,15 +88,21 @@ $lang['AdminPackageOptions.addgroup.field_addgroupsubmit'] = 'Luo ryhmä';
 $lang['AdminPackageOptions.addgroup.field_description'] = 'Kuvaus';
 $lang['AdminPackageOptions.addgroup.field_import_file'] = 'Tuo tiedosto';
 $lang['AdminPackageOptions.addgroup.field_importgroupsubmit'] = 'Tuontiryhmä';
+$lang['AdminPackageOptions.addgroup.field_importmodulesubmit'] = 'Tuo moduulista';
+$lang['AdminPackageOptions.addgroup.field_module'] = 'Moduuli';
 $lang['AdminPackageOptions.addgroup.field_name'] = 'Nimi';
 $lang['AdminPackageOptions.addgroup.heading_basic'] = 'Perusasiat';
 $lang['AdminPackageOptions.addgroup.heading_import'] = 'Tuontiryhmä';
+$lang['AdminPackageOptions.addgroup.heading_import_file'] = 'Tuo tiedostosta';
+$lang['AdminPackageOptions.addgroup.heading_import_module'] = 'Tuo moduulista';
 $lang['AdminPackageOptions.addgroup.heading_packages'] = 'Pakettijäsenyys';
 $lang['AdminPackageOptions.addgroup.page_title'] = 'Uusi pakettivaihtoehtoryhmä';
 $lang['AdminPackageOptions.addgroup.tab_add'] = 'Lisää ryhmä';
 $lang['AdminPackageOptions.addgroup.tab_import'] = 'Tuontiryhmä';
 $lang['AdminPackageOptions.addgroup.text_availablepackages'] = 'Saatavilla olevat paketit';
+$lang['AdminPackageOptions.addgroup.text_import_module_info'] = 'Valitse moduuli, jolloin sen määritettävät asetukset tuodaan automaattisesti uutena ryhmänä.';
 $lang['AdminPackageOptions.addgroup.text_memberpackages'] = 'Jäsenpaketit';
+$lang['AdminPackageOptions.addgroup.text_no_modules'] = 'Käytettävissä ei ole moduuleja, joissa olisi määritettävissä olevia asetuksia.';
 $lang['AdminPackageOptions.edit.boxtitle_editoption'] = 'Päivityspaketin vaihtoehto';
 $lang['AdminPackageOptions.edit.categorylink_editoption'] = 'Lisää lisävaihtoehto';
 $lang['AdminPackageOptions.edit.field_addable'] = 'Asiakas voi lisätä';

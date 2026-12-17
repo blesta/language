@@ -12,6 +12,7 @@
 $lang['AdminCompanyThemes.!error.import_file.missing'] = 'Пожалуйста, загрузите тему для импорта.';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_admin'] = 'Импортированная тема не является темой интерфейса администратора.';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_client'] = 'Импортированная тема не является темой клиентского интерфейса.';
+$lang['AdminCompanyThemes.!notice.theme_not_applied'] = 'В настоящее время шаблон клиентской панели Meridian не применяет цвета темы и пользовательский CSS, поэтому цвета и пользовательский CSS, заданные здесь, не отображаются в клиентской панели. Чтобы применить их, включите параметр «Применять цвета темы и пользовательский CSS» в <a href="%1$s">разделе «Внешний вид» &gt; «Шаблон</a>».';
 $lang['AdminCompanyThemes.!success.theme_added'] = 'Тема "%1$s" была успешно добавлена.';
 $lang['AdminCompanyThemes.!success.theme_deleted'] = 'Тема "%1$s" была успешно удалена.';
 $lang['AdminCompanyThemes.!success.theme_updated'] = 'Тема "%1$s" была успешно обновлена.';

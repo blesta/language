@@ -14,6 +14,7 @@ $lang['AdminCompanyPlugins.settings.event.domains.disable'] = 'Dieses Ereignis w
 $lang['AdminCompanyPlugins.settings.event.domains.enable'] = 'Dieses Ereignis wird ausgelöst, wenn eine TLD vom Domain Manager aus aktiviert wird.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatedomainscompanysettingsafter'] = 'Dieses Ereignis wird ausgelöst, nachdem die Unternehmenseinstellungen im Domain Manager aktualisiert wurden.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatepricingafter'] = 'Dieses Ereignis wird ausgelöst, wenn der Preis für eine TLD aktualisiert wird.';
+$lang['OrderPlugin.!error.templates_move_failed'] = 'Verschieben Sie diese Vorlagenpakete für Bestellformulare manuell in den Ordner „ %2$s “, andernfalls wird für alle Bestellformulare, die diese Vorlagen verwenden, die Standardvorlage verwendet: %1$s.';
 $lang['OrderPlugin.action_staff_client.affiliates'] = 'Partner verwalten';
 $lang['OrderPlugin.admin_affiliates.name'] = 'Tochtergesellschaften';
 $lang['OrderPlugin.admin_affiliates.payment_methods'] = 'Partner-Zahlungsmethoden';

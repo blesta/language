@@ -16,6 +16,7 @@ $lang['Affiliates.index.boxtitle_affiliates'] = '제휴사 개요';
 $lang['Affiliates.index.commission_type'] = '지급 수준';
 $lang['Affiliates.index.conversion_fraction'] = '평균 %1$s/%2$s';
 $lang['Affiliates.index.conversion_rate'] = '전환율';
+$lang['Affiliates.index.copy_referral_link'] = '클립보드에 복사';
 $lang['Affiliates.index.field.commission_fixed'] = '%1$s 만기된 추천 건마다 1회 지급';
 $lang['Affiliates.index.field.commission_percentage'] = '성숙된 각 추천의 %1$s';
 $lang['Affiliates.index.inactive'] = '이 제휴사는 비활성 상태로 표시되어 있습니다.';

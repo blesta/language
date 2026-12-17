@@ -11,6 +11,7 @@
 
 $lang['Orders.!success.order_canceled'] = 'Pesanan berhasil dibatalkan.';
 $lang['Orders.index.boxtitle_orders'] = 'Riwayat Pesanan';
+$lang['Orders.index.confirm_cancel'] = 'Apakah Anda yakin ingin membatalkan pesanan ini?';
 $lang['Orders.index.heading_date_ordered'] = 'Tanggal Dipesan';
 $lang['Orders.index.heading_invoice_number'] = 'Faktur #';
 $lang['Orders.index.heading_options'] = 'Tindakan';
@@ -21,7 +22,7 @@ $lang['Orders.index.heading_total'] = 'Total';
 $lang['Orders.index.no_results'] = 'Anda tidak memiliki pesanan apa pun.';
 $lang['Orders.index.option_cancel'] = 'Batal';
 $lang['Orders.index.option_view'] = 'Melihat';
-$lang['Orders.view.boxtitle_view_order'] = 'Lihat Pesanan';
+$lang['Orders.view.boxtitle_view_order'] = 'Nomor Pesanan #%1$s';
 $lang['Orders.view.field_back_order_history'] = 'Kembali ke Riwayat Pemesanan';
 $lang['Orders.view.heading_amount'] = 'Jumlah';
 $lang['Orders.view.heading_applied'] = 'Diterapkan';
@@ -46,5 +47,6 @@ $lang['Orders.view.no_services'] = 'Tidak ada layanan yang terkait dengan pesana
 $lang['Orders.view.no_transactions'] = 'Tidak ada transaksi yang terkait dengan pesanan ini.';
 $lang['Orders.view.option_manage'] = 'Mengelola';
 $lang['Orders.view.option_view'] = 'Melihat';
+$lang['Orders.view.page_title'] = 'Nomor Pesanan #%1$s';
 $lang['Orders.view.recurring_term'] = '%1$s %2$s @ %3$s';
 

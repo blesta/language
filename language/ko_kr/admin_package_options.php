@@ -10,6 +10,8 @@
  */
 
 $lang['AdminPackageOptions.!error.import_file.missing'] = '가져올 패키지 옵션을 업로드하세요.';
+$lang['AdminPackageOptions.!error.import_module.missing'] = '가져올 모듈을 선택해 주세요.';
+$lang['AdminPackageOptions.!error.import_module.not_found'] = '선택한 모듈에는 가져올 수 있는 옵션이 포함되어 있지 않습니다.';
 $lang['AdminPackageOptions.!error.option_delete_in_use'] = '패키지 옵션의 값 중 하나 이상이 서비스에서 사용 중이므로 삭제할 수 없습니다.';
 $lang['AdminPackageOptions.!error.value_image.type'] = '옵션 값 이미지는 JPEG, PNG, GIF 또는 WebP 파일이어야 합니다.';
 $lang['AdminPackageOptions.!error.value_image.upload'] = '옵션 값 이미지를 업로드할 수 없습니다.';
@@ -86,15 +88,21 @@ $lang['AdminPackageOptions.addgroup.field_addgroupsubmit'] = '그룹 만들기';
 $lang['AdminPackageOptions.addgroup.field_description'] = '설명';
 $lang['AdminPackageOptions.addgroup.field_import_file'] = '파일 가져오기';
 $lang['AdminPackageOptions.addgroup.field_importgroupsubmit'] = '그룹 가져오기';
+$lang['AdminPackageOptions.addgroup.field_importmodulesubmit'] = '모듈에서 가져오기';
+$lang['AdminPackageOptions.addgroup.field_module'] = '모듈';
 $lang['AdminPackageOptions.addgroup.field_name'] = '이름';
 $lang['AdminPackageOptions.addgroup.heading_basic'] = '기본';
 $lang['AdminPackageOptions.addgroup.heading_import'] = '그룹 가져오기';
+$lang['AdminPackageOptions.addgroup.heading_import_file'] = '파일에서 가져오기';
+$lang['AdminPackageOptions.addgroup.heading_import_module'] = '모듈에서 가져오기';
 $lang['AdminPackageOptions.addgroup.heading_packages'] = '패키지 멤버십';
 $lang['AdminPackageOptions.addgroup.page_title'] = '새로운 패키지 옵션 그룹';
 $lang['AdminPackageOptions.addgroup.tab_add'] = '그룹 추가';
 $lang['AdminPackageOptions.addgroup.tab_import'] = '그룹 가져오기';
 $lang['AdminPackageOptions.addgroup.text_availablepackages'] = '사용 가능한 패키지';
+$lang['AdminPackageOptions.addgroup.text_import_module_info'] = '모듈을 선택하면 해당 모듈의 구성 가능한 옵션이 새로운 그룹으로 자동으로 가져옵니다.';
 $lang['AdminPackageOptions.addgroup.text_memberpackages'] = '멤버 패키지';
+$lang['AdminPackageOptions.addgroup.text_no_modules'] = '구성 가능한 옵션이 있는 모듈이 없습니다.';
 $lang['AdminPackageOptions.edit.boxtitle_editoption'] = '업데이트 패키지 옵션';
 $lang['AdminPackageOptions.edit.categorylink_editoption'] = '추가 옵션 추가';
 $lang['AdminPackageOptions.edit.field_addable'] = '클라이언트 추가 가능';

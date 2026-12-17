@@ -15,5 +15,6 @@ $lang['GatewayManager.!error.currencies.not_default'] = 'يتم استخدام �
 $lang['GatewayManager.!error.currencies[].exists'] = 'لا تقبل هذه البوابة عملة واحدة على الأقل.';
 $lang['GatewayManager.!error.currencies[].in_use'] = 'عملة واحدة على الأقل قيد الاستخدام حالياً من قبل بوابة أخرى.';
 $lang['GatewayManager.!error.name.valid'] = 'الاسم غير صالح.';
+$lang['GatewayManager.!error.upgrade.exception'] = 'تعذر ترقية بوابة %1$s الخاصة بالشركة رقم%2$s: %3$s';
 $lang['GatewayManager.!error.version.valid'] = 'الإصدار غير صالح.';
 

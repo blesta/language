@@ -11,6 +11,7 @@
 
 $lang['AdminSettings.!success.settings_updated'] = 'Настройките за партньорски услуги са актуализирани.';
 $lang['AdminSettings.settings.boxtitle_settings'] = 'Общи настройки';
+$lang['AdminSettings.settings.field_allow_currency_selection'] = 'Разрешаване на избор на валута за изплащане';
 $lang['AdminSettings.settings.field_commission_amount'] = 'Размер на комисионата';
 $lang['AdminSettings.settings.field_commission_type'] = 'Вид на комисията';
 $lang['AdminSettings.settings.field_cookie_tld'] = 'Продължителност на бисквитките (в дни)';
@@ -24,6 +25,7 @@ $lang['AdminSettings.settings.field_withdrawal_currency'] = 'Валута на �
 $lang['AdminSettings.settings.submit_cancel'] = 'Отмяна на';
 $lang['AdminSettings.settings.submit_settings'] = 'Запазване на настройките';
 $lang['AdminSettings.settings.text_inheritance'] = 'Настройките на филиала на компанията се наследяват от новосъздадените филиали, но след това се отменят от настройките на отделните филиали.';
+$lang['AdminSettings.settings.tooltip_allow_currency_selection'] = 'Дали партньорите могат да поискат изплащане във валута, различна от валутата, в която се извършват тегленията. Дадена валута може да бъде избрана само ако е конфигурирана за тази компания и нейният обменен курс се различава от този на валутата за теглене, тъй като валутите с един и същ обменен курс се изплащат в съотношение 1:1.';
 $lang['AdminSettings.settings.tooltip_commission_type'] = 'Методът на изчисление, използван за определяне на комисионата за препращане.  Фиксирана стойност за поръчка или процент от общата сума на поръчката.';
 $lang['AdminSettings.settings.tooltip_cookie_tld'] = 'Дните, в които бисквитката на афилиейта остава валидна след проследяване на препращаща връзка.';
 $lang['AdminSettings.settings.tooltip_maturity_days'] = 'Броят на дните, в които след плащането настъпва падежът на дадено препращане и то става достъпно за изплащане.';

@@ -87,6 +87,7 @@ $lang['Invoices.!line_item.service_setup_fee_description'] = '%1$s - %2$s 设置
 $lang['Invoices.!note_private.line_item'] = '- %1$s @ %2$s: %3$s';
 $lang['Invoices.!note_private.removed_lines'] = '删除细列项目：';
 $lang['Invoices.!note_private.service_cancel_date'] = '服务 #%1$s 已取消 %2$s。';
+$lang['Invoices.!note_private.service_cancel_renewal'] = '已移除服务 #%1$s 的续订，因为该服务将被取消%2$s 。';
 $lang['Invoices.cache_methods.json'] = 'JSON';
 $lang['Invoices.cache_methods.json_pdf'] = 'JSON + PDF';
 $lang['Invoices.cache_methods.none'] = '无';

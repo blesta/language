@@ -10,4 +10,5 @@
  */
 
 $lang['OrderFormController.!notice.items_removed'] = 'פריטים מסוימים הוסרו מהעגלה שלך בשל מגבלות על גודל החבילה';
+$lang['OrderFormController.domain_group.name'] = 'דומיינים';
 

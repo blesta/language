@@ -12,6 +12,7 @@
 $lang['AdminCompanyThemes.!error.import_file.missing'] = 'Παρακαλούμε ανεβάστε ένα θέμα για εισαγωγή.';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_admin'] = 'Το εισαγόμενο θέμα δεν είναι θέμα διεπαφής διαχειριστή.';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_client'] = 'Το εισαγόμενο θέμα δεν είναι θέμα διεπαφής πελάτη.';
+$lang['AdminCompanyThemes.!notice.theme_not_applied'] = 'Το πρότυπο πελάτη του Meridian δεν εφαρμόζει προς το παρόν τα χρώματα του θέματος ή το προσαρμοσμένο CSS, οπότε τα χρώματα και το προσαρμοσμένο CSS που έχουν οριστεί εδώ δεν έχουν καμία επίδραση στην περιοχή του πελάτη. Για να τα εφαρμόσετε, ενεργοποιήστε την επιλογή «Εφαρμογή χρωμάτων θέματος και προσαρμοσμένου CSS» στην ενότητα <a href="%1$s">«Εμφάνιση και αίσθηση» &gt; «Πρότυπο</a>».';
 $lang['AdminCompanyThemes.!success.theme_added'] = 'Το θέμα "%1$s" προστέθηκε επιτυχώς.';
 $lang['AdminCompanyThemes.!success.theme_deleted'] = 'Το θέμα "%1$s" διαγράφηκε επιτυχώς.';
 $lang['AdminCompanyThemes.!success.theme_updated'] = 'Το θέμα "%1$s" ενημερώθηκε επιτυχώς.';

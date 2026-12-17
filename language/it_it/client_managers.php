@@ -46,6 +46,7 @@ $lang['ClientManagers.index.heading_status'] = 'Stato';
 $lang['ClientManagers.index.no_results'] = 'Non avete invitato nessun utente a gestire questo account.';
 $lang['ClientManagers.index.option_edit'] = 'Modifica';
 $lang['ClientManagers.index.option_revoke'] = 'Revocare';
+$lang['ClientManagers.index.page_title'] = 'Dirigenti';
 $lang['ClientManagers.index.text_status_accepted'] = 'Accettato';
 $lang['ClientManagers.index.text_status_pending'] = 'In attesa';
 $lang['ClientManagers.invite.boxtitle_management_invitation'] = 'Invito alla gestione';

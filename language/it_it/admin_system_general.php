@@ -11,8 +11,13 @@
 
 $lang['AdminSystemGeneral.!error.cache_dir'] = 'La directory della cache deve essere una directory esistente scrivibile.';
 $lang['AdminSystemGeneral.!error.cache_dir_marker'] = 'La modifica della cartella della cache non può essere applicata perché il file marker in config/cache.dir.php non può essere scritto o rimosso. Si conceda il permesso di scrittura alla cartella config (e al file marker, se esiste) e si riprovi.';
+$lang['AdminSystemGeneral.!error.dir_not_canonical'] = 'Le directory web "upload", "temp", "log", "cache" e "root" devono essere percorsi assoluti e non devono contenere segmenti "." o "..".';
 $lang['AdminSystemGeneral.!error.geoip_mbstring_required'] = 'Per questa funzione è necessaria l\'estensione mbstring.';
-$lang['AdminSystemGeneral.!error.upload_dir'] = 'La directory di upload deve esistere ed essere esterna alla directory web principale.';
+$lang['AdminSystemGeneral.!error.log_dir'] = 'La directory dei log deve trovarsi al di fuori della radice dei documenti del server web e della directory di installazione di Blesta.';
+$lang['AdminSystemGeneral.!error.root_web_dir'] = 'La directory web principale deve essere la directory principale dei documenti del server web che ospita questa installazione.';
+$lang['AdminSystemGeneral.!error.root_web_dir_contains_dirs'] = 'Le directory "upload", "temp" e "log" devono trovarsi al di fuori della directory principale del sito web.';
+$lang['AdminSystemGeneral.!error.temp_dir'] = 'La directory temporanea deve trovarsi al di fuori della radice dei documenti del server web e della directory di installazione di Blesta.';
+$lang['AdminSystemGeneral.!error.upload_dir'] = 'La directory di caricamento deve esistere e trovarsi al di fuori della radice dei documenti del server web e della directory di installazione di Blesta.';
 $lang['AdminSystemGeneral.!notice.text_open_basedir_description'] = 'PHP open_basedir è abilitato. L\'accesso ai file è limitato a: %1$s. Non è possibile accedere alle directory al di fuori di questi percorsi.';
 $lang['AdminSystemGeneral.!paymenttypes.is_lang'] = 'Selezionare questa casella solo se è stata aggiunta una definizione di lingua per questo tipo di pagamento nel file di lingua personalizzato.';
 $lang['AdminSystemGeneral.!paymenttypes.type'] = 'Se impostato su addebito, le transazioni che utilizzano questo tipo di pagamento sono considerate basate sul reddito, mentre quelle a credito sono non basate sul reddito.';

@@ -21,5 +21,6 @@ $lang['ModuleManager.!error.module_rows[].valid'] = 'Jeden nebo více zadaných 
 $lang['ModuleManager.!error.name.empty'] = 'Je třeba zadat název skupiny.';
 $lang['ModuleManager.!error.name.valid'] = 'Název je neplatný.';
 $lang['ModuleManager.!error.type_id.valid'] = 'ID typu je neplatné.';
+$lang['ModuleManager.!error.upgrade.exception'] = 'Modul „ %1$s “ nebylo možné aktualizovat pro společnost č.%2$s: %3$s';
 $lang['ModuleManager.!error.version.valid'] = 'Verze je neplatná.';
 

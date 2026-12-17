@@ -46,6 +46,7 @@ $lang['ClientManagers.index.heading_status'] = 'סטטוס';
 $lang['ClientManagers.index.no_results'] = 'לא הזמנת אף משתמש לנהל את החשבון הזה.';
 $lang['ClientManagers.index.option_edit'] = 'ערוך';
 $lang['ClientManagers.index.option_revoke'] = 'לבטל';
+$lang['ClientManagers.index.page_title'] = 'מנהלים';
 $lang['ClientManagers.index.text_status_accepted'] = 'התקבל';
 $lang['ClientManagers.index.text_status_pending'] = 'בהמתנה';
 $lang['ClientManagers.invite.boxtitle_management_invitation'] = 'הזמנה מטעם ההנהלה';

@@ -18,6 +18,7 @@ $lang['OrderAffiliatePayouts.!error.payout_id.exists'] = 'ID di pagamento non va
 $lang['OrderAffiliatePayouts.!error.requested_amount.format'] = 'L\'importo richiesto deve essere un numero.';
 $lang['OrderAffiliatePayouts.!error.requested_amount.valid'] = 'L\'importo richiesto non rientra nei limiti di pagamento.';
 $lang['OrderAffiliatePayouts.!error.requested_currency.length'] = 'Il codice valuta richiesto deve essere di 3 caratteri.';
+$lang['OrderAffiliatePayouts.!error.requested_currency.valid'] = 'La valuta richiesta non è disponibile per i prelievi.';
 $lang['OrderAffiliatePayouts.!error.status.valid'] = 'Selezionare uno stato di pagamento valido.';
 $lang['OrderAffiliatePayouts.bell.payout_requested.message'] = '%1$s ha richiesto un pagamento di %2$s';
 $lang['OrderAffiliatePayouts.bell.payout_requested.title'] = 'Pagamento richiesto';

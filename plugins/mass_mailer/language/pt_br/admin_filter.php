@@ -47,5 +47,6 @@ $lang['AdminFilter.index.form.service_statuses'] = 'Status do serviço';
 $lang['AdminFilter.index.heading.client_filters'] = 'Opções de filtragem de clientes';
 $lang['AdminFilter.index.heading.service_filters'] = 'Opções de filtragem de serviços';
 $lang['AdminFilter.index.page_title'] = 'Correio eletrônico em massa > Filtro';
+$lang['AdminFilter.index.text.package_keyboard_hint'] = 'Clique ou use as setas do teclado para escolher os pacotes; pressione a barra de espaço para selecionar mais de um e use a tecla Enter ou as setas do teclado para movê-los entre as listas.';
 $lang['AdminFilter.text.all'] = 'Todos';
 

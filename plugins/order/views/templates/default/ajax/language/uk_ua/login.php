@@ -1,0 +1,13 @@
+<?php
+/**
+ * Login
+ *
+ * @package blesta
+ * @subpackage blesta.language.uk_ua
+ * @copyright Copyright (c) 2026, Phillips Data, Inc.
+ * @license http://www.blesta.com/license/ The Blesta License Agreement
+ * @link http://www.blesta.com/ Blesta
+ */
+
+$lang['Login.!error.username.auth'] = 'Не знайдено жодних збігів для цієї комбінації імені користувача та пароля.';
+

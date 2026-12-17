@@ -16,6 +16,7 @@ $lang['Affiliates.index.boxtitle_affiliates'] = 'סקירה כללית על תו
 $lang['Affiliates.index.commission_type'] = 'רמת התשלום';
 $lang['Affiliates.index.conversion_fraction'] = '%1$s/%2$s בממוצע';
 $lang['Affiliates.index.conversion_rate'] = 'שיעור המרה';
+$lang['Affiliates.index.copy_referral_link'] = 'העתק ללוח';
 $lang['Affiliates.index.field.commission_fixed'] = '%1$s תשלום חד-פעמי עבור כל הפניה שהבשילה';
 $lang['Affiliates.index.field.commission_percentage'] = '%1$s של כל הפניה שהבשילה';
 $lang['Affiliates.index.inactive'] = 'שותף זה סומן כלא פעיל.';

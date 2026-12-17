@@ -10,7 +10,9 @@
  */
 
 $lang['Ispconfig.!error.account_limit_valid'] = 'Rekeninglimiet moet leeg gelaten worden (voor onbeperkte rekeningen) of ingesteld worden op een geheel getal.';
+$lang['Ispconfig.!error.api.client_not_found'] = 'De ISPConfig-client "%1$s" kon niet worden gevonden.';
 $lang['Ispconfig.!error.api.internal'] = 'Er is een interne fout opgetreden of de server heeft niet gereageerd op de aanvraag.';
+$lang['Ispconfig.!error.api.shared_client'] = 'De ISPConfig-client "%1$s" wordt door een andere dienst gebruikt, dus het aanpassen van het limietensjabloon zou gevolgen hebben voor beide. Pas de limieten in plaats daarvan aan in ISPConfig, of wijzig het pakket zonder de module te gebruiken.';
 $lang['Ispconfig.!error.host_name_valid'] = 'De hostnaam lijkt ongeldig te zijn.';
 $lang['Ispconfig.!error.ispconfig_domain.format'] = 'Voer een geldige domeinnaam in, bijvoorbeeld domain.com.';
 $lang['Ispconfig.!error.ispconfig_domain.test'] = 'Domeinnaam kan niet beginnen met \'test\'.';

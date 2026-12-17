@@ -46,6 +46,7 @@ $lang['ClientManagers.index.heading_status'] = '现状';
 $lang['ClientManagers.index.no_results'] = '您尚未邀请任何用户管理此账户。';
 $lang['ClientManagers.index.option_edit'] = '编辑';
 $lang['ClientManagers.index.option_revoke'] = '撤销';
+$lang['ClientManagers.index.page_title'] = '经理们';
 $lang['ClientManagers.index.text_status_accepted'] = '已接受';
 $lang['ClientManagers.index.text_status_pending'] = '待定';
 $lang['ClientManagers.invite.boxtitle_management_invitation'] = '管理层邀请';

@@ -62,6 +62,7 @@ $lang['AdminCompanyPlugins.settings.event.clients.delete'] = 'Deze gebeurtenis w
 $lang['AdminCompanyPlugins.settings.event.clients.deletenote'] = 'Deze gebeurtenis wordt geactiveerd wanneer een klantnotitie wordt verwijderd.';
 $lang['AdminCompanyPlugins.settings.event.clients.edit'] = 'Deze gebeurtenis wordt geactiveerd wanneer een client wordt bijgewerkt.';
 $lang['AdminCompanyPlugins.settings.event.clients.editnote'] = 'Deze gebeurtenis wordt geactiveerd wanneer een klantnotitie wordt bijgewerkt.';
+$lang['AdminCompanyPlugins.settings.event.clientsearch.getresults'] = 'Deze gebeurtenis wordt geactiveerd wanneer een klant een zoekopdracht uitvoert in het klantenportaal.';
 $lang['AdminCompanyPlugins.settings.event.companies.add'] = 'Deze gebeurtenis wordt geactiveerd wanneer een bedrijf wordt aangemaakt.';
 $lang['AdminCompanyPlugins.settings.event.companies.delete'] = 'Deze gebeurtenis wordt geactiveerd wanneer een bedrijf wordt verwijderd.';
 $lang['AdminCompanyPlugins.settings.event.companies.edit'] = 'Deze gebeurtenis wordt geactiveerd wanneer een bedrijf wordt bijgewerkt.';

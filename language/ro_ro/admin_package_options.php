@@ -10,6 +10,8 @@
  */
 
 $lang['AdminPackageOptions.!error.import_file.missing'] = 'Vă rugăm să încărcați o opțiune de pachet pentru import.';
+$lang['AdminPackageOptions.!error.import_module.missing'] = 'Vă rugăm să selectați un modul din care doriți să importați.';
+$lang['AdminPackageOptions.!error.import_module.not_found'] = 'Modulul selectat nu conține opțiuni care pot fi importate.';
 $lang['AdminPackageOptions.!error.option_delete_in_use'] = 'Opțiunea pachet nu poate fi ștearsă deoarece una sau mai multe dintre valorile sale sunt utilizate de un serviciu.';
 $lang['AdminPackageOptions.!error.value_image.type'] = 'Imaginea valorii opțiunii trebuie să fie un fișier JPEG, PNG, GIF sau WebP.';
 $lang['AdminPackageOptions.!error.value_image.upload'] = 'Imaginea valorii opțiunii nu a putut fi încărcată.';
@@ -86,15 +88,21 @@ $lang['AdminPackageOptions.addgroup.field_addgroupsubmit'] = 'Creați un grup';
 $lang['AdminPackageOptions.addgroup.field_description'] = 'Descriere';
 $lang['AdminPackageOptions.addgroup.field_import_file'] = 'Fișier de import';
 $lang['AdminPackageOptions.addgroup.field_importgroupsubmit'] = 'Grup de import';
+$lang['AdminPackageOptions.addgroup.field_importmodulesubmit'] = 'Import din modul';
+$lang['AdminPackageOptions.addgroup.field_module'] = 'Modul';
 $lang['AdminPackageOptions.addgroup.field_name'] = 'Nume';
 $lang['AdminPackageOptions.addgroup.heading_basic'] = 'De bază';
 $lang['AdminPackageOptions.addgroup.heading_import'] = 'Grup de import';
+$lang['AdminPackageOptions.addgroup.heading_import_file'] = 'Import din fișier';
+$lang['AdminPackageOptions.addgroup.heading_import_module'] = 'Import din modul';
 $lang['AdminPackageOptions.addgroup.heading_packages'] = 'Pachet de membru';
 $lang['AdminPackageOptions.addgroup.page_title'] = 'Grup de opțiuni pentru noul pachet';
 $lang['AdminPackageOptions.addgroup.tab_add'] = 'Adaugă grup';
 $lang['AdminPackageOptions.addgroup.tab_import'] = 'Grup de import';
 $lang['AdminPackageOptions.addgroup.text_availablepackages'] = 'Pachete disponibile';
+$lang['AdminPackageOptions.addgroup.text_import_module_info'] = 'Selectați un modul pentru a importa automat opțiunile sale configurabile ca un grup nou.';
 $lang['AdminPackageOptions.addgroup.text_memberpackages'] = 'Pachete pentru membri';
+$lang['AdminPackageOptions.addgroup.text_no_modules'] = 'Nu sunt disponibile module cu opțiuni configurabile.';
 $lang['AdminPackageOptions.edit.boxtitle_editoption'] = 'Opțiunea de actualizare a pachetului';
 $lang['AdminPackageOptions.edit.categorylink_editoption'] = 'Adăugați o opțiune suplimentară';
 $lang['AdminPackageOptions.edit.field_addable'] = 'Clientul poate adăuga';

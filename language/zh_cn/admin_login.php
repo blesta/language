@@ -13,6 +13,7 @@ $lang['AdminLogin.!error.captcha.invalid'] = '输入的验证码无效。请重�
 $lang['AdminLogin.!error.step_up_expired'] = '阶梯教室已过期。';
 $lang['AdminLogin.!error.unknown_user'] = '用户名无法识别或密码无法重置。';
 $lang['AdminLogin.!info.otp'] = '此用户需要双因素身份验证。请在下面输入您的 OTP（一次性密码）。';
+$lang['AdminLogin.!info.otp_email'] = '检测到来自新IP地址的登录请求。请在下方输入已发送至您邮箱的验证码。';
 $lang['AdminLogin.!info.reset_password'] = '请在下面输入您的用户名，我们将通过电子邮件向您发送一个具有时效性的链接，以便您设置新密码。';
 $lang['AdminLogin.!info.step_up'] = '若要继续，请在下方输入密码，再次验证您的访问权限。';
 $lang['AdminLogin.!info.step_up_otp'] = '若要继续，请在下面输入您的 OTP（一次性密码），再次验证您的访问权限。';

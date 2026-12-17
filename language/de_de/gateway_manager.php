@@ -15,5 +15,6 @@ $lang['GatewayManager.!error.currencies.not_default'] = 'Dieses Gateway wird als
 $lang['GatewayManager.!error.currencies[].exists'] = 'Mindestens eine Währung wird von diesem Gateway nicht akzeptiert.';
 $lang['GatewayManager.!error.currencies[].in_use'] = 'Mindestens eine Währung wird derzeit von einem anderen Gateway verwendet.';
 $lang['GatewayManager.!error.name.valid'] = 'Der Name ist ungültig.';
+$lang['GatewayManager.!error.upgrade.exception'] = 'Das Gateway „ %1$s “ konnte für das Unternehmen Nr.%2$s nicht aktualisiert werden: %3$s';
 $lang['GatewayManager.!error.version.valid'] = 'Version ist ungültig.';
 

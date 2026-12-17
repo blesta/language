@@ -47,5 +47,6 @@ $lang['AdminFilter.index.form.service_statuses'] = '서비스 상태';
 $lang['AdminFilter.index.heading.client_filters'] = '클라이언트 필터링 옵션';
 $lang['AdminFilter.index.heading.service_filters'] = '서비스 필터링 옵션';
 $lang['AdminFilter.index.page_title'] = '대량 메일 발송 > 필터';
+$lang['AdminFilter.index.text.package_keyboard_hint'] = '클릭하거나 화살표 키를 사용하여 패키지를 선택하고, 스페이스 키를 눌러 여러 개를 선택한 다음, Enter 키나 화살표 버튼을 사용하여 목록 간에 이동할 수 있습니다.';
 $lang['AdminFilter.text.all'] = '모두';
 

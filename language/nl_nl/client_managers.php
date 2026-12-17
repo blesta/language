@@ -46,6 +46,7 @@ $lang['ClientManagers.index.heading_status'] = 'Status';
 $lang['ClientManagers.index.no_results'] = 'Je hebt geen gebruikers uitgenodigd om deze account te beheren.';
 $lang['ClientManagers.index.option_edit'] = 'Bewerk';
 $lang['ClientManagers.index.option_revoke'] = 'Intrekken';
+$lang['ClientManagers.index.page_title'] = 'Managers';
 $lang['ClientManagers.index.text_status_accepted'] = 'Geaccepteerd';
 $lang['ClientManagers.index.text_status_pending'] = 'In afwachting van';
 $lang['ClientManagers.invite.boxtitle_management_invitation'] = 'Management Uitnodiging';

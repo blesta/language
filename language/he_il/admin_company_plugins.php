@@ -62,6 +62,7 @@ $lang['AdminCompanyPlugins.settings.event.clients.delete'] = 'אירוע זה מ
 $lang['AdminCompanyPlugins.settings.event.clients.deletenote'] = 'אירוע זה מופעל כאשר הערה של לקוח נמחקת.';
 $lang['AdminCompanyPlugins.settings.event.clients.edit'] = 'אירוע זה מופעל כאשר מתבצע עדכון של לקוח.';
 $lang['AdminCompanyPlugins.settings.event.clients.editnote'] = 'אירוע זה מופעל כאשר מתבצע עדכון בהערת לקוח.';
+$lang['AdminCompanyPlugins.settings.event.clientsearch.getresults'] = 'אירוע זה מופעל כאשר לקוח מבצע חיפוש בפורטל הלקוחות.';
 $lang['AdminCompanyPlugins.settings.event.companies.add'] = 'אירוע זה מופעל עם הקמת החברה.';
 $lang['AdminCompanyPlugins.settings.event.companies.delete'] = 'אירוע זה מופעל כאשר מחקים חברה.';
 $lang['AdminCompanyPlugins.settings.event.companies.edit'] = 'אירוע זה מופעל כאשר מתבצע עדכון של חברה.';

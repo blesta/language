@@ -12,10 +12,17 @@
 $lang['Coingate.!error.api_key.empty'] = 'API-avain ei saa olla tyhjä';
 $lang['Coingate.!error.api_secret.empty'] = 'API-salasana ei saa olla tyhjä';
 $lang['Coingate.!error.app_id.empty'] = 'Sovelluksen tunnusta ei saa jättää tyhjäksi.';
+$lang['Coingate.!error.client.invalid'] = 'CoinGate-tilauksessa ei mainita kelvollista asiakasta.';
 $lang['Coingate.!error.failed.response'] = 'Tapahtumaa ei voitu käsitellä.';
+$lang['Coingate.!error.invoices.invalid'] = 'CoinGate-tilauksessa mainittuja laskuja ei voitu tarkistaa, joten maksua ei kirjattu.';
+$lang['Coingate.!error.order.malformed'] = 'Tarkistusta varten haettu CoinGate-tilaus on puutteellinen.';
+$lang['Coingate.!error.order.missing'] = 'Ilmoituksessa ei mainittu mitään CoinGate-tilausta.';
+$lang['Coingate.!error.order.not_found'] = 'CoinGate ilmoittaa, ettei ilmoituksessa mainitulla tunnisteella ole tilausta.';
+$lang['Coingate.!error.order.unavailable'] = 'CoinGate-tilausta ei voitu hakea tarkistusta varten. Ilmoitusta tulisi yrittää uudelleen.';
 $lang['Coingate.!error.payment.canceled'] = 'Tapahtuma on peruutettu, eikä sitä voitu käsitellä.';
 $lang['Coingate.!error.payment.expired'] = 'Tapahtuman voimassaoloaika on päättynyt, eikä sitä voitu käsitellä.';
 $lang['Coingate.!error.payment.invalid'] = 'Tapahtuma on virheellinen, eikä sitä voitu käsitellä.';
+$lang['Coingate.!error.token.invalid'] = 'Takaisinsoittotunnus ei ole kelvollinen CoinGate-tilauksessa.';
 $lang['Coingate.api_key'] = 'API-avain';
 $lang['Coingate.api_secret'] = 'API-salasana';
 $lang['Coingate.app_id'] = 'Sovelluksen tunnus';

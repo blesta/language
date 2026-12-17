@@ -10,6 +10,7 @@
  */
 
 $lang['ClientMain.index.any'] = 'أي';
+$lang['ClientMain.index.boxtitle_recent_tickets'] = 'تذاكر الدعم الحديثة';
 $lang['ClientMain.index.boxtitle_tickets'] = 'التذاكر';
 $lang['ClientMain.index.category_closed'] = 'مغلق';
 $lang['ClientMain.index.category_open'] = 'مفتوح';
@@ -32,5 +33,6 @@ $lang['ClientMain.index.minutes'] = '%1$s الدقائق';
 $lang['ClientMain.index.no_results'] = 'لا توجد حالياً أي تذاكر بهذه الحالة.';
 $lang['ClientMain.index.option_close'] = 'إغلاق';
 $lang['ClientMain.index.option_reply'] = 'الرد';
+$lang['ClientMain.index.option_view'] = 'عرض';
 $lang['ClientMain.index.page_title'] = 'الدعم &gt; التذاكر';
 

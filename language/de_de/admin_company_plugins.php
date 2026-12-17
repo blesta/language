@@ -62,6 +62,7 @@ $lang['AdminCompanyPlugins.settings.event.clients.delete'] = 'Dieses Ereignis wi
 $lang['AdminCompanyPlugins.settings.event.clients.deletenote'] = 'Dieses Ereignis wird ausgelöst, wenn eine Kundennotiz gelöscht wird.';
 $lang['AdminCompanyPlugins.settings.event.clients.edit'] = 'Dieses Ereignis wird ausgelöst, wenn ein Client aktualisiert wird.';
 $lang['AdminCompanyPlugins.settings.event.clients.editnote'] = 'Dieses Ereignis wird ausgelöst, wenn eine Kundennotiz aktualisiert wird.';
+$lang['AdminCompanyPlugins.settings.event.clientsearch.getresults'] = 'Dieses Ereignis wird ausgelöst, wenn ein Kunde im Kundenportal eine Suche durchführt.';
 $lang['AdminCompanyPlugins.settings.event.companies.add'] = 'Dieses Ereignis wird ausgelöst, wenn ein Unternehmen gegründet wird.';
 $lang['AdminCompanyPlugins.settings.event.companies.delete'] = 'Dieses Ereignis wird ausgelöst, wenn ein Unternehmen gelöscht wird.';
 $lang['AdminCompanyPlugins.settings.event.companies.edit'] = 'Dieses Ereignis wird ausgelöst, wenn ein Unternehmen aktualisiert wird.';

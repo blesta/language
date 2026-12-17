@@ -14,6 +14,7 @@ $lang['AdminCompanyPlugins.settings.event.domains.disable'] = '当域名管理�
 $lang['AdminCompanyPlugins.settings.event.domains.enable'] = '从域管理器启用 TLD 时触发该事件。';
 $lang['AdminCompanyPlugins.settings.event.domains.updatedomainscompanysettingsafter'] = '此事件会在网域管理器公司设置更新后触发。';
 $lang['AdminCompanyPlugins.settings.event.domains.updatepricingafter'] = '该事件在 TLD 的定价更新后触发。';
+$lang['OrderPlugin.!error.templates_move_failed'] = '请手动将这些订单表单模板包移动到%2$s ，否则任何使用这些模板的订单表单都将回退到默认模板：%1$s 。';
 $lang['OrderPlugin.action_staff_client.affiliates'] = '管理联属会员';
 $lang['OrderPlugin.admin_affiliates.name'] = '附属机构';
 $lang['OrderPlugin.admin_affiliates.payment_methods'] = '联属会员付款方式';

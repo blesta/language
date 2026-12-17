@@ -10,6 +10,7 @@
  */
 
 $lang['SystemUpgrade.!error.backup_db_failed'] = '数据库备份失败。没有可靠的备份，升级无法继续。';
+$lang['SystemUpgrade.!error.backup_dir_unsafe'] = '备份目录%1$s 无法安全使用：该目录必须归 Web 服务器用户所有，以便将其设为私有（权限 0700）。';
 $lang['SystemUpgrade.!error.backup_files_failed'] = '文件备份失败。没有可靠的备份，升级无法继续。';
 $lang['SystemUpgrade.!error.download_failed'] = '下载发布文件失败。';
 $lang['SystemUpgrade.!error.environment_fail'] = '一个或多个环境检查失败。请在升级前解决这些问题。';
@@ -24,6 +25,7 @@ $lang['SystemUpgrade.!error.signature_missing'] = '版本不包含加密签名�
 $lang['SystemUpgrade.!error.upgrade_locked'] = '升级工作已在进行中（由工作人员 ID%1$s 在%2$s 启动）。';
 $lang['SystemUpgrade.!error.upgrader_crashed'] = '升级过程似乎意外停止。请检查下面的备份路径以进行恢复。';
 $lang['SystemUpgrade.!error.upgrader_failed'] = '准备或启动升级程序失败。';
+$lang['SystemUpgrade.!error.workdir_failed'] = '无法为升级创建私有工作目录。请检查临时目录设置是否指向可写位置，并确保没有其他升级任务在同时进行。';
 $lang['SystemUpgrade.environment.config_fail'] = '配置：blesta.php 不可写。';
 $lang['SystemUpgrade.environment.config_pass'] = '配置：blesta.php 可写。';
 $lang['SystemUpgrade.environment.disk_pass'] = '磁盘空间：%1$s 可用。';
@@ -32,10 +34,12 @@ $lang['SystemUpgrade.environment.exec_fail'] = 'shell 访问：exec() 函数已�
 $lang['SystemUpgrade.environment.exec_pass'] = 'shell 访问：可使用 exec() 函数。';
 $lang['SystemUpgrade.environment.mysqldump_fail'] = '数据库备份：mysqldump 命令不可用。请安装 mysql-client 工具。';
 $lang['SystemUpgrade.environment.mysqldump_pass'] = '数据库备份：可使用 mysqldump 命令。';
-$lang['SystemUpgrade.environment.os_fail'] = '自动升级仅支持 Linux 环境。';
-$lang['SystemUpgrade.environment.os_pass'] = '操作系统：检测到 Linux。';
+$lang['SystemUpgrade.environment.os_fail'] = '仅在 Linux 和 macOS 环境下支持自动升级。';
+$lang['SystemUpgrade.environment.os_pass'] = '操作系统：已检测到受支持的环境。';
 $lang['SystemUpgrade.environment.ownership_fail'] = '文件所有权：%1$s key 目录不属于网络服务器用户。';
 $lang['SystemUpgrade.environment.ownership_pass'] = '文件所有权：所有关键目录都归网络服务器用户所有。';
+$lang['SystemUpgrade.environment.posix_fail'] = '文件所有权检查：PHP posix 扩展不可用。该扩展是验证升级文件所有权所必需的。';
+$lang['SystemUpgrade.environment.posix_pass'] = '文件所有权检查：已启用 PHP posix 扩展。';
 $lang['SystemUpgrade.environment.rsync_fail'] = '文件同步：rsync 命令不可用。请安装 rsync。';
 $lang['SystemUpgrade.environment.rsync_pass'] = '文件同步：可使用 rsync 命令。';
 $lang['SystemUpgrade.environment.setsid_pass'] = '进程分离：可使用 setsid 命令。';

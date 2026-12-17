@@ -30,6 +30,7 @@ $lang['Transactions.!error.name.length'] = 'Lungimea numelui nu poate depăși 3
 $lang['Transactions.!error.parent_transaction_id.length'] = 'Lungimea ID-ului tranzacției părinte nu poate depăși 128 de caractere.';
 $lang['Transactions.!error.reference_id.length'] = 'Lungimea ID-ului de referință nu poate depăși 128 de caractere.';
 $lang['Transactions.!error.status.format'] = 'Starea tranzacției nu este validă.';
+$lang['Transactions.!error.transaction_id.client_matches'] = 'Sumele din facturi nu au putut fi înregistrate deoarece una sau mai multe facturi nu aparțin clientului tranzacției.';
 $lang['Transactions.!error.transaction_id.currency_matches'] = 'Sumele facturilor nu au putut fi aplicate deoarece nu corespund monedei tranzacției.';
 $lang['Transactions.!error.transaction_id.exists'] = 'ID de tranzacție invalid.';
 $lang['Transactions.!error.transaction_id.length'] = 'Lungimea ID-ului tranzacției nu poate depăși 128 de caractere.';

@@ -46,6 +46,7 @@ $lang['ClientManagers.index.heading_status'] = 'Stav';
 $lang['ClientManagers.index.no_results'] = 'Ke správě tohoto účtu jste nepozvali žádné uživatele.';
 $lang['ClientManagers.index.option_edit'] = 'Upravit';
 $lang['ClientManagers.index.option_revoke'] = 'Odvolání';
+$lang['ClientManagers.index.page_title'] = 'Manažeři';
 $lang['ClientManagers.index.text_status_accepted'] = 'Přijato';
 $lang['ClientManagers.index.text_status_pending'] = 'Čeká se na';
 $lang['ClientManagers.invite.boxtitle_management_invitation'] = 'Pozvánka pro management';

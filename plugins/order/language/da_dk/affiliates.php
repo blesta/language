@@ -16,6 +16,7 @@ $lang['Affiliates.index.boxtitle_affiliates'] = 'Oversigt over partnere';
 $lang['Affiliates.index.commission_type'] = 'Udbetalingsniveau';
 $lang['Affiliates.index.conversion_fraction'] = '%1$s/%2$s i gennemsnit';
 $lang['Affiliates.index.conversion_rate'] = 'Konverteringsrate';
+$lang['Affiliates.index.copy_referral_link'] = 'Kopier til udklipsholderen';
 $lang['Affiliates.index.field.commission_fixed'] = '%1$s én gang for hver modnet henvisning';
 $lang['Affiliates.index.field.commission_percentage'] = '%1$s af hver forfalden henvisning';
 $lang['Affiliates.index.inactive'] = 'Denne affiliate er blevet markeret som inaktiv.';

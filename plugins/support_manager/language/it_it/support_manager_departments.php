@@ -11,6 +11,7 @@
 
 $lang['SupportManagerDepartments.!error.attachment_types.length'] = 'L\'elenco dei tipi di allegati non può superare i 255 caratteri.';
 $lang['SupportManagerDepartments.!error.auto_delete.format'] = 'La scelta di cancellare automaticamente i dati del campo dopo la chiusura di un ticket deve essere impostata su 0 o 1.';
+$lang['SupportManagerDepartments.!error.box_name.exists'] = 'La cartella della posta in arrivo "%1$s" non esiste.';
 $lang['SupportManagerDepartments.!error.client_add.format'] = 'Se consentire al client di aggiungere deve essere impostato a 0 o 1.';
 $lang['SupportManagerDepartments.!error.clients_only.format'] = 'L\'opzione che consente ai clienti di aprire o rispondere ai ticket deve essere impostata su 0 o 1.';
 $lang['SupportManagerDepartments.!error.close_ticket_interval.format'] = 'Selezionare un intervallo di chiusura valido.';

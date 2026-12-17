@@ -13,6 +13,7 @@ $lang['AdminLogin.!error.captcha.invalid'] = 'Das eingegebene Captcha war ungül
 $lang['AdminLogin.!error.step_up_expired'] = 'Die Step-up-Sitzung ist abgelaufen.';
 $lang['AdminLogin.!error.unknown_user'] = 'Der Benutzername wird nicht erkannt oder das Passwort kann nicht zurückgesetzt werden.';
 $lang['AdminLogin.!info.otp'] = 'Für diesen Benutzer ist eine Zwei-Faktoren-Authentifizierung erforderlich. Bitte geben Sie unten Ihr OTP (One-Time Password) ein.';
+$lang['AdminLogin.!info.otp_email'] = 'Es wurde eine Anmeldung von einer neuen IP-Adresse festgestellt. Bitte geben Sie unten den Bestätigungscode ein, der an Ihre E-Mail-Adresse gesendet wurde.';
 $lang['AdminLogin.!info.reset_password'] = 'Geben Sie unten Ihren Benutzernamen ein. Sie erhalten dann per E-Mail einen Link, mit dem Sie ein neues Passwort festlegen können.';
 $lang['AdminLogin.!info.step_up'] = 'Um fortzufahren, müssen Sie Ihren Zugang erneut bestätigen, indem Sie unten Ihr Passwort eingeben.';
 $lang['AdminLogin.!info.step_up_otp'] = 'Um fortzufahren, müssen Sie Ihren Zugang erneut verifizieren, indem Sie unten Ihr OTP (One-time Password) eingeben.';

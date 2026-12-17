@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['Cart.!error.cart_stale'] = 'תוכן העגלה שלך השתנה מאז שהדף נטען. אנא בדוק את תכולתה ונסה שוב.';
 $lang['Cart.!error.coupon_applied'] = 'לא ניתן היה לממש את הקופון.';
 $lang['Cart.!success.all_items_removed'] = 'כל הפריטים הוסרו מהסל שלך.';
 $lang['Cart.!success.coupon_applied'] = 'הקופון יושם בהצלחה.';

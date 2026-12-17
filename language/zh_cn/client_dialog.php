@@ -9,7 +9,15 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['ClientDialog.confirm.heading'] = '你确定吗？';
+$lang['ClientDialog.confirm.heading_cancel'] = '确认取消';
+$lang['ClientDialog.confirm.heading_delete'] = '确认删除';
+$lang['ClientDialog.confirm.text_cancel'] = '取消';
+$lang['ClientDialog.confirm.text_confirm'] = '确认';
+$lang['ClientDialog.confirm.text_delete'] = '删除';
+$lang['ClientDialog.confirm.text_keep'] = '保留';
 $lang['ClientDialog.confirm.text_no'] = '没有';
+$lang['ClientDialog.confirm.text_warning'] = '警告：';
 $lang['ClientDialog.confirm.text_yes'] = '是';
 $lang['ClientDialog.password.btn_cancel'] = '取消';
 $lang['ClientDialog.password.btn_generate'] = '生成';

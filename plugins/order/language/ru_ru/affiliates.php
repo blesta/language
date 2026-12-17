@@ -16,6 +16,7 @@ $lang['Affiliates.index.boxtitle_affiliates'] = 'Обзор партнеров';
 $lang['Affiliates.index.commission_type'] = 'Уровень выплат';
 $lang['Affiliates.index.conversion_fraction'] = '%1$s/%2$s в среднем';
 $lang['Affiliates.index.conversion_rate'] = 'Коэффициент конверсии';
+$lang['Affiliates.index.copy_referral_link'] = 'Скопировать в буфер обмена';
 $lang['Affiliates.index.field.commission_fixed'] = '%1$s однократно за каждого реферала, срок которого истек';
 $lang['Affiliates.index.field.commission_percentage'] = '%1$s по каждой реферальной ссылке, срок которой истек';
 $lang['Affiliates.index.inactive'] = 'Этот партнер был отмечен как неактивный.';

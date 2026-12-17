@@ -71,11 +71,14 @@ $lang['AdminCompanyGeneral.humanverification.field_captcha_enabled_forms_client_
 $lang['AdminCompanyGeneral.humanverification.field_captcha_internalcaptcha'] = 'Interne Captcha';
 $lang['AdminCompanyGeneral.humanverification.field_captcha_none'] = 'Geen';
 $lang['AdminCompanyGeneral.humanverification.field_captcha_recaptcha'] = 'reCaptcha';
+$lang['AdminCompanyGeneral.humanverification.field_login_ip_verification'] = 'Een verificatiecode via e-mail vereisen bij het inloggen vanaf nieuwe IP-adressen';
 $lang['AdminCompanyGeneral.humanverification.field_recaptcha_pub_key'] = 'reCaptcha website sleutel';
 $lang['AdminCompanyGeneral.humanverification.field_recaptcha_shared_key'] = 'reCaptcha gedeelde sleutel';
 $lang['AdminCompanyGeneral.humanverification.field_submit'] = 'Instellingen bijwerken';
 $lang['AdminCompanyGeneral.humanverification.heading_captcha_provider'] = 'Captcha aanbieder';
 $lang['AdminCompanyGeneral.humanverification.heading_enabled_forms'] = 'Ingeschakelde formulieren';
+$lang['AdminCompanyGeneral.humanverification.heading_login_verification'] = 'Inlogverificatie';
+$lang['AdminCompanyGeneral.humanverification.note_login_ip_verification'] = 'Dit geldt voor medewerkers, klanten en contactpersonen die geen tweefactorauthenticatie gebruiken. Er wordt een code meegestuurd in de e-mail over accountbeveiliging; deze moet worden ingevoerd om het inloggen te voltooien.';
 $lang['AdminCompanyGeneral.international.boxtitle_international'] = 'Internationalisering';
 $lang['AdminCompanyGeneral.international.confirm_install'] = 'Weet je zeker dat je de taal %1$s wilt installeren?';
 $lang['AdminCompanyGeneral.international.confirm_uninstall'] = 'Weet je zeker dat je de taal %1$s wilt verwijderen? Deze taal wordt verwijderd en alle e-mailsjablonen in deze taal worden permanent verwijderd.';

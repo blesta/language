@@ -11,6 +11,7 @@
 
 $lang['Orders.!success.order_canceled'] = '주문이 성공적으로 취소되었습니다.';
 $lang['Orders.index.boxtitle_orders'] = '주문 내역';
+$lang['Orders.index.confirm_cancel'] = '이 주문을 취소하시겠습니까?';
 $lang['Orders.index.heading_date_ordered'] = '주문 날짜';
 $lang['Orders.index.heading_invoice_number'] = '송장 #';
 $lang['Orders.index.heading_options'] = '작업';
@@ -21,7 +22,7 @@ $lang['Orders.index.heading_total'] = '합계';
 $lang['Orders.index.no_results'] = '주문이 없습니다.';
 $lang['Orders.index.option_cancel'] = '취소';
 $lang['Orders.index.option_view'] = '보기';
-$lang['Orders.view.boxtitle_view_order'] = '주문 보기';
+$lang['Orders.view.boxtitle_view_order'] = '주문 번호 #%1$s';
 $lang['Orders.view.field_back_order_history'] = '주문 내역으로 돌아가기';
 $lang['Orders.view.heading_amount'] = '금액';
 $lang['Orders.view.heading_applied'] = '적용됨';
@@ -46,5 +47,6 @@ $lang['Orders.view.no_services'] = '이 주문과 관련된 서비스가 없습�
 $lang['Orders.view.no_transactions'] = '이 주문과 관련된 거래가 없습니다.';
 $lang['Orders.view.option_manage'] = '관리';
 $lang['Orders.view.option_view'] = '보기';
+$lang['Orders.view.page_title'] = '주문 번호 #%1$s';
 $lang['Orders.view.recurring_term'] = '%1$s %2$s @ %3$s';
 

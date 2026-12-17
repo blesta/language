@@ -9,9 +9,15 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['AdminCompanyGateways.!error.oauth_gateway_invalid'] = 'Gerbang untuk melakukan otorisasi tidak ada.';
+$lang['AdminCompanyGateways.!error.oauth_not_supported'] = 'Gateway tersebut tidak mendukung proses otorisasi dengan cara ini.';
+$lang['AdminCompanyGateways.!error.oauth_request_invalid'] = 'Permintaan otorisasi tersebut tidak sah.';
 $lang['AdminCompanyGateways.!success.default_gateways_updated'] = 'Gerbang merchant default telah berhasil diperbarui.';
 $lang['AdminCompanyGateways.!success.installed'] = 'Gateway berhasil dipasang.';
 $lang['AdminCompanyGateways.!success.manage_updated'] = 'Gateway berhasil diperbarui.';
+$lang['AdminCompanyGateways.!success.oauth_cancelled'] = 'Proses otorisasi yang sedang berlangsung telah dibatalkan.';
+$lang['AdminCompanyGateways.!success.oauth_disconnected'] = 'Gateway telah berhasil diputuskan.';
+$lang['AdminCompanyGateways.!success.oauth_revocations_retried'] = 'Akun yang sebelumnya terhubung telah diputus.';
 $lang['AdminCompanyGateways.!success.uninstalled'] = 'Gateway berhasil dihapus.';
 $lang['AdminCompanyGateways.!success.upgraded'] = 'Gateway berhasil ditingkatkan.';
 $lang['AdminCompanyGateways.!tab.available'] = 'Tersedia';
@@ -28,6 +34,8 @@ $lang['AdminCompanyGateways.available.text_merchant_none'] = 'Tidak ada gateway 
 $lang['AdminCompanyGateways.available.text_merchantach'] = 'ACH';
 $lang['AdminCompanyGateways.available.text_merchantachform'] = 'Formulir khusus ACH';
 $lang['AdminCompanyGateways.available.text_merchantachoffsite'] = 'ACH di luar lokasi';
+$lang['AdminCompanyGateways.available.text_merchantachstatus'] = 'Status ACH';
+$lang['AdminCompanyGateways.available.text_merchantachverification'] = 'Verifikasi ACH';
 $lang['AdminCompanyGateways.available.text_merchantcc'] = 'Kartu Kredit';
 $lang['AdminCompanyGateways.available.text_merchantccform'] = 'Formulir khusus Kartu Kredit';
 $lang['AdminCompanyGateways.available.text_merchantccoffsite'] = 'Kartu Kredit di luar lokasi';
@@ -40,6 +48,9 @@ $lang['AdminCompanyGateways.installed.btn_save'] = 'Memperbarui';
 $lang['AdminCompanyGateways.installed.btn_uninstall'] = 'Copot pemasangan';
 $lang['AdminCompanyGateways.installed.btn_upgrade'] = 'Tingkatkan';
 $lang['AdminCompanyGateways.installed.confirm_uninstall'] = 'Apakah Anda yakin ingin menghapus instalasi gateway ini?';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite'] = 'Gateway ini menyimpan detail pembayaran di luar sistem, dan akun pembayaran yang tersimpan di %1$s terhubung dengannya. Menginstal ulang gateway ini akan memberikan ID baru kepadanya, sehingga akun-akun pembayaran tersebut tidak lagi terhubung dengannya dan pembayaran akan gagal. Apakah Anda yakin ingin menghapus instalasi gateway ini?';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite_button'] = 'Hapus Instalasi Saja';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite_title'] = 'Rekening Pembayaran Akan Berhenti Berfungsi';
 $lang['AdminCompanyGateways.installed.heading_default_gateways'] = 'Gerbang Pedagang Default';
 $lang['AdminCompanyGateways.installed.heading_merchant'] = 'Pedagang';
 $lang['AdminCompanyGateways.installed.heading_nonmerchant'] = 'Non-Pedagang';
@@ -52,6 +63,8 @@ $lang['AdminCompanyGateways.installed.text_merchant_none'] = 'Tidak ada gateway 
 $lang['AdminCompanyGateways.installed.text_merchantach'] = 'ACH';
 $lang['AdminCompanyGateways.installed.text_merchantachform'] = 'Formulir khusus ACH';
 $lang['AdminCompanyGateways.installed.text_merchantachoffsite'] = 'ACH di luar lokasi';
+$lang['AdminCompanyGateways.installed.text_merchantachstatus'] = 'Status ACH';
+$lang['AdminCompanyGateways.installed.text_merchantachverification'] = 'Verifikasi ACH';
 $lang['AdminCompanyGateways.installed.text_merchantcc'] = 'Kartu Kredit';
 $lang['AdminCompanyGateways.installed.text_merchantccform'] = 'Formulir khusus Kartu Kredit';
 $lang['AdminCompanyGateways.installed.text_merchantccoffsite'] = 'Kartu Kredit di luar lokasi';

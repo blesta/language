@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['Alipay.!error.failed.response'] = 'Transakci se nepodařilo ověřit.';
 $lang['Alipay.!error.merchant_email.valid'] = 'Musíte zadat platnou e-mailovou adresu.';
 $lang['Alipay.!error.merchant_uid.valid'] = 'Musíte zadat platné UID/ID obchodníka.';
 $lang['Alipay.!error.signature_key.valid'] = 'Musíte zadat platný podpisový klíč.';

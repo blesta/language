@@ -21,5 +21,6 @@ $lang['ModuleManager.!error.module_rows[].valid'] = 'En eller flere af de angivn
 $lang['ModuleManager.!error.name.empty'] = 'Du skal angive et navn til gruppen.';
 $lang['ModuleManager.!error.name.valid'] = 'Navnet er ugyldigt.';
 $lang['ModuleManager.!error.type_id.valid'] = 'Type-ID er ugyldigt.';
+$lang['ModuleManager.!error.upgrade.exception'] = '%1$s -modulet kunne ikke opgraderes for virksomhed nr.%2$s: %3$s';
 $lang['ModuleManager.!error.version.valid'] = 'Versionen er ugyldig.';
 

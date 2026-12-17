@@ -14,6 +14,7 @@ $lang['AdminCompanyPlugins.settings.event.domains.disable'] = '이 이벤트는 
 $lang['AdminCompanyPlugins.settings.event.domains.enable'] = '이 이벤트는 도메인 관리자에서 TLD를 사용하도록 설정하면 트리거됩니다.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatedomainscompanysettingsafter'] = '이 이벤트는 도메인 관리자 회사 설정이 업데이트된 후에 트리거됩니다.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatepricingafter'] = '이 이벤트는 TLD의 가격이 업데이트된 후에 트리거됩니다.';
+$lang['OrderPlugin.!error.templates_move_failed'] = '이 주문서 템플릿 팩을 %2$s 로 수동으로 이동시키지 않으면, 해당 템플릿을 사용하는 모든 주문서는 기본 템플릿인 %1$s 으로 대체됩니다.';
 $lang['OrderPlugin.action_staff_client.affiliates'] = '제휴사 관리';
 $lang['OrderPlugin.admin_affiliates.name'] = '제휴사';
 $lang['OrderPlugin.admin_affiliates.payment_methods'] = '제휴 결제 방법';

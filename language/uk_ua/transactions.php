@@ -30,6 +30,7 @@ $lang['Transactions.!error.name.length'] = 'Довжина імені не мо�
 $lang['Transactions.!error.parent_transaction_id.length'] = 'Довжина ідентифікатора батьківської транзакції не може перевищувати 128 символів.';
 $lang['Transactions.!error.reference_id.length'] = 'Довжина Reference ID не може перевищувати 128 символів.';
 $lang['Transactions.!error.status.format'] = 'Недійсний статус транзакції.';
+$lang['Transactions.!error.transaction_id.client_matches'] = 'Суми за рахунками-фактурами не вдалося зарахувати, оскільки один або кілька рахунків-фактур не належать клієнту, пов’язаному з цією транзакцією.';
 $lang['Transactions.!error.transaction_id.currency_matches'] = 'Суми інвойсів не можуть бути застосовані, оскільки вони не відповідають валюті транзакції.';
 $lang['Transactions.!error.transaction_id.exists'] = 'Невірний ідентифікатор транзакції.';
 $lang['Transactions.!error.transaction_id.length'] = 'Довжина ідентифікатора транзакції не може перевищувати 128 символів.';

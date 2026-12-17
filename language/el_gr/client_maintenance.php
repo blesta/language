@@ -11,4 +11,5 @@
 
 $lang['ClientMaintenance.index.maintenance_heading'] = 'Λειτουργία συντήρησης';
 $lang['ClientMaintenance.index.page_title'] = 'Συντήρηση';
+$lang['ClientMaintenance.index.refresh'] = 'Ανανέωση σελίδας';
 

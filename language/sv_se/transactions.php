@@ -30,6 +30,7 @@ $lang['Transactions.!error.name.length'] = 'Namnlängden får inte överstiga 32
 $lang['Transactions.!error.parent_transaction_id.length'] = 'Längden på Parent Transaction ID får inte överstiga 128 tecken.';
 $lang['Transactions.!error.reference_id.length'] = 'Referens-ID:ts längd får inte överstiga 128 tecken.';
 $lang['Transactions.!error.status.format'] = 'Ogiltig transaktionsstatus.';
+$lang['Transactions.!error.transaction_id.client_matches'] = 'Fakturabeloppen kunde inte bokföras eftersom en eller flera fakturor inte hör till transaktionens kund.';
 $lang['Transactions.!error.transaction_id.currency_matches'] = 'Fakturabeloppen kunde inte tillämpas eftersom de inte matchar transaktionens valuta.';
 $lang['Transactions.!error.transaction_id.exists'] = 'Ogiltigt transaktions-ID.';
 $lang['Transactions.!error.transaction_id.length'] = 'Transaktions-ID:t får inte vara längre än 128 tecken.';

@@ -14,6 +14,7 @@ $lang['AdminCompanyPlugins.settings.event.domains.disable'] = 'Este evento é ac
 $lang['AdminCompanyPlugins.settings.event.domains.enable'] = 'Este evento é acionado quando um TLD é ativado a partir do Gestor de Domínios.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatedomainscompanysettingsafter'] = 'Este evento é acionado depois de as definições da empresa do Gestor de Domínios serem actualizadas.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatepricingafter'] = 'Este evento é acionado depois de o preço de um TLD ser atualizado.';
+$lang['OrderPlugin.!error.templates_move_failed'] = 'Mova manualmente estes pacotes de modelos de formulários de encomenda para %2$s; caso contrário, qualquer formulário de encomenda que os utilize passará a utilizar o modelo predefinido: %1$s.';
 $lang['OrderPlugin.action_staff_client.affiliates'] = 'Gerir afiliado';
 $lang['OrderPlugin.admin_affiliates.name'] = 'Afiliados';
 $lang['OrderPlugin.admin_affiliates.payment_methods'] = 'Métodos de pagamento de afiliados';

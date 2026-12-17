@@ -9,9 +9,15 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['AdminCompanyGateways.!error.oauth_gateway_invalid'] = 'Nie istnieje brama służąca do autoryzacji.';
+$lang['AdminCompanyGateways.!error.oauth_not_supported'] = 'Brama nie obsługuje tego sposobu uwierzytelniania.';
+$lang['AdminCompanyGateways.!error.oauth_request_invalid'] = 'Wniosek o autoryzację jest nieprawidłowy.';
 $lang['AdminCompanyGateways.!success.default_gateways_updated'] = 'Domyślne bramki sprzedawcy zostały pomyślnie zaktualizowane.';
 $lang['AdminCompanyGateways.!success.installed'] = 'Brama została pomyślnie zainstalowana.';
 $lang['AdminCompanyGateways.!success.manage_updated'] = 'Brama została pomyślnie zaktualizowana.';
+$lang['AdminCompanyGateways.!success.oauth_cancelled'] = 'Trwająca autoryzacja została anulowana.';
+$lang['AdminCompanyGateways.!success.oauth_disconnected'] = 'Brama została pomyślnie odłączona.';
+$lang['AdminCompanyGateways.!success.oauth_revocations_retried'] = 'Poprzednio połączone konto zostało odłączone.';
 $lang['AdminCompanyGateways.!success.uninstalled'] = 'Brama została pomyślnie odinstalowana.';
 $lang['AdminCompanyGateways.!success.upgraded'] = 'Brama została pomyślnie zaktualizowana.';
 $lang['AdminCompanyGateways.!tab.available'] = 'Dostępne';
@@ -28,6 +34,8 @@ $lang['AdminCompanyGateways.available.text_merchant_none'] = 'Nie ma dostępnych
 $lang['AdminCompanyGateways.available.text_merchantach'] = 'ACH';
 $lang['AdminCompanyGateways.available.text_merchantachform'] = 'Niestandardowy formularz ACH';
 $lang['AdminCompanyGateways.available.text_merchantachoffsite'] = 'ACH offsite';
+$lang['AdminCompanyGateways.available.text_merchantachstatus'] = 'Status ACH';
+$lang['AdminCompanyGateways.available.text_merchantachverification'] = 'Weryfikacja ACH';
 $lang['AdminCompanyGateways.available.text_merchantcc'] = 'Karta kredytowa';
 $lang['AdminCompanyGateways.available.text_merchantccform'] = 'Niestandardowy formularz karty kredytowej';
 $lang['AdminCompanyGateways.available.text_merchantccoffsite'] = 'Karta kredytowa poza siedzibą firmy';
@@ -40,6 +48,9 @@ $lang['AdminCompanyGateways.installed.btn_save'] = 'Aktualizacja';
 $lang['AdminCompanyGateways.installed.btn_uninstall'] = 'Odinstaluj';
 $lang['AdminCompanyGateways.installed.btn_upgrade'] = 'Aktualizacja';
 $lang['AdminCompanyGateways.installed.confirm_uninstall'] = 'Czy na pewno chcesz odinstalować tę bramę?';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite'] = 'Ta bramka płatnicza przechowuje dane dotyczące płatności poza serwerem, a zapisane na stronie %1$s konta płatnicze są z nią powiązane. Ponowna instalacja bramki spowoduje przypisanie jej nowego identyfikatora, w związku z czym wspomniane konta płatnicze nie będą już z nią powiązane, a płatności zakończą się niepowodzeniem. Czy na pewno chcesz odinstalować tę bramkę?';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite_button'] = 'Odinstaluj mimo to';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite_title'] = 'Konta płatnicze przestaną działać';
 $lang['AdminCompanyGateways.installed.heading_default_gateways'] = 'Domyślne bramki handlowe';
 $lang['AdminCompanyGateways.installed.heading_merchant'] = 'Handlowiec';
 $lang['AdminCompanyGateways.installed.heading_nonmerchant'] = 'Non-Merchant';
@@ -52,6 +63,8 @@ $lang['AdminCompanyGateways.installed.text_merchant_none'] = 'Nie ma zainstalowa
 $lang['AdminCompanyGateways.installed.text_merchantach'] = 'ACH';
 $lang['AdminCompanyGateways.installed.text_merchantachform'] = 'Niestandardowy formularz ACH';
 $lang['AdminCompanyGateways.installed.text_merchantachoffsite'] = 'ACH offsite';
+$lang['AdminCompanyGateways.installed.text_merchantachstatus'] = 'Status ACH';
+$lang['AdminCompanyGateways.installed.text_merchantachverification'] = 'Weryfikacja ACH';
 $lang['AdminCompanyGateways.installed.text_merchantcc'] = 'Karta kredytowa';
 $lang['AdminCompanyGateways.installed.text_merchantccform'] = 'Niestandardowy formularz karty kredytowej';
 $lang['AdminCompanyGateways.installed.text_merchantccoffsite'] = 'Karta kredytowa poza siedzibą firmy';

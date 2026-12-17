@@ -18,6 +18,7 @@ $lang['OrderAffiliatePayouts.!error.payout_id.exists'] = 'Nieprawidłowy identyf
 $lang['OrderAffiliatePayouts.!error.requested_amount.format'] = 'Żądana kwota musi być liczbą.';
 $lang['OrderAffiliatePayouts.!error.requested_amount.valid'] = 'Żądana kwota wykracza poza limity wypłat.';
 $lang['OrderAffiliatePayouts.!error.requested_currency.length'] = 'Wymagany kod waluty musi składać się z 3 znaków.';
+$lang['OrderAffiliatePayouts.!error.requested_currency.valid'] = 'Wymagana waluta nie jest dostępna do realizacji wypłat.';
 $lang['OrderAffiliatePayouts.!error.status.valid'] = 'Wybierz prawidłowy status wypłaty.';
 $lang['OrderAffiliatePayouts.bell.payout_requested.message'] = '%1$s zażądał wypłaty w wysokości %2$s';
 $lang['OrderAffiliatePayouts.bell.payout_requested.title'] = 'Żądana wypłata';

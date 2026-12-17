@@ -47,5 +47,6 @@ $lang['AdminFilter.index.form.service_statuses'] = 'Palvelun tilat';
 $lang['AdminFilter.index.heading.client_filters'] = 'Asiakassuodatusvaihtoehdot';
 $lang['AdminFilter.index.heading.service_filters'] = 'Palvelun suodatusasetukset';
 $lang['AdminFilter.index.page_title'] = 'Massapostitusohjelma &gt; Suodatin';
+$lang['AdminFilter.index.text.package_keyboard_hint'] = 'Napsauta tai käytä nuolinäppäimiä pakettien valitsemiseen, välilyöntinäppäintä useamman kuin yhden valitsemiseen sekä Enter-näppäintä tai nuolinäppäimiä niiden siirtämiseen luetteloiden välillä.';
 $lang['AdminFilter.text.all'] = 'Kaikki';
 

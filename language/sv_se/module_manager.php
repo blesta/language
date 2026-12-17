@@ -21,5 +21,6 @@ $lang['ModuleManager.!error.module_rows[].valid'] = 'En eller flera av de angivn
 $lang['ModuleManager.!error.name.empty'] = 'Du måste ange ett namn för gruppen.';
 $lang['ModuleManager.!error.name.valid'] = 'Namnet är ogiltigt.';
 $lang['ModuleManager.!error.type_id.valid'] = 'Typ-ID är ogiltigt.';
+$lang['ModuleManager.!error.upgrade.exception'] = 'Modulen ” %1$s ” kunde inte uppgraderas för företag nr%2$s: %3$s';
 $lang['ModuleManager.!error.version.valid'] = 'Versionen är ogiltig.';
 

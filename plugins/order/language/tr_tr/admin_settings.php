@@ -11,6 +11,7 @@
 
 $lang['AdminSettings.!success.settings_updated'] = 'Ortaklık ayarları güncellendi.';
 $lang['AdminSettings.settings.boxtitle_settings'] = 'Genel Ayarlar';
+$lang['AdminSettings.settings.field_allow_currency_selection'] = 'Ödeme Para Birimi Seçimi İzin Ver';
 $lang['AdminSettings.settings.field_commission_amount'] = 'Komisyon Tutarı';
 $lang['AdminSettings.settings.field_commission_type'] = 'Komisyon Türü';
 $lang['AdminSettings.settings.field_cookie_tld'] = 'Çerez Süresi (Gün Olarak)';
@@ -24,6 +25,7 @@ $lang['AdminSettings.settings.field_withdrawal_currency'] = 'Para Çekme Para Bi
 $lang['AdminSettings.settings.submit_cancel'] = 'İptal';
 $lang['AdminSettings.settings.submit_settings'] = 'Ayarları Kaydet';
 $lang['AdminSettings.settings.text_inheritance'] = 'Şirket iştirak ayarları yeni oluşturulan iştirakler tarafından devralınır, ancak daha sonra bireysel iştirak ayarları tarafından geçersiz kılınır';
+$lang['AdminSettings.settings.tooltip_allow_currency_selection'] = 'Ortaklar, para çekme para biriminden farklı bir para biriminde ödeme talep edebilir mi? Bir para birimi, ancak bu şirket için yapılandırılmışsa ve döviz kuru para çekme para biriminin kurundan farklıysa seçilebilir; çünkü aynı kur oranına sahip para birimleri 1:1 oranında ödenir.';
 $lang['AdminSettings.settings.tooltip_commission_type'] = 'Yönlendirme komisyonunu belirlemek için kullanılan hesaplama yöntemi.  Sipariş başına sabit bir değer veya sipariş toplamının bir yüzdesi.';
 $lang['AdminSettings.settings.tooltip_cookie_tld'] = 'Bir yönlendirme bağlantısı izlendikten sonra bir satış ortağı çerezinin geçerli kaldığı günler.';
 $lang['AdminSettings.settings.tooltip_maturity_days'] = 'Ödeme yapıldıktan sonra bir yönlendirmenin olgunlaştığı ve ödeme için kullanılabilir hale geldiği gün sayısı.';

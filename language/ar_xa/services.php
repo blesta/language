@@ -47,6 +47,7 @@ $lang['Services.!error.prorate.format'] = 'يجب تعيين ما إذا كان 
 $lang['Services.!error.qty.available'] = 'تم الوصول إلى حد الكمية. إذا أمكن، يُرجى اختيار كمية أقل.';
 $lang['Services.!error.qty.format'] = 'يجب أن تكون الكمية عدداً.';
 $lang['Services.!error.qty.length'] = 'لا يجوز أن يتجاوز طول الكمية 10 أحرف.';
+$lang['Services.!error.qty.min'] = 'يجب أن تكون الكمية 1 على الأقل.';
 $lang['Services.!error.service_id.exists'] = 'معرف الخدمة غير صالح.';
 $lang['Services.!error.service_id.has_children'] = 'قد لا يمكن حذف هذه الخدمة لأنها تحتوي على خدمات فرعية. يرجى إلغاء هذه الخدمات أو حذفها والمحاولة مرة أخرى.';
 $lang['Services.!error.status.format'] = 'حالة غير صالحة.';

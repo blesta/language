@@ -62,6 +62,7 @@ $lang['AdminCompanyPlugins.settings.event.clients.delete'] = 'Это событ�
 $lang['AdminCompanyPlugins.settings.event.clients.deletenote'] = 'Это событие запускается при удалении заметки клиента.';
 $lang['AdminCompanyPlugins.settings.event.clients.edit'] = 'Это событие запускается при обновлении клиента.';
 $lang['AdminCompanyPlugins.settings.event.clients.editnote'] = 'Это событие запускается при обновлении заметки клиента.';
+$lang['AdminCompanyPlugins.settings.event.clientsearch.getresults'] = 'Это событие срабатывает, когда клиент выполняет поиск на клиентском портале.';
 $lang['AdminCompanyPlugins.settings.event.companies.add'] = 'Это событие запускается при создании компании.';
 $lang['AdminCompanyPlugins.settings.event.companies.delete'] = 'Это событие запускается при удалении компании.';
 $lang['AdminCompanyPlugins.settings.event.companies.edit'] = 'Это событие запускается при обновлении компании.';

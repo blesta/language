@@ -11,8 +11,13 @@
 
 $lang['AdminSystemGeneral.!error.cache_dir'] = '缓存目录必须是现有的可写目录。';
 $lang['AdminSystemGeneral.!error.cache_dir_marker'] = '由于无法写入或删除 config/cache.dir.php 中的标记文件，因此无法应用缓存目录更改。授予配置目录（以及标记文件（如果存在））的写入权限，然后再试一次。';
+$lang['AdminSystemGeneral.!error.dir_not_canonical'] = '上传、临时、日志、缓存和根Web目录必须是绝对路径，且不得包含“.”或“..”段。';
 $lang['AdminSystemGeneral.!error.geoip_mbstring_required'] = '此功能需要使用 mbstring 扩展名。';
-$lang['AdminSystemGeneral.!error.upload_dir'] = '上传目录必须存在，且位于网络根目录之外。';
+$lang['AdminSystemGeneral.!error.log_dir'] = '日志目录必须位于 Web 服务器的文档根目录和 Blesta 安装目录之外。';
+$lang['AdminSystemGeneral.!error.root_web_dir'] = 'Web 根目录必须是包含此安装的 Web 服务器的文档根目录。';
+$lang['AdminSystemGeneral.!error.root_web_dir_contains_dirs'] = '“upload”、“temp”和“log”目录必须位于 Web 根目录之外。';
+$lang['AdminSystemGeneral.!error.temp_dir'] = '临时目录必须位于 Web 服务器的文档根目录和 Blesta 安装目录之外。';
+$lang['AdminSystemGeneral.!error.upload_dir'] = '上传目录必须存在，且必须位于 Web 服务器的文档根目录和 Blesta 安装目录之外。';
 $lang['AdminSystemGeneral.!notice.text_open_basedir_description'] = 'PHP open_basedir 已启用。文件访问仅限于：%1$s.无法访问这些路径之外的目录。';
 $lang['AdminSystemGeneral.!paymenttypes.is_lang'] = '只有在自定义语言文件中为该付款类型添加了语言定义时，才选中此复选框。';
 $lang['AdminSystemGeneral.!paymenttypes.type'] = '当设置为借记时，使用该支付类型的交易被视为基于收入的交易，而贷记则是非基于收入的交易。';

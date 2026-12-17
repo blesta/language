@@ -9,7 +9,15 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['ClientDialog.confirm.heading'] = 'Apakah Anda yakin?';
+$lang['ClientDialog.confirm.heading_cancel'] = 'Konfirmasi Pembatalan';
+$lang['ClientDialog.confirm.heading_delete'] = 'Konfirmasi Penghapusan';
+$lang['ClientDialog.confirm.text_cancel'] = 'Batal';
+$lang['ClientDialog.confirm.text_confirm'] = 'Konfirmasi';
+$lang['ClientDialog.confirm.text_delete'] = 'Hapus';
+$lang['ClientDialog.confirm.text_keep'] = 'Simpan';
 $lang['ClientDialog.confirm.text_no'] = 'Tidak.';
+$lang['ClientDialog.confirm.text_warning'] = 'Peringatan:';
 $lang['ClientDialog.confirm.text_yes'] = 'Ya.';
 $lang['ClientDialog.password.btn_cancel'] = 'Batal';
 $lang['ClientDialog.password.btn_generate'] = 'Menghasilkan';

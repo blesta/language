@@ -47,5 +47,6 @@ $lang['AdminFilter.index.form.service_statuses'] = 'Servicestatusser';
 $lang['AdminFilter.index.heading.client_filters'] = 'Indstillinger for klientfiltrering';
 $lang['AdminFilter.index.heading.service_filters'] = 'Indstillinger for filtrering af tjenester';
 $lang['AdminFilter.index.page_title'] = 'Massemailer > Filter';
+$lang['AdminFilter.index.text.package_keyboard_hint'] = 'Klik eller brug piletasterne til at vælge pakker, mellemrumstasten til at vælge flere, og Enter-tasten eller pileknapperne til at flytte dem mellem listerne.';
 $lang['AdminFilter.text.all'] = 'Alle';
 

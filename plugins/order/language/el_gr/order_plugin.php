@@ -14,6 +14,7 @@ $lang['AdminCompanyPlugins.settings.event.domains.disable'] = 'Αυτό το σ�
 $lang['AdminCompanyPlugins.settings.event.domains.enable'] = 'Αυτό το συμβάν ενεργοποιείται όταν ένας TLD ενεργοποιείται από τη Διαχείριση τομέων.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatedomainscompanysettingsafter'] = 'Αυτό το συμβάν ενεργοποιείται μετά την ενημέρωση των ρυθμίσεων της εταιρείας Domain Manager.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatepricingafter'] = 'Αυτό το συμβάν ενεργοποιείται μετά την ενημέρωση της τιμολόγησης ενός TLD.';
+$lang['OrderPlugin.!error.templates_move_failed'] = 'Μετακινήστε χειροκίνητα αυτά τα πακέτα προτύπων εντύπων παραγγελίας στη διεύθυνση %2$s, διαφορετικά κάθε έντυπο παραγγελίας που τα χρησιμοποιεί θα επιστρέψει στο προεπιλεγμένο πρότυπο: %1$s.';
 $lang['OrderPlugin.action_staff_client.affiliates'] = 'Διαχείριση θυγατρικών';
 $lang['OrderPlugin.admin_affiliates.name'] = 'Συνεργάτες';
 $lang['OrderPlugin.admin_affiliates.payment_methods'] = 'Μέθοδοι πληρωμής θυγατρικών';

@@ -10,4 +10,5 @@
  */
 
 $lang['OrderFormController.!notice.items_removed'] = 'Einige Artikel wurden aufgrund von Paketbeschränkungen aus Ihrem Warenkorb entfernt';
+$lang['OrderFormController.domain_group.name'] = 'Domains';
 

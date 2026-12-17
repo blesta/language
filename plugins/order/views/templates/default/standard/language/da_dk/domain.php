@@ -1,0 +1,46 @@
+<?php
+/**
+ * Domain
+ *
+ * @package blesta
+ * @subpackage blesta.language.da_dk
+ * @copyright Copyright (c) 2026, Phillips Data, Inc.
+ * @license http://www.blesta.com/license/ The Blesta License Agreement
+ * @link http://www.blesta.com/ Blesta
+ */
+
+$lang['Domain.lookup.domain_available'] = 'Tilgængelig';
+$lang['Domain.lookup.domain_eligible_free'] = 'Berettiget til gratis » %1$s «';
+$lang['Domain.lookup.domain_placeholder'] = 'ditdomæne.com';
+$lang['Domain.lookup.domain_unavailable'] = 'Ikke tilgængelig';
+$lang['Domain.lookup.domains_domain_name'] = 'Domænenavn';
+$lang['Domain.lookup.domains_header_available'] = 'Tillykke! De ledige domæner vises nedenfor.';
+$lang['Domain.lookup.domains_header_free'] = 'Domænet kan være gratis, når det købes sammen med en pakke fra en af følgende pakkegrupper i mindst %1$s: %2$s.';
+$lang['Domain.lookup.domains_header_unavailable'] = 'Beklager, det domæne er ikke ledigt.';
+$lang['Domain.lookup.domains_status'] = 'Status';
+$lang['Domain.lookup.domains_term'] = 'Begreb';
+$lang['Domain.lookup.heading_price'] = 'Pris';
+$lang['Domain.lookup.heading_renew_price'] = 'Fornyelsespris';
+$lang['Domain.lookup.heading_tld'] = 'TLD';
+$lang['Domain.lookup.heading_transfer_price'] = 'Overførselspris';
+$lang['Domain.lookup.hide_all'] = 'Skjul alt';
+$lang['Domain.lookup.load_more_tlds'] = 'Vis mere';
+$lang['Domain.lookup.loading'] = 'Indlæser...';
+$lang['Domain.lookup.lookup_btn'] = 'Tjek ledige pladser';
+$lang['Domain.lookup.order_btn'] = 'Valgt ordre';
+$lang['Domain.lookup.other_btn'] = 'Bestil andre varer';
+$lang['Domain.lookup.show_all'] = 'Vis alle';
+$lang['Domain.lookup.term'] = '%1$s %2$s @ %3$s';
+$lang['Domain.lookup.term_day'] = '%1$s Dag';
+$lang['Domain.lookup.term_days'] = '%1$s Dage';
+$lang['Domain.lookup.term_month'] = '%1$s Måned';
+$lang['Domain.lookup.term_months'] = '%1$s Måneder';
+$lang['Domain.lookup.term_onetime'] = '%1$s @ %2$s';
+$lang['Domain.lookup.term_recurring'] = '%1$s %2$s @ (fornyes på ) %3$s %4$s';
+$lang['Domain.lookup.term_week'] = '%1$s Uge';
+$lang['Domain.lookup.term_weeks'] = '%1$s Uger';
+$lang['Domain.lookup.term_year'] = '%1$s År';
+$lang['Domain.lookup.term_years'] = '%1$s År';
+$lang['Domain.lookup.title'] = 'Tjek, om domænet er ledigt';
+$lang['Domain.lookup.transfer_btn'] = 'Overførsel';
+

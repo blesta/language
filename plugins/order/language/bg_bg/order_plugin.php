@@ -14,6 +14,7 @@ $lang['AdminCompanyPlugins.settings.event.domains.disable'] = 'Това съби
 $lang['AdminCompanyPlugins.settings.event.domains.enable'] = 'Това събитие се задейства, когато даден TLD е активиран от Domain Manager.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatedomainscompanysettingsafter'] = 'Това събитие се задейства след актуализиране на фирмените настройки на Domain Manager.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatepricingafter'] = 'Това събитие се задейства след актуализиране на цената на даден TLD.';
+$lang['OrderPlugin.!error.templates_move_failed'] = 'Преместете ръчно тези пакети с шаблони за формуляри за поръчки на адрес %2$s; в противен случай всеки формуляр за поръчка, който ги използва, ще се пренасочи към шаблона по подразбиране: %1$s.';
 $lang['OrderPlugin.action_staff_client.affiliates'] = 'Управление на филиал';
 $lang['OrderPlugin.admin_affiliates.name'] = 'Партньори';
 $lang['OrderPlugin.admin_affiliates.payment_methods'] = 'Афилиейт методи за плащане';

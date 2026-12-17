@@ -21,5 +21,6 @@ $lang['ModuleManager.!error.module_rows[].valid'] = 'Μία ή περισσότ�
 $lang['ModuleManager.!error.name.empty'] = 'Πρέπει να καθορίσετε ένα όνομα για την ομάδα.';
 $lang['ModuleManager.!error.name.valid'] = 'Το όνομα είναι άκυρο.';
 $lang['ModuleManager.!error.type_id.valid'] = 'Το αναγνωριστικό τύπου είναι άκυρο.';
+$lang['ModuleManager.!error.upgrade.exception'] = 'Δεν ήταν δυνατή η αναβάθμιση της ενότητας « %1$s » για την εταιρεία με αριθμό%2$s: %3$s';
 $lang['ModuleManager.!error.version.valid'] = 'Η έκδοση είναι άκυρη.';
 

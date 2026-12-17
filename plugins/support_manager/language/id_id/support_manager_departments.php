@@ -11,6 +11,7 @@
 
 $lang['SupportManagerDepartments.!error.attachment_types.length'] = 'Daftar jenis lampiran tidak boleh melebihi 255 karakter.';
 $lang['SupportManagerDepartments.!error.auto_delete.format'] = 'Apakah akan menghapus data bidang secara otomatis setelah menutup tiket harus diatur ke 0 atau 1.';
+$lang['SupportManagerDepartments.!error.box_name.exists'] = 'Folder kotak surat "%1$s" tidak ada.';
 $lang['SupportManagerDepartments.!error.client_add.format'] = 'Apakah akan mengizinkan klien untuk menambahkan harus diatur ke 0 atau 1.';
 $lang['SupportManagerDepartments.!error.clients_only.format'] = 'Apakah mengizinkan klien untuk membuka atau membalas tiket harus diatur ke 0 atau 1.';
 $lang['SupportManagerDepartments.!error.close_ticket_interval.format'] = 'Pilih interval penutupan tiket yang valid.';

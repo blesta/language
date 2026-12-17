@@ -10,6 +10,8 @@
  */
 
 $lang['AdminPackageOptions.!error.import_file.missing'] = 'Nahrajte prosím možnost balíčku pro import.';
+$lang['AdminPackageOptions.!error.import_module.missing'] = 'Vyberte prosím modul, ze kterého chcete importovat.';
+$lang['AdminPackageOptions.!error.import_module.not_found'] = 'Vybraný modul neobsahuje žádné importovatelné možnosti.';
 $lang['AdminPackageOptions.!error.option_delete_in_use'] = 'Možnost balíčku nelze odstranit, protože jedna nebo více jejích hodnot je používána službou.';
 $lang['AdminPackageOptions.!error.value_image.type'] = 'Obrázek hodnoty volby musí být soubor JPEG, PNG, GIF nebo WebP.';
 $lang['AdminPackageOptions.!error.value_image.upload'] = 'Obrázek hodnoty volby se nepodařilo nahrát.';
@@ -86,15 +88,21 @@ $lang['AdminPackageOptions.addgroup.field_addgroupsubmit'] = 'Vytvořit skupinu'
 $lang['AdminPackageOptions.addgroup.field_description'] = 'Popis';
 $lang['AdminPackageOptions.addgroup.field_import_file'] = 'Importní soubor';
 $lang['AdminPackageOptions.addgroup.field_importgroupsubmit'] = 'Skupina importérů';
+$lang['AdminPackageOptions.addgroup.field_importmodulesubmit'] = 'Import z modulu';
+$lang['AdminPackageOptions.addgroup.field_module'] = 'Modul';
 $lang['AdminPackageOptions.addgroup.field_name'] = 'Název';
 $lang['AdminPackageOptions.addgroup.heading_basic'] = 'Základní';
 $lang['AdminPackageOptions.addgroup.heading_import'] = 'Skupina importérů';
+$lang['AdminPackageOptions.addgroup.heading_import_file'] = 'Importovat ze souboru';
+$lang['AdminPackageOptions.addgroup.heading_import_module'] = 'Import z modulu';
 $lang['AdminPackageOptions.addgroup.heading_packages'] = 'Členství v balíčku';
 $lang['AdminPackageOptions.addgroup.page_title'] = 'Nová skupina možností balíčků';
 $lang['AdminPackageOptions.addgroup.tab_add'] = 'Přidat skupinu';
 $lang['AdminPackageOptions.addgroup.tab_import'] = 'Skupina importérů';
 $lang['AdminPackageOptions.addgroup.text_availablepackages'] = 'Dostupné balíčky';
+$lang['AdminPackageOptions.addgroup.text_import_module_info'] = 'Vyberte modul, aby se jeho konfigurovatelné možnosti automaticky importovaly jako nová skupina.';
 $lang['AdminPackageOptions.addgroup.text_memberpackages'] = 'Členské balíčky';
+$lang['AdminPackageOptions.addgroup.text_no_modules'] = 'Nejsou k dispozici žádné moduly s konfigurovatelnými možnostmi.';
 $lang['AdminPackageOptions.edit.boxtitle_editoption'] = 'Možnost aktualizace balíčku';
 $lang['AdminPackageOptions.edit.categorylink_editoption'] = 'Přidání další možnosti';
 $lang['AdminPackageOptions.edit.field_addable'] = 'Klient může přidat';

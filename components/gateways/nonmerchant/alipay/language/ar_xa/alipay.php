@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['Alipay.!error.failed.response'] = 'لم يتسن التحقق من صحة المعاملة.';
 $lang['Alipay.!error.merchant_email.valid'] = 'يجب إدخال عنوان بريد إلكتروني صالح.';
 $lang['Alipay.!error.merchant_uid.valid'] = 'يجب عليك إدخال معرّف/معرّف هوية/معرف تاجر صالح.';
 $lang['Alipay.!error.signature_key.valid'] = 'يجب إدخال مفتاح توقيع صحيح.';

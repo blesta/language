@@ -21,5 +21,6 @@ $lang['ModuleManager.!error.module_rows[].valid'] = 'אחת או יותר מהש
 $lang['ModuleManager.!error.name.empty'] = 'עליך לציין שם לקבוצה.';
 $lang['ModuleManager.!error.name.valid'] = 'השם אינו חוקי.';
 $lang['ModuleManager.!error.type_id.valid'] = 'מזהה הסוג אינו חוקי.';
+$lang['ModuleManager.!error.upgrade.exception'] = 'לא ניתן היה לשדרג את מודול ה- %1$s עבור החברה מס\'%2$s: %3$s';
 $lang['ModuleManager.!error.version.valid'] = 'הגרסה אינה חוקית.';
 

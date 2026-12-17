@@ -47,6 +47,7 @@ $lang['Services.!error.prorate.format'] = 'Το αν θα γίνει επιμε�
 $lang['Services.!error.qty.available'] = 'Επίτευξη ορίου ποσότητας. Εάν είναι δυνατόν, παρακαλούμε επιλέξτε μικρότερη ποσότητα.';
 $lang['Services.!error.qty.format'] = 'Η ποσότητα πρέπει να είναι αριθμός.';
 $lang['Services.!error.qty.length'] = 'Το μήκος της ποσότητας δεν μπορεί να υπερβαίνει τους 10 χαρακτήρες.';
+$lang['Services.!error.qty.min'] = 'Η ποσότητα πρέπει να είναι τουλάχιστον 1.';
 $lang['Services.!error.service_id.exists'] = 'Μη έγκυρο αναγνωριστικό υπηρεσίας.';
 $lang['Services.!error.service_id.has_children'] = 'Αυτή η υπηρεσία δεν μπορεί να διαγραφεί, επειδή έχει θυγατρικές υπηρεσίες. Παρακαλούμε ακυρώστε ή διαγράψτε αυτές τις υπηρεσίες και δοκιμάστε ξανά.';
 $lang['Services.!error.status.format'] = 'Μη έγκυρη κατάσταση.';

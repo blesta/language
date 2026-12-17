@@ -62,6 +62,7 @@ $lang['AdminCompanyPlugins.settings.event.clients.delete'] = 'Bu olay, bir istem
 $lang['AdminCompanyPlugins.settings.event.clients.deletenote'] = 'Bu olay, bir müşteri notu silindiğinde tetiklenir.';
 $lang['AdminCompanyPlugins.settings.event.clients.edit'] = 'Bu olay, bir istemci güncellendiğinde tetiklenir.';
 $lang['AdminCompanyPlugins.settings.event.clients.editnote'] = 'Bu olay, bir müşteri notu güncellendiğinde tetiklenir.';
+$lang['AdminCompanyPlugins.settings.event.clientsearch.getresults'] = 'Bu olay, bir müşteri müşteri portalında arama yaptığında tetiklenir.';
 $lang['AdminCompanyPlugins.settings.event.companies.add'] = 'Bu olay, bir şirket oluşturulduğunda tetiklenir.';
 $lang['AdminCompanyPlugins.settings.event.companies.delete'] = 'Bu olay, bir şirket silindiğinde tetiklenir.';
 $lang['AdminCompanyPlugins.settings.event.companies.edit'] = 'Bu olay, bir şirket güncellendiğinde tetiklenir.';

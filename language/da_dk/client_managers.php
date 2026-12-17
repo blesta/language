@@ -46,6 +46,7 @@ $lang['ClientManagers.index.heading_status'] = 'Status';
 $lang['ClientManagers.index.no_results'] = 'Du har ikke inviteret nogen brugere til at administrere denne konto.';
 $lang['ClientManagers.index.option_edit'] = 'Rediger';
 $lang['ClientManagers.index.option_revoke'] = 'Tilbagekald';
+$lang['ClientManagers.index.page_title'] = 'Ledere';
 $lang['ClientManagers.index.text_status_accepted'] = 'Accepteret';
 $lang['ClientManagers.index.text_status_pending'] = 'Afventer';
 $lang['ClientManagers.invite.boxtitle_management_invitation'] = 'Invitation fra ledelsen';

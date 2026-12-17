@@ -11,6 +11,7 @@
 
 $lang['AdminSettings.!success.settings_updated'] = 'Ustawienia afiliacyjne zostały zaktualizowane.';
 $lang['AdminSettings.settings.boxtitle_settings'] = 'Ustawienia ogólne';
+$lang['AdminSettings.settings.field_allow_currency_selection'] = 'Zezwól na wybór waluty wypłaty';
 $lang['AdminSettings.settings.field_commission_amount'] = 'Kwota prowizji';
 $lang['AdminSettings.settings.field_commission_type'] = 'Rodzaj prowizji';
 $lang['AdminSettings.settings.field_cookie_tld'] = 'Czas trwania pliku cookie (w dniach)';
@@ -24,6 +25,7 @@ $lang['AdminSettings.settings.field_withdrawal_currency'] = 'Waluta wypłaty';
 $lang['AdminSettings.settings.submit_cancel'] = 'Anuluj';
 $lang['AdminSettings.settings.submit_settings'] = 'Zapisz ustawienia';
 $lang['AdminSettings.settings.text_inheritance'] = 'Ustawienia partnera firmy są dziedziczone przez nowo utworzonych partnerów, ale są następnie zastępowane przez indywidualne ustawienia partnera.';
+$lang['AdminSettings.settings.tooltip_allow_currency_selection'] = 'Czy partnerzy mogą wnioskować o wypłatę w walucie innej niż waluta wypłaty. Walutę można wybrać tylko wtedy, gdy jest ona skonfigurowana dla tej firmy, a jej kurs różni się od kursu waluty wypłaty, ponieważ wypłaty w walutach o tym samym kursie są realizowane w stosunku 1:1.';
 $lang['AdminSettings.settings.tooltip_commission_type'] = 'Metoda obliczania używana do określenia prowizji za polecenie.  Może to być stała wartość za zamówienie lub procent całkowitej kwoty zamówienia.';
 $lang['AdminSettings.settings.tooltip_cookie_tld'] = 'Dni, w których afiliacyjny plik cookie pozostaje ważny po kliknięciu linku polecającego.';
 $lang['AdminSettings.settings.tooltip_maturity_days'] = 'Liczba dni po dokonaniu płatności polecenie staje się dostępne do wypłaty.';

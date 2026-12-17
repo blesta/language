@@ -251,6 +251,7 @@ $lang['Internetbs.tab_whois.section_Admin'] = 'Администратор';
 $lang['Internetbs.tab_whois.section_Billing'] = 'Фактуриране';
 $lang['Internetbs.tab_whois.section_Registrant'] = 'Регистрант';
 $lang['Internetbs.tab_whois.section_Technical'] = 'Технически';
+$lang['Internetbs.transfer.Domain'] = 'Домейн';
 $lang['Internetbs.transfer.transferAuthInfo'] = 'Код EPP';
 $lang['Internetbs.whois.Admin_City'] = 'Град';
 $lang['Internetbs.whois.Admin_CountryCode'] = 'Код на страната';

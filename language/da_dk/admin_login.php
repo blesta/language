@@ -13,6 +13,7 @@ $lang['AdminLogin.!error.captcha.invalid'] = 'Den indtastede captcha var ugyldig
 $lang['AdminLogin.!error.step_up_expired'] = 'Step up-sessionen er udløbet.';
 $lang['AdminLogin.!error.unknown_user'] = 'Brugernavnet genkendes ikke, eller adgangskoden kan ikke nulstilles.';
 $lang['AdminLogin.!info.otp'] = 'To-faktor-autentificering er påkrævet for denne bruger. Indtast venligst din OTP (engangsadgangskode) nedenfor.';
+$lang['AdminLogin.!info.otp_email'] = 'Der er registreret et login fra en ny IP-adresse. Indtast venligst den bekræftelseskode, der er sendt til din e-mailadresse, nedenfor.';
 $lang['AdminLogin.!info.reset_password'] = 'Indtast dit brugernavn nedenfor, og du vil få tilsendt et tidsfølsomt link, så du kan indstille en ny adgangskode.';
 $lang['AdminLogin.!info.step_up'] = 'For at kunne fortsætte er det nødvendigt at bekræfte din adgang igen ved at indtaste din adgangskode nedenfor.';
 $lang['AdminLogin.!info.step_up_otp'] = 'For at kunne fortsætte er det nødvendigt at bekræfte din adgang igen ved at indtaste din OTP (One-time Password) nedenfor.';

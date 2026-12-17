@@ -14,6 +14,7 @@ $lang['AdminCompanyPlugins.settings.event.domains.disable'] = 'Cet événement e
 $lang['AdminCompanyPlugins.settings.event.domains.enable'] = 'Cet événement est déclenché lorsqu\'un TLD est activé à partir du gestionnaire de domaine.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatedomainscompanysettingsafter'] = 'Cet événement est déclenché après la mise à jour des paramètres de la société Domain Manager.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatepricingafter'] = 'Cet événement est déclenché après la mise à jour de la tarification d\'un TLD.';
+$lang['OrderPlugin.!error.templates_move_failed'] = 'Déplacez manuellement ces packs de modèles de bons de commande vers %2$s; sinon, tout bon de commande les utilisant reprendra le modèle par défaut : %1$s.';
 $lang['OrderPlugin.action_staff_client.affiliates'] = 'Gérer l\'affiliation';
 $lang['OrderPlugin.admin_affiliates.name'] = 'Affiliés';
 $lang['OrderPlugin.admin_affiliates.payment_methods'] = 'Méthodes de paiement des affiliés';

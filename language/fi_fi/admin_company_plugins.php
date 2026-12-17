@@ -62,6 +62,7 @@ $lang['AdminCompanyPlugins.settings.event.clients.delete'] = 'Tämä tapahtuma l
 $lang['AdminCompanyPlugins.settings.event.clients.deletenote'] = 'Tämä tapahtuma laukeaa, kun asiakkaan muistiinpano poistetaan.';
 $lang['AdminCompanyPlugins.settings.event.clients.edit'] = 'Tämä tapahtuma laukeaa, kun asiakas päivitetään.';
 $lang['AdminCompanyPlugins.settings.event.clients.editnote'] = 'Tämä tapahtuma laukeaa, kun asiakkaan muistiinpano päivitetään.';
+$lang['AdminCompanyPlugins.settings.event.clientsearch.getresults'] = 'Tämä tapahtuma laukeaa, kun asiakas tekee haun asiakasportaalissa.';
 $lang['AdminCompanyPlugins.settings.event.companies.add'] = 'Tämä tapahtuma laukeaa, kun yritys perustetaan.';
 $lang['AdminCompanyPlugins.settings.event.companies.delete'] = 'Tämä tapahtuma laukeaa, kun yritys poistetaan.';
 $lang['AdminCompanyPlugins.settings.event.companies.edit'] = 'Tämä tapahtuma laukeaa, kun yrityksen tiedot päivitetään.';

@@ -251,6 +251,7 @@ $lang['Internetbs.tab_whois.section_Admin'] = 'المسؤول';
 $lang['Internetbs.tab_whois.section_Billing'] = 'الفواتير';
 $lang['Internetbs.tab_whois.section_Registrant'] = 'المسجل';
 $lang['Internetbs.tab_whois.section_Technical'] = 'التقنية';
+$lang['Internetbs.transfer.Domain'] = 'المجال';
 $lang['Internetbs.transfer.transferAuthInfo'] = 'كود EPP';
 $lang['Internetbs.whois.Admin_City'] = 'المدينة';
 $lang['Internetbs.whois.Admin_CountryCode'] = 'رمز البلد';

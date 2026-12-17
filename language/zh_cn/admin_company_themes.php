@@ -12,6 +12,7 @@
 $lang['AdminCompanyThemes.!error.import_file.missing'] = '请上传要导入的主题。';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_admin'] = '导入的主题不是管理界面主题。';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_client'] = '导入的主题不是客户端界面主题。';
+$lang['AdminCompanyThemes.!notice.theme_not_applied'] = 'Meridian 客户端模板目前未应用主题颜色或自定义 CSS，因此在此处设置的颜色和自定义 CSS 在客户端区域中不会生效。若要应用这些设置，请<a href="%1$s">在“外观与风格”&gt;“模板”</a>下启用“应用主题颜色和自定义 CSS”选项。';
 $lang['AdminCompanyThemes.!success.theme_added'] = '已成功添加主题"%1$s"。';
 $lang['AdminCompanyThemes.!success.theme_deleted'] = '主题"%1$s "已成功删除。';
 $lang['AdminCompanyThemes.!success.theme_updated'] = '主题"%1$s "已成功更新。';

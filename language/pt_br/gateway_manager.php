@@ -15,5 +15,6 @@ $lang['GatewayManager.!error.currencies.not_default'] = 'Essa porta de entrada e
 $lang['GatewayManager.!error.currencies[].exists'] = 'Pelo menos uma moeda não é aceita por esse gateway.';
 $lang['GatewayManager.!error.currencies[].in_use'] = 'Pelo menos uma moeda está sendo usada atualmente por outro gateway.';
 $lang['GatewayManager.!error.name.valid'] = 'O nome é inválido.';
+$lang['GatewayManager.!error.upgrade.exception'] = 'Não foi possível atualizar o gateway %1$s para a empresa nº%2$s: %3$s';
 $lang['GatewayManager.!error.version.valid'] = 'A versão é inválida.';
 

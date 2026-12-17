@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['Alipay.!error.failed.response'] = 'לא ניתן לאמת את העסקה.';
 $lang['Alipay.!error.merchant_email.valid'] = 'עליך להזין כתובת דוא"ל חוקית.';
 $lang['Alipay.!error.merchant_uid.valid'] = 'עליך להזין מספר UID/PID תקף של הסוחר.';
 $lang['Alipay.!error.signature_key.valid'] = 'עליך להזין מפתח חתימה תקף.';

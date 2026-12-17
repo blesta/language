@@ -10,6 +10,7 @@
  */
 
 $lang['ClientMain.index.any'] = 'Qualsiasi';
+$lang['ClientMain.index.boxtitle_recent_tickets'] = 'Richieste di assistenza recenti';
 $lang['ClientMain.index.boxtitle_tickets'] = 'Biglietti';
 $lang['ClientMain.index.category_closed'] = 'Chiuso';
 $lang['ClientMain.index.category_open'] = 'Aperto';
@@ -32,5 +33,6 @@ $lang['ClientMain.index.minutes'] = '%1$s minuti';
 $lang['ClientMain.index.no_results'] = 'Al momento non ci sono biglietti con questo stato.';
 $lang['ClientMain.index.option_close'] = 'Chiudere';
 $lang['ClientMain.index.option_reply'] = 'Risposta';
+$lang['ClientMain.index.option_view'] = 'Visualizza';
 $lang['ClientMain.index.page_title'] = 'Assistenza > Biglietti';
 

@@ -16,6 +16,7 @@ $lang['Affiliates.index.boxtitle_affiliates'] = '联属会员概述';
 $lang['Affiliates.index.commission_type'] = '支付水平';
 $lang['Affiliates.index.conversion_fraction'] = '平均 %1$s/%2$s';
 $lang['Affiliates.index.conversion_rate'] = '转换率';
+$lang['Affiliates.index.copy_referral_link'] = '复制到剪贴板';
 $lang['Affiliates.index.field.commission_fixed'] = '%1$s 每成功推荐一位符合条件的用户，可获得一次奖励';
 $lang['Affiliates.index.field.commission_percentage'] = '每笔到期转介的 %1$s';
 $lang['Affiliates.index.inactive'] = '该联盟已被标记为不活跃。';

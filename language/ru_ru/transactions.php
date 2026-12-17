@@ -30,6 +30,7 @@ $lang['Transactions.!error.name.length'] = 'Длина имени не долж�
 $lang['Transactions.!error.parent_transaction_id.length'] = 'Длина идентификатора родительской транзакции не должна превышать 128 символов.';
 $lang['Transactions.!error.reference_id.length'] = 'Длина идентификатора ссылки не должна превышать 128 символов.';
 $lang['Transactions.!error.status.format'] = 'Неверный статус транзакции.';
+$lang['Transactions.!error.transaction_id.client_matches'] = 'Суммы по счетам-фактурам не удалось привязать, поскольку один или несколько счетов-фактур не относятся к клиенту данной транзакции.';
 $lang['Transactions.!error.transaction_id.currency_matches'] = 'Суммы счета-фактуры не могут быть применены, поскольку они не соответствуют валюте операции.';
 $lang['Transactions.!error.transaction_id.exists'] = 'Неверный идентификатор транзакции.';
 $lang['Transactions.!error.transaction_id.length'] = 'Длина идентификатора транзакции не должна превышать 128 символов.';

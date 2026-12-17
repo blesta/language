@@ -9,12 +9,15 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['Checkout.!error.empty_cart'] = 'سلة التسوق الخاصة بك فارغة، لذا لا يوجد ما يمكنك طلبه.';
 $lang['Checkout.!error.invalid_agree_recurring_consent'] = 'يجب عليك الموافقة على الفوترة المتكررة للمتابعة.';
 $lang['Checkout.!error.invalid_agree_tos'] = 'يجب عليك الإقرار بموافقتك على الشروط والأحكام.';
 $lang['Checkout.!error.no_payment_info'] = 'يجب عليك تحديد طريقة الدفع من أجل المتابعة.';
 $lang['Checkout.!error.not_client_owner'] = 'يجب عليك تسجيل الدخول بصفتك مالك العميل من أجل المتابعة.';
+$lang['Checkout.!error.order_not_created'] = 'تعذر إنشاء طلبك. يرجى مراجعة سلة التسوق ومحاولة الإجراء مرة أخرى.';
 $lang['Checkout.!error.payment_authorize'] = 'تعذر التصريح بالدفع لحساب الدفع المحدد.  يرجى تحديد حساب آخر أو المحاولة مرة أخرى.';
 $lang['Checkout.!info.ach_verification'] = 'تحتاج إلى التحقق من هذا الحساب قبل أن تتمكن من استخدامه لإجراء عملية دفع. ستعيد هذه العملية توجيهك بعيداً عن الصفحة الحالية.';
+$lang['Checkout.!info.payment_in_progress'] = 'يجري حالياً معالجة هذه الدفعة. يرجى الانتظار ثم المحاولة مرة أخرى.';
 $lang['Checkout.!info.unverified_email'] = 'تم إرسال رابط إلى عنوان البريد الإلكتروني الذي قدمته. يُرجى النقر على الرابط الموجود في البريد الإلكتروني للتحقق من عنوان بريدك الإلكتروني قبل الشروع في الدفع.';
 $lang['Checkout.!info.unverified_email_button'] = 'إعادة إرسال البريد الإلكتروني للتحقق';
 $lang['Checkout.ach_info.field_accountnum'] = 'رقم الحساب';
@@ -30,6 +33,13 @@ $lang['Checkout.cc_info.tooltip_code'] = 'رمز الأمان المكون من 
 $lang['Checkout.cc_info.tooltip_savedetails'] = 'يمكن استخدام تفاصيل الدفع المحفوظة لإجراء الدفع في المستقبل دون الحاجة إلى إدخال التفاصيل في كل مرة.';
 $lang['Checkout.complete.almost_complete_description'] = 'تم استلام طلبك، في انتظار الدفع أدناه.';
 $lang['Checkout.complete.complete_description'] = 'شكراً لك على طلبك! لقد اكتمل طلبك الآن.';
+$lang['Checkout.complete.header_almost_complete'] = 'اقتربنا من الهدف...';
+$lang['Checkout.complete.header_complete'] = 'اكتمل الطلب';
+$lang['Checkout.complete.next_invoices'] = 'الفواتير';
+$lang['Checkout.complete.next_invoices_link'] = 'عرض الفواتير';
+$lang['Checkout.complete.next_order'] = 'هل تحتاج إلى أي شيء آخر؟';
+$lang['Checkout.complete.next_services'] = 'إدارة الخدمات';
+$lang['Checkout.complete.next_services_link'] = 'عرض الخدمات';
 $lang['Checkout.complete.order_number'] = 'رقم الطلب%1$s';
 $lang['Checkout.complete.quantity'] = '%1$s @';
 $lang['Checkout.complete.table_description'] = 'الوصف';
@@ -53,10 +63,12 @@ $lang['Checkout.getpaymentaccounts.paymentaccount_ach'] = 'حسابات ACH';
 $lang['Checkout.getpaymentaccounts.paymentaccount_cc'] = 'حسابات البطاقات الائتمانية';
 $lang['Checkout.index.description_invoice'] = 'رقم الفاتورة%1$s';
 $lang['Checkout.index.field_agree_recurring_consent'] = 'أنا أفوض %1$s بتخزين طريقة الدفع الخاصة بي وتخزين الرسوم %2$s ابتداءً من اليوم، إلى أن أقوم بالإلغاء. يمكنني الإلغاء في أي وقت عبر الإنترنت من خلال حسابي.';
+$lang['Checkout.index.field_agree_recurring_consent_heading'] = 'تفويض الفوترة المتكررة';
 $lang['Checkout.index.field_agree_tos'] = 'لقد قرأت <a href="%1$s" target="_blank">الشروط والأحكام</a> ووافقت عليها';
 $lang['Checkout.index.recurring_and'] = 'و';
 $lang['Checkout.index.recurring_every'] = 'كل %1$s';
 $lang['Checkout.index.recurring_every_term'] = 'كل %1$s %2$s';
+$lang['Checkout.index.secure_note'] = 'يتم إرسال تفاصيل الدفع الخاصة بك بطريقة آمنة.';
 $lang['Checkout.index.totals.credit'] = 'الائتمان:';
 $lang['Checkout.index.totals.discount'] = 'خصم:';
 $lang['Checkout.index.totals.paid'] = 'مدفوعة الأجر:';

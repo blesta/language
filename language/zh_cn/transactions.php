@@ -30,6 +30,7 @@ $lang['Transactions.!error.name.length'] = '名称长度不得超过 32 个字�
 $lang['Transactions.!error.parent_transaction_id.length'] = '父事务 ID 长度不得超过 128 个字符。';
 $lang['Transactions.!error.reference_id.length'] = '参考编号长度不得超过 128 个字符。';
 $lang['Transactions.!error.status.format'] = '交易状态无效。';
+$lang['Transactions.!error.transaction_id.client_matches'] = '由于有一张或多张发票不属于该交易的客户，因此无法将发票金额进行抵扣。';
 $lang['Transactions.!error.transaction_id.currency_matches'] = '发票金额与交易货币不符，因此无法应用。';
 $lang['Transactions.!error.transaction_id.exists'] = '交易 ID 无效。';
 $lang['Transactions.!error.transaction_id.length'] = '交易 ID 长度不得超过 128 个字符。';

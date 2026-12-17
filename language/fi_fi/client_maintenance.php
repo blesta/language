@@ -11,4 +11,5 @@
 
 $lang['ClientMaintenance.index.maintenance_heading'] = 'Huoltotila';
 $lang['ClientMaintenance.index.page_title'] = 'Huolto';
+$lang['ClientMaintenance.index.refresh'] = 'Päivitä sivu';
 

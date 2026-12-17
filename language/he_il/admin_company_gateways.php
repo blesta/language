@@ -9,9 +9,15 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['AdminCompanyGateways.!error.oauth_gateway_invalid'] = 'שער הגישה לאישור אינו קיים.';
+$lang['AdminCompanyGateways.!error.oauth_not_supported'] = 'השער אינו תומך באימות בדרך זו.';
+$lang['AdminCompanyGateways.!error.oauth_request_invalid'] = 'בקשת ההרשאה אינה חוקית.';
 $lang['AdminCompanyGateways.!success.default_gateways_updated'] = 'שער התשלומים המוגדר כברירת מחדל עודכן בהצלחה.';
 $lang['AdminCompanyGateways.!success.installed'] = 'השער הותקן בהצלחה.';
 $lang['AdminCompanyGateways.!success.manage_updated'] = 'השער עודכן בהצלחה.';
+$lang['AdminCompanyGateways.!success.oauth_cancelled'] = 'האישור שהיה בתהליך בוטל.';
+$lang['AdminCompanyGateways.!success.oauth_disconnected'] = 'השער נותק בהצלחה.';
+$lang['AdminCompanyGateways.!success.oauth_revocations_retried'] = 'החשבון שהיה מחובר בעבר נותק.';
 $lang['AdminCompanyGateways.!success.uninstalled'] = 'השער הוסר בהצלחה.';
 $lang['AdminCompanyGateways.!success.upgraded'] = 'השדרוג של השער הושלם בהצלחה.';
 $lang['AdminCompanyGateways.!tab.available'] = 'זמין';
@@ -28,6 +34,8 @@ $lang['AdminCompanyGateways.available.text_merchant_none'] = 'אין שערי ת
 $lang['AdminCompanyGateways.available.text_merchantach'] = 'ACH';
 $lang['AdminCompanyGateways.available.text_merchantachform'] = 'טופס מותאם אישית של ACH';
 $lang['AdminCompanyGateways.available.text_merchantachoffsite'] = 'ACH מחוץ לאתר';
+$lang['AdminCompanyGateways.available.text_merchantachstatus'] = 'סטטוס ACH';
+$lang['AdminCompanyGateways.available.text_merchantachverification'] = 'אימות ACH';
 $lang['AdminCompanyGateways.available.text_merchantcc'] = 'כרטיס אשראי';
 $lang['AdminCompanyGateways.available.text_merchantccform'] = 'טופס מותאם אישית לכרטיסי אשראי';
 $lang['AdminCompanyGateways.available.text_merchantccoffsite'] = 'כרטיס אשראי מחוץ לאתר';
@@ -40,6 +48,9 @@ $lang['AdminCompanyGateways.installed.btn_save'] = 'עדכון';
 $lang['AdminCompanyGateways.installed.btn_uninstall'] = 'הסרה';
 $lang['AdminCompanyGateways.installed.btn_upgrade'] = 'שדרוג';
 $lang['AdminCompanyGateways.installed.confirm_uninstall'] = 'האם אתה בטוח שברצונך להסיר את השער הזה?';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite'] = 'שער תשלום זה מאחסן פרטי תשלום מחוץ לאתר, וחשבונות התשלום המאוחסנים ב- %1$s מקושרים אליו. התקנה מחדש של שער התשלום תקצה לו מזהה חדש, ולכן חשבונות התשלום הללו כבר לא יהיו מקושרים אליו והתשלומים ייכשלו. האם אתה בטוח שברצונך להסיר את שער התשלום הזה?';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite_button'] = 'הסר את ההתקנה בכל מקרה';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite_title'] = 'חשבונות התשלום יפסיקו לפעול';
 $lang['AdminCompanyGateways.installed.heading_default_gateways'] = 'שער תשלומים ברירת מחדל';
 $lang['AdminCompanyGateways.installed.heading_merchant'] = 'סוחר';
 $lang['AdminCompanyGateways.installed.heading_nonmerchant'] = 'לא סוחר';
@@ -52,6 +63,8 @@ $lang['AdminCompanyGateways.installed.text_merchant_none'] = 'אין שערי ת
 $lang['AdminCompanyGateways.installed.text_merchantach'] = 'ACH';
 $lang['AdminCompanyGateways.installed.text_merchantachform'] = 'טופס מותאם אישית של ACH';
 $lang['AdminCompanyGateways.installed.text_merchantachoffsite'] = 'ACH מחוץ לאתר';
+$lang['AdminCompanyGateways.installed.text_merchantachstatus'] = 'סטטוס ACH';
+$lang['AdminCompanyGateways.installed.text_merchantachverification'] = 'אימות ACH';
 $lang['AdminCompanyGateways.installed.text_merchantcc'] = 'כרטיס אשראי';
 $lang['AdminCompanyGateways.installed.text_merchantccform'] = 'טופס מותאם אישית לכרטיסי אשראי';
 $lang['AdminCompanyGateways.installed.text_merchantccoffsite'] = 'כרטיס אשראי מחוץ לאתר';

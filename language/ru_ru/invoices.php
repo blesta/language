@@ -87,6 +87,7 @@ $lang['Invoices.!line_item.service_setup_fee_description'] = '%1$s - %2$s Пла
 $lang['Invoices.!note_private.line_item'] = '- %1$s @ %2$s: %3$s';
 $lang['Invoices.!note_private.removed_lines'] = 'Удаленные позиции:';
 $lang['Invoices.!note_private.service_cancel_date'] = 'Услуга #%1$s отменена %2$s.';
+$lang['Invoices.!note_private.service_cancel_renewal'] = 'Услуга №%1$s была удалена, так как планируется её отмена %2$s.';
 $lang['Invoices.cache_methods.json'] = 'JSON';
 $lang['Invoices.cache_methods.json_pdf'] = 'JSON + PDF';
 $lang['Invoices.cache_methods.none'] = 'Нет';

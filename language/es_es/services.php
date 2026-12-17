@@ -47,6 +47,7 @@ $lang['Services.!error.prorate.format'] = 'El prorrateo debe establecerse como "
 $lang['Services.!error.qty.available'] = 'Se ha alcanzado el límite de cantidad. Si es posible, seleccione una cantidad menor.';
 $lang['Services.!error.qty.format'] = 'La cantidad debe ser un número.';
 $lang['Services.!error.qty.length'] = 'La longitud de la cantidad no puede superar los 10 caracteres.';
+$lang['Services.!error.qty.min'] = 'La cantidad debe ser de al menos 1.';
 $lang['Services.!error.service_id.exists'] = 'ID de servicio no válido.';
 $lang['Services.!error.service_id.has_children'] = 'Este servicio no puede ser eliminado porque tiene servicios infantiles. Por favor, cancele o elimine estos servicios e inténtelo de nuevo.';
 $lang['Services.!error.status.format'] = 'Estado no válido.';

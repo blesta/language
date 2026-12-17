@@ -12,10 +12,17 @@
 $lang['Coingate.!error.api_key.empty'] = 'لا يمكن أن يكون مفتاح API فارغاً';
 $lang['Coingate.!error.api_secret.empty'] = 'لا يمكن أن يكون سر API فارغاً';
 $lang['Coingate.!error.app_id.empty'] = 'لا يمكن أن يكون معرّف التطبيق فارغاً.';
+$lang['Coingate.!error.client.invalid'] = 'لا يشير طلب CoinGate إلى عميل صالح.';
 $lang['Coingate.!error.failed.response'] = 'تعذرت معالجة المعاملة.';
+$lang['Coingate.!error.invoices.invalid'] = 'لم يتسن التحقق من الفواتير المشار إليها في طلب CoinGate، ولذلك لم يتم تقييد الدفعة.';
+$lang['Coingate.!error.order.malformed'] = 'طلب CoinGate الذي تم استرداده للتحقق غير مكتمل.';
+$lang['Coingate.!error.order.missing'] = 'لم يشر الإخطار إلى أي طلب من CoinGate.';
+$lang['Coingate.!error.order.not_found'] = 'تفيد CoinGate بعدم وجود أي طلب يحمل الرقم التعريفي المذكور في الإشعار.';
+$lang['Coingate.!error.order.unavailable'] = 'تعذر استرداد طلب CoinGate للتحقق منه. يجب إعادة محاولة إرسال الإشعار.';
 $lang['Coingate.!error.payment.canceled'] = 'تم إلغاء المعاملة وتعذرت معالجتها.';
 $lang['Coingate.!error.payment.expired'] = 'انتهت صلاحية المعاملة وتعذرت معالجتها.';
 $lang['Coingate.!error.payment.invalid'] = 'المعاملة غير صالحة ولا يمكن معالجتها.';
+$lang['Coingate.!error.token.invalid'] = 'رمز الاستدعاء غير صالح لطلب CoinGate.';
 $lang['Coingate.api_key'] = 'مفتاح واجهة برمجة التطبيقات';
 $lang['Coingate.api_secret'] = 'واجهة برمجة التطبيقات السرية';
 $lang['Coingate.app_id'] = 'معرّف التطبيق';

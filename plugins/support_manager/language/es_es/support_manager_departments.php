@@ -11,6 +11,7 @@
 
 $lang['SupportManagerDepartments.!error.attachment_types.length'] = 'La lista de tipos de archivos adjuntos no puede superar los 255 caracteres de longitud.';
 $lang['SupportManagerDepartments.!error.auto_delete.format'] = 'Se debe establecer en 0 o 1 si se deben borrar automáticamente los datos del campo después de cerrar un ticket.';
+$lang['SupportManagerDepartments.!error.box_name.exists'] = 'La carpeta del buzón «%1$s » no existe.';
 $lang['SupportManagerDepartments.!error.client_add.format'] = 'Permitir o no que el cliente añada debe ser 0 o 1.';
 $lang['SupportManagerDepartments.!error.clients_only.format'] = 'Se debe establecer en 0 o 1 si se permite a los clientes abrir o responder tickets.';
 $lang['SupportManagerDepartments.!error.close_ticket_interval.format'] = 'Seleccione un intervalo de cierre válido.';

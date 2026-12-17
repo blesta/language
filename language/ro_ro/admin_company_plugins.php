@@ -62,6 +62,7 @@ $lang['AdminCompanyPlugins.settings.event.clients.delete'] = 'Acest eveniment es
 $lang['AdminCompanyPlugins.settings.event.clients.deletenote'] = 'Acest eveniment este declanșat atunci când o notă de client este ștearsă.';
 $lang['AdminCompanyPlugins.settings.event.clients.edit'] = 'Acest eveniment este declanșat atunci când un client este actualizat.';
 $lang['AdminCompanyPlugins.settings.event.clients.editnote'] = 'Acest eveniment este declanșat atunci când o notă de client este actualizată.';
+$lang['AdminCompanyPlugins.settings.event.clientsearch.getresults'] = 'Acest eveniment este declanșat atunci când un client efectuează o căutare în portalul pentru clienți.';
 $lang['AdminCompanyPlugins.settings.event.companies.add'] = 'Acest eveniment este declanșat atunci când se creează o societate.';
 $lang['AdminCompanyPlugins.settings.event.companies.delete'] = 'Acest eveniment este declanșat atunci când o societate este ștearsă.';
 $lang['AdminCompanyPlugins.settings.event.companies.edit'] = 'Acest eveniment este declanșat atunci când o societate este actualizată.';

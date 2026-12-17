@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['Cart.!error.cart_stale'] = '自本页面加载以来，您的购物车内容已发生变化。请检查购物车内容，然后重试。';
 $lang['Cart.!error.coupon_applied'] = '优惠券无法使用。';
 $lang['Cart.!success.all_items_removed'] = '所有商品已从您的购物车中移除。';
 $lang['Cart.!success.coupon_applied'] = '优惠券已成功应用。';

@@ -87,6 +87,7 @@ $lang['Invoices.!line_item.service_setup_fee_description'] = '%1$s - %2$s Frais 
 $lang['Invoices.!note_private.line_item'] = '- %1$s @ %2$s : %3$s';
 $lang['Invoices.!note_private.removed_lines'] = 'Suppression de postes :';
 $lang['Invoices.!note_private.service_cancel_date'] = 'Service #%1$s annulé %2$s.';
+$lang['Invoices.!note_private.service_cancel_renewal'] = 'Le renouvellement du service n°%1$s a été supprimé, car ce service va être résilié %2$s.';
 $lang['Invoices.cache_methods.json'] = 'JSON';
 $lang['Invoices.cache_methods.json_pdf'] = 'JSON + PDF';
 $lang['Invoices.cache_methods.none'] = 'Aucun';

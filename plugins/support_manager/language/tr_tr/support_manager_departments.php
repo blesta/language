@@ -11,6 +11,7 @@
 
 $lang['SupportManagerDepartments.!error.attachment_types.length'] = 'Ek türü listesinin uzunluğu 255 karakteri geçemez.';
 $lang['SupportManagerDepartments.!error.auto_delete.format'] = 'Bir destek talebi kapatıldıktan sonra alan verilerinin otomatik olarak silinip silinmeyeceği 0 veya 1 olarak ayarlanmalıdır.';
+$lang['SupportManagerDepartments.!error.box_name.exists'] = '"%1$s" adlı posta kutusu klasörü mevcut değil.';
 $lang['SupportManagerDepartments.!error.client_add.format'] = 'İstemcinin ekleme yapmasına izin verilip verilmeyeceği 0 veya 1 olarak ayarlanmalıdır.';
 $lang['SupportManagerDepartments.!error.clients_only.format'] = 'İstemcilerin destek taleplerini açmasına veya yanıtlamasına izin verilip verilmeyeceği 0 veya 1 olarak ayarlanmalıdır.';
 $lang['SupportManagerDepartments.!error.close_ticket_interval.format'] = 'Lütfen geçerli bir yakın bilet aralığı seçin.';

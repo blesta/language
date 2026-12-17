@@ -10,4 +10,5 @@
  */
 
 $lang['OrderFormController.!notice.items_removed'] = 'Niektóre produkty zostały usunięte z koszyka z powodu ograniczeń dotyczących przesyłek.';
+$lang['OrderFormController.domain_group.name'] = 'Domeny';
 

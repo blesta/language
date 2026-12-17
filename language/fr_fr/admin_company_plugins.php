@@ -62,6 +62,7 @@ $lang['AdminCompanyPlugins.settings.event.clients.delete'] = 'Cet événement es
 $lang['AdminCompanyPlugins.settings.event.clients.deletenote'] = 'Cet événement est déclenché lorsqu\'une note de client est supprimée.';
 $lang['AdminCompanyPlugins.settings.event.clients.edit'] = 'Cet événement est déclenché lorsqu\'un client est mis à jour.';
 $lang['AdminCompanyPlugins.settings.event.clients.editnote'] = 'Cet événement est déclenché lorsqu\'une note du client est mise à jour.';
+$lang['AdminCompanyPlugins.settings.event.clientsearch.getresults'] = 'Cet événement est déclenché lorsqu\'un client effectue une recherche sur le portail client.';
 $lang['AdminCompanyPlugins.settings.event.companies.add'] = 'Cet événement est déclenché lors de la création d\'une entreprise.';
 $lang['AdminCompanyPlugins.settings.event.companies.delete'] = 'Cet événement est déclenché lorsqu\'une entreprise est supprimée.';
 $lang['AdminCompanyPlugins.settings.event.companies.edit'] = 'Cet événement est déclenché lorsqu\'une entreprise est mise à jour.';

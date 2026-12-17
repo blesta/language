@@ -10,4 +10,5 @@
  */
 
 $lang['OrderFormController.!notice.items_removed'] = 'Beberapa item telah dihapus dari keranjang Anda karena pembatasan paket';
+$lang['OrderFormController.domain_group.name'] = 'Domain';
 

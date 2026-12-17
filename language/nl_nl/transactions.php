@@ -30,6 +30,7 @@ $lang['Transactions.!error.name.length'] = 'De naam mag niet langer zijn dan 32 
 $lang['Transactions.!error.parent_transaction_id.length'] = 'De lengte van de ID van de oudertransactie mag niet langer zijn dan 128 tekens.';
 $lang['Transactions.!error.reference_id.length'] = 'De referentie-ID mag niet langer zijn dan 128 tekens.';
 $lang['Transactions.!error.status.format'] = 'Ongeldige transactiestatus.';
+$lang['Transactions.!error.transaction_id.client_matches'] = 'De factuurbedragen konden niet worden verwerkt omdat een of meer facturen niet bij de klant van de transactie horen.';
 $lang['Transactions.!error.transaction_id.currency_matches'] = 'De factuurbedragen konden niet worden toegepast omdat ze niet overeenkomen met de valuta van de transactie.';
 $lang['Transactions.!error.transaction_id.exists'] = 'Ongeldig transactie-ID.';
 $lang['Transactions.!error.transaction_id.length'] = 'De transactie-ID mag niet langer zijn dan 128 tekens.';

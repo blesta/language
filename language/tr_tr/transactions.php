@@ -30,6 +30,7 @@ $lang['Transactions.!error.name.length'] = 'İsim uzunluğu 32 karakteri geçeme
 $lang['Transactions.!error.parent_transaction_id.length'] = 'Ana İşlem Kimliği uzunluğu 128 karakteri geçemez.';
 $lang['Transactions.!error.reference_id.length'] = 'Referans Kimliği uzunluğu 128 karakteri geçemez.';
 $lang['Transactions.!error.status.format'] = 'Geçersiz işlem durumu.';
+$lang['Transactions.!error.transaction_id.client_matches'] = 'Bir veya daha fazla fatura, işlemin müşterisine ait olmadığı için fatura tutarları uygulanamadı.';
 $lang['Transactions.!error.transaction_id.currency_matches'] = 'Fatura tutarları, işlemin para birimiyle eşleşmediği için uygulanamadı.';
 $lang['Transactions.!error.transaction_id.exists'] = 'Geçersiz işlem kimliği.';
 $lang['Transactions.!error.transaction_id.length'] = 'İşlem Kimliği uzunluğu 128 karakteri geçemez.';

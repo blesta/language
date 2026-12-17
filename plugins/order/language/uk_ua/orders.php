@@ -11,6 +11,7 @@
 
 $lang['Orders.!success.order_canceled'] = 'Замовлення було успішно скасовано.';
 $lang['Orders.index.boxtitle_orders'] = 'Історія замовлень';
+$lang['Orders.index.confirm_cancel'] = 'Ви впевнені, що хочете скасувати це замовлення?';
 $lang['Orders.index.heading_date_ordered'] = 'Дата замовлення';
 $lang['Orders.index.heading_invoice_number'] = 'Рахунок-фактура';
 $lang['Orders.index.heading_options'] = 'Дії';
@@ -21,7 +22,7 @@ $lang['Orders.index.heading_total'] = 'Всього';
 $lang['Orders.index.no_results'] = 'Ви не маєте жодних наказів.';
 $lang['Orders.index.option_cancel'] = 'Скасувати';
 $lang['Orders.index.option_view'] = 'Вигляд';
-$lang['Orders.view.boxtitle_view_order'] = 'Переглянути замовлення';
+$lang['Orders.view.boxtitle_view_order'] = 'Номер замовлення №%1$s';
 $lang['Orders.view.field_back_order_history'] = 'Повернутися до історії замовлень';
 $lang['Orders.view.heading_amount'] = 'Сума';
 $lang['Orders.view.heading_applied'] = 'Застосовано';
@@ -46,5 +47,6 @@ $lang['Orders.view.no_services'] = 'З цим замовленням не пов
 $lang['Orders.view.no_transactions'] = 'З цим замовленням не пов\'язано жодних транзакцій.';
 $lang['Orders.view.option_manage'] = 'Керувати';
 $lang['Orders.view.option_view'] = 'Вигляд';
+$lang['Orders.view.page_title'] = 'Номер замовлення №%1$s';
 $lang['Orders.view.recurring_term'] = '%1$s %2$s @ %3$s';
 

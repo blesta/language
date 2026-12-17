@@ -21,5 +21,6 @@ $lang['ModuleManager.!error.module_rows[].valid'] = 'Jeden lub więcej określon
 $lang['ModuleManager.!error.name.empty'] = 'Należy określić nazwę grupy.';
 $lang['ModuleManager.!error.name.valid'] = 'Nazwa jest nieprawidłowa.';
 $lang['ModuleManager.!error.type_id.valid'] = 'Identyfikator typu jest nieprawidłowy.';
+$lang['ModuleManager.!error.upgrade.exception'] = 'Nie udało się zaktualizować modułu „ %1$s ” dla firmy nr%2$s: %3$s';
 $lang['ModuleManager.!error.version.valid'] = 'Wersja jest nieprawidłowa.';
 

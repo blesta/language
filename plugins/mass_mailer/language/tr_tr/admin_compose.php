@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['AdminCompose.!error.draft_changed'] = 'Bu önizleme yüklendikten sonra e-posta içeriği değiştirildi. Lütfen göndermeden önce güncellenmiş önizlemeyi inceleyin.';
 $lang['AdminCompose.!error.parse_error'] = 'Şablon ayrıştırma hatası: %1$s';
 $lang['AdminCompose.!tooltip.log'] = 'İşaretlenirse, gönderilen tüm e-postalar Blesta\'da günlüğe kaydedilir.';
 $lang['AdminCompose.index.boxtitle'] = 'Posta Oluşturma';
@@ -23,6 +24,9 @@ $lang['AdminCompose.index.heading_client_tags'] = 'Müşteri Etiketleri';
 $lang['AdminCompose.index.heading_service_tags'] = 'Hizmet Etiketleri';
 $lang['AdminCompose.index.link_back'] = 'Geri';
 $lang['AdminCompose.index.page_title'] = 'Toplu Posta > Oluştur';
+$lang['AdminCompose.index.text_copied'] = 'Kopyalandı';
+$lang['AdminCompose.index.text_copy_tag'] = 'Etiketi panoya kopyala';
+$lang['AdminCompose.index.text_tags'] = 'Kullanılabilir Etiketler';
 $lang['AdminCompose.index.text.note'] = 'Metin sürümü ayarlanmamışsa, HTML sürümünden otomatik olarak oluşturulacaktır.';
 $lang['AdminCompose.preview.boxtitle'] = 'Önizleme Postası';
 $lang['AdminCompose.preview.email_total'] = 'E-posta gönderilecek toplam kişi sayısı: %1$s';

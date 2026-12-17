@@ -10,7 +10,9 @@
  */
 
 $lang['Ispconfig.!error.account_limit_valid'] = 'יש להשאיר את שדה "מגבלת חשבון" ריק (עבור חשבונות ללא הגבלה) או להגדיר בו ערך שלם כלשהו.';
+$lang['Ispconfig.!error.api.client_not_found'] = 'לא נמצא הלקוח של ISPConfig "%1$s".';
 $lang['Ispconfig.!error.api.internal'] = 'אירעה שגיאה פנימית, או שהשרת לא הגיב לבקשה.';
+$lang['Ispconfig.!error.api.shared_client'] = 'הלקוח של ISPConfig "%1$s" נמצא בשימוש על ידי שירות אחר, ולכן שינוי תבנית המגבלות שלו ישפיע על שניהם. יש לשנות את המגבלות ב-ISPConfig במקום זאת, או לשנות את החבילה מבלי להשתמש במודול.';
 $lang['Ispconfig.!error.host_name_valid'] = 'נראה כי שם המארח אינו חוקי.';
 $lang['Ispconfig.!error.ispconfig_domain.format'] = 'אנא הזן שם תחום תקף, לדוגמה: domain.com.';
 $lang['Ispconfig.!error.ispconfig_domain.test'] = 'שם דומיין אינו יכול להתחיל ב-\'test\'.';

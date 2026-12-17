@@ -18,6 +18,7 @@ $lang['OrderAffiliatePayouts.!error.payout_id.exists'] = 'معرف الدفع غ
 $lang['OrderAffiliatePayouts.!error.requested_amount.format'] = 'يجب أن يكون المبلغ المطلوب رقماً.';
 $lang['OrderAffiliatePayouts.!error.requested_amount.valid'] = 'المبلغ المطلوب خارج حدود الدفع.';
 $lang['OrderAffiliatePayouts.!error.requested_currency.length'] = 'يجب أن يكون طول رمز العملة المطلوب 3 أحرف.';
+$lang['OrderAffiliatePayouts.!error.requested_currency.valid'] = 'العملة المطلوبة غير متاحة لإجراء عمليات السحب.';
 $lang['OrderAffiliatePayouts.!error.status.valid'] = 'يُرجى تحديد حالة دفع تعويضات صالحة.';
 $lang['OrderAffiliatePayouts.bell.payout_requested.message'] = '%1$s طلب دفع تعويضات بقيمة %2$s';
 $lang['OrderAffiliatePayouts.bell.payout_requested.title'] = 'المبلغ المطلوب دفعه';

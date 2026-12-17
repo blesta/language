@@ -11,6 +11,7 @@
 
 $lang['Orders.!success.order_canceled'] = '订单已成功取消。';
 $lang['Orders.index.boxtitle_orders'] = '订购历史';
+$lang['Orders.index.confirm_cancel'] = '您确定要取消此订单吗？';
 $lang['Orders.index.heading_date_ordered'] = '订购日期';
 $lang['Orders.index.heading_invoice_number'] = '发票 #';
 $lang['Orders.index.heading_options'] = '行动';
@@ -21,7 +22,7 @@ $lang['Orders.index.heading_total'] = '总计';
 $lang['Orders.index.no_results'] = '您没有任何订单。';
 $lang['Orders.index.option_cancel'] = '取消';
 $lang['Orders.index.option_view'] = '查看';
-$lang['Orders.view.boxtitle_view_order'] = '查看订单';
+$lang['Orders.view.boxtitle_view_order'] = '订单号 #%1$s';
 $lang['Orders.view.field_back_order_history'] = '返回订购历史';
 $lang['Orders.view.heading_amount'] = '金额';
 $lang['Orders.view.heading_applied'] = '应用';
@@ -46,5 +47,6 @@ $lang['Orders.view.no_services'] = '此订单没有相关服务。';
 $lang['Orders.view.no_transactions'] = '该订单没有相关交易。';
 $lang['Orders.view.option_manage'] = '管理';
 $lang['Orders.view.option_view'] = '查看';
+$lang['Orders.view.page_title'] = '订单号 #%1$s';
 $lang['Orders.view.recurring_term'] = '%1$s %2$s @ %3$s';
 

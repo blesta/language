@@ -11,6 +11,7 @@
 
 $lang['Orders.!success.order_canceled'] = 'Objednávka byla úspěšně zrušena.';
 $lang['Orders.index.boxtitle_orders'] = 'Historie objednávek';
+$lang['Orders.index.confirm_cancel'] = 'Opravdu chcete tuto objednávku zrušit?';
 $lang['Orders.index.heading_date_ordered'] = 'Datum objednání';
 $lang['Orders.index.heading_invoice_number'] = 'Faktura #';
 $lang['Orders.index.heading_options'] = 'Akce';
@@ -21,7 +22,7 @@ $lang['Orders.index.heading_total'] = 'Celkem';
 $lang['Orders.index.no_results'] = 'Nemáte žádné objednávky.';
 $lang['Orders.index.option_cancel'] = 'Zrušit';
 $lang['Orders.index.option_view'] = 'Zobrazit';
-$lang['Orders.view.boxtitle_view_order'] = 'Zobrazit objednávku';
+$lang['Orders.view.boxtitle_view_order'] = 'Číslo objednávky:%1$s';
 $lang['Orders.view.field_back_order_history'] = 'Zpět na historii objednávek';
 $lang['Orders.view.heading_amount'] = 'Částka';
 $lang['Orders.view.heading_applied'] = 'Aplikované';
@@ -46,5 +47,6 @@ $lang['Orders.view.no_services'] = 'S touto zakázkou nejsou spojeny žádné sl
 $lang['Orders.view.no_transactions'] = 'S touto objednávkou nejsou spojeny žádné transakce.';
 $lang['Orders.view.option_manage'] = 'Správa';
 $lang['Orders.view.option_view'] = 'Zobrazit';
+$lang['Orders.view.page_title'] = 'Číslo objednávky:%1$s';
 $lang['Orders.view.recurring_term'] = '%1$s %2$s @ %3$s';
 

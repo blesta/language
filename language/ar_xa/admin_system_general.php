@@ -11,8 +11,13 @@
 
 $lang['AdminSystemGeneral.!error.cache_dir'] = 'يجب أن يكون دليل ذاكرة التخزين المؤقت دليلاً موجوداً قابلاً للكتابة.';
 $lang['AdminSystemGeneral.!error.cache_dir_marker'] = 'لا يمكن تطبيق تغيير دليل ذاكرة التخزين المؤقت لأن ملف العلامة في config/cache.dir.php لا يمكن كتابته أو إزالته. امنح إذن الكتابة على دليل التكوين (وعلى ملف العلامة، إذا كان موجودًا) وحاول مرة أخرى.';
+$lang['AdminSystemGeneral.!error.dir_not_canonical'] = 'يجب أن تكون مسارات الدلائل التالية على الويب: upload و temp و log و cache و root مسارات مطلقة، ويجب ألا تحتوي على أجزاء من نوع "." أو "..".';
 $lang['AdminSystemGeneral.!error.geoip_mbstring_required'] = 'امتداد mbstring مطلوب لهذه الميزة.';
-$lang['AdminSystemGeneral.!error.upload_dir'] = 'يجب أن يكون دليل التحميل موجوداً وخارج دليل الويب الجذر.';
+$lang['AdminSystemGeneral.!error.log_dir'] = 'يجب أن يكون دليل السجلات خارج جذر مستندات خادم الويب ودليل تثبيت Blesta.';
+$lang['AdminSystemGeneral.!error.root_web_dir'] = 'يجب أن يكون الدليل الجذري للويب هو الدليل الجذري للمستندات في خادم الويب الذي يحتوي على هذا التثبيت.';
+$lang['AdminSystemGeneral.!error.root_web_dir_contains_dirs'] = 'يجب أن تكون مجلدات «upload» و«temp» و«log» خارج المجلد الجذري لموقع الويب.';
+$lang['AdminSystemGeneral.!error.temp_dir'] = 'يجب أن يكون الدليل المؤقت خارج جذر مستندات خادم الويب ودليل تثبيت Blesta.';
+$lang['AdminSystemGeneral.!error.upload_dir'] = 'يجب أن يكون دليل التحميل موجودًا وأن يكون خارج جذر مستندات خادم الويب ودليل تثبيت Blesta.';
 $lang['AdminSystemGeneral.!notice.text_open_basedir_description'] = 'تم تمكين PHP open_basedir. يقتصر الوصول إلى الملفات على: %1$s. لا يمكن الوصول إلى الدلائل خارج هذه المسارات.';
 $lang['AdminSystemGeneral.!paymenttypes.is_lang'] = 'حدد هذا المربع فقط إذا قمت بإضافة تعريف لغة لنوع الدفع هذا في ملف اللغة المخصص.';
 $lang['AdminSystemGeneral.!paymenttypes.type'] = 'عند ضبطها على مدين، تُعتبر المعاملات التي تستخدم هذا النوع من الدفع قائمة على الدخل، بينما تُعتبر المعاملات التي تستخدم هذا النوع من الدفع غير قائمة على الدخل.';

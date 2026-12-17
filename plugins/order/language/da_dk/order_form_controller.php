@@ -10,4 +10,5 @@
  */
 
 $lang['OrderFormController.!notice.items_removed'] = 'Nogle varer er blevet fjernet fra din indkøbskurv på grund af pakkerestriktioner.';
+$lang['OrderFormController.domain_group.name'] = 'Domæner';
 

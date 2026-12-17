@@ -10,6 +10,8 @@
  */
 
 $lang['AdminPackageOptions.!error.import_file.missing'] = 'Lütfen içe aktarmak için bir Paket Seçeneği yükleyin.';
+$lang['AdminPackageOptions.!error.import_module.missing'] = 'Lütfen içe aktarmak istediğiniz modülü seçin.';
+$lang['AdminPackageOptions.!error.import_module.not_found'] = 'Seçilen modülde içe aktarılabilir seçenekler bulunmamaktadır.';
 $lang['AdminPackageOptions.!error.option_delete_in_use'] = 'Bir veya daha fazla değeri bir hizmet tarafından kullanıldığından paket seçeneği silinemez.';
 $lang['AdminPackageOptions.!error.value_image.type'] = 'Seçenek değeri görüntüsü bir JPEG, PNG, GIF veya WebP dosyası olmalıdır.';
 $lang['AdminPackageOptions.!error.value_image.upload'] = 'Seçenek değeri görüntüsü yüklenemedi.';
@@ -86,15 +88,21 @@ $lang['AdminPackageOptions.addgroup.field_addgroupsubmit'] = 'Grup Oluştur';
 $lang['AdminPackageOptions.addgroup.field_description'] = 'Açıklama';
 $lang['AdminPackageOptions.addgroup.field_import_file'] = 'Dosya İçe Aktar';
 $lang['AdminPackageOptions.addgroup.field_importgroupsubmit'] = 'İthalat Grubu';
+$lang['AdminPackageOptions.addgroup.field_importmodulesubmit'] = 'Modülden İçe Aktar';
+$lang['AdminPackageOptions.addgroup.field_module'] = 'Modül';
 $lang['AdminPackageOptions.addgroup.field_name'] = 'İsim';
 $lang['AdminPackageOptions.addgroup.heading_basic'] = 'Temel';
 $lang['AdminPackageOptions.addgroup.heading_import'] = 'İthalat Grubu';
+$lang['AdminPackageOptions.addgroup.heading_import_file'] = 'Dosyadan İçe Aktar';
+$lang['AdminPackageOptions.addgroup.heading_import_module'] = 'Modülden İçe Aktar';
 $lang['AdminPackageOptions.addgroup.heading_packages'] = 'Paket Üyelik';
 $lang['AdminPackageOptions.addgroup.page_title'] = 'Yeni Paket Seçenek Grubu';
 $lang['AdminPackageOptions.addgroup.tab_add'] = 'Grup Ekle';
 $lang['AdminPackageOptions.addgroup.tab_import'] = 'İthalat Grubu';
 $lang['AdminPackageOptions.addgroup.text_availablepackages'] = 'Mevcut Paketler';
+$lang['AdminPackageOptions.addgroup.text_import_module_info'] = 'Bir modül seçin; böylece bu modülün yapılandırılabilir seçenekleri otomatik olarak yeni bir grup olarak içe aktarılacaktır.';
 $lang['AdminPackageOptions.addgroup.text_memberpackages'] = 'Üye Paketleri';
+$lang['AdminPackageOptions.addgroup.text_no_modules'] = 'Yapılandırılabilir seçeneklere sahip modül bulunmamaktadır.';
 $lang['AdminPackageOptions.edit.boxtitle_editoption'] = 'Güncelleme Paketi Seçeneği';
 $lang['AdminPackageOptions.edit.categorylink_editoption'] = 'Ek Seçenek Ekle';
 $lang['AdminPackageOptions.edit.field_addable'] = 'Müşteri Ekleyebilir';

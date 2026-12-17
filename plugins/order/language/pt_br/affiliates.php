@@ -16,6 +16,7 @@ $lang['Affiliates.index.boxtitle_affiliates'] = 'Visão geral dos afiliados';
 $lang['Affiliates.index.commission_type'] = 'Nível de pagamento';
 $lang['Affiliates.index.conversion_fraction'] = '%1$s/%2$s em média';
 $lang['Affiliates.index.conversion_rate'] = 'Taxa de conversão';
+$lang['Affiliates.index.copy_referral_link'] = 'Copiar para a área de transferência';
 $lang['Affiliates.index.field.commission_fixed'] = '%1$s uma única vez para cada indicação vencida';
 $lang['Affiliates.index.field.commission_percentage'] = '%1$s de cada referência vencida';
 $lang['Affiliates.index.inactive'] = 'Esse afiliado foi marcado como inativo.';

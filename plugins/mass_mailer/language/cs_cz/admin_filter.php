@@ -47,5 +47,6 @@ $lang['AdminFilter.index.form.service_statuses'] = 'Statusy služby';
 $lang['AdminFilter.index.heading.client_filters'] = 'Možnosti filtrování klientů';
 $lang['AdminFilter.index.heading.service_filters'] = 'Možnosti filtrování služeb';
 $lang['AdminFilter.index.page_title'] = 'Hromadný rozesílač > Filtr';
+$lang['AdminFilter.index.text.package_keyboard_hint'] = 'Kliknutím nebo pomocí kláves se šipkami vyberte balíčky, klávesou Mezerník vyberte více než jeden a klávesou Enter nebo klávesami se šipkami je přesuňte mezi seznamy.';
 $lang['AdminFilter.text.all'] = 'Všechny';
 

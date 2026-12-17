@@ -9,9 +9,15 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['AdminCompanyGateways.!error.oauth_gateway_invalid'] = 'البوابة المطلوبة لإجراء عملية التفويض غير موجودة.';
+$lang['AdminCompanyGateways.!error.oauth_not_supported'] = 'البوابة لا تدعم عملية المصادقة بهذه الطريقة.';
+$lang['AdminCompanyGateways.!error.oauth_request_invalid'] = 'طلب التفويض غير صالح.';
 $lang['AdminCompanyGateways.!success.default_gateways_updated'] = 'تم تحديث بوابات التاجر الافتراضية بنجاح.';
 $lang['AdminCompanyGateways.!success.installed'] = 'تم تثبيت البوابة بنجاح.';
 $lang['AdminCompanyGateways.!success.manage_updated'] = 'تم تحديث البوابة بنجاح.';
+$lang['AdminCompanyGateways.!success.oauth_cancelled'] = 'تم إلغاء عملية التفويض الجارية.';
+$lang['AdminCompanyGateways.!success.oauth_disconnected'] = 'تم فصل البوابة بنجاح.';
+$lang['AdminCompanyGateways.!success.oauth_revocations_retried'] = 'تم فصل الحساب الذي كان متصلاً سابقًا.';
 $lang['AdminCompanyGateways.!success.uninstalled'] = 'تم إلغاء تثبيت البوابة بنجاح.';
 $lang['AdminCompanyGateways.!success.upgraded'] = 'تمت ترقية البوابة بنجاح.';
 $lang['AdminCompanyGateways.!tab.available'] = 'متوفرة';
@@ -28,6 +34,8 @@ $lang['AdminCompanyGateways.available.text_merchant_none'] = 'لا توجد بو
 $lang['AdminCompanyGateways.available.text_merchantach'] = 'ACH';
 $lang['AdminCompanyGateways.available.text_merchantachform'] = 'نموذج ACH المخصص';
 $lang['AdminCompanyGateways.available.text_merchantachoffsite'] = 'ACH خارج الموقع';
+$lang['AdminCompanyGateways.available.text_merchantachstatus'] = 'حالة ACH';
+$lang['AdminCompanyGateways.available.text_merchantachverification'] = 'التحقق من ACH';
 $lang['AdminCompanyGateways.available.text_merchantcc'] = 'البطاقة الائتمانية';
 $lang['AdminCompanyGateways.available.text_merchantccform'] = 'نموذج مخصص لبطاقة الائتمان';
 $lang['AdminCompanyGateways.available.text_merchantccoffsite'] = 'بطاقة ائتمان خارج الموقع';
@@ -40,6 +48,9 @@ $lang['AdminCompanyGateways.installed.btn_save'] = 'تحديث';
 $lang['AdminCompanyGateways.installed.btn_uninstall'] = 'إلغاء التثبيت';
 $lang['AdminCompanyGateways.installed.btn_upgrade'] = 'الترقية';
 $lang['AdminCompanyGateways.installed.confirm_uninstall'] = 'هل تريد بالتأكيد إلغاء تثبيت هذه البوابة؟';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite'] = 'تقوم بوابة الدفع هذه بتخزين تفاصيل الدفع خارج الموقع، وترتبط بها حسابات الدفع المخزنة في %1$s. تؤدي إعادة تثبيت البوابة إلى تخصيص معرّف جديد لها، وبالتالي لن تكون حسابات الدفع هذه مرتبطة بها بعد الآن وستفشل عمليات الدفع. هل أنت متأكد من رغبتك في إلغاء تثبيت هذه البوابة؟';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite_button'] = 'إلغاء التثبيت على أي حال';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite_title'] = 'حسابات الدفع ستتوقف عن العمل';
 $lang['AdminCompanyGateways.installed.heading_default_gateways'] = 'بوابات التاجر الافتراضية';
 $lang['AdminCompanyGateways.installed.heading_merchant'] = 'التاجر';
 $lang['AdminCompanyGateways.installed.heading_nonmerchant'] = 'غير التاجر';
@@ -52,6 +63,8 @@ $lang['AdminCompanyGateways.installed.text_merchant_none'] = 'لا توجد بو
 $lang['AdminCompanyGateways.installed.text_merchantach'] = 'ACH';
 $lang['AdminCompanyGateways.installed.text_merchantachform'] = 'نموذج ACH المخصص';
 $lang['AdminCompanyGateways.installed.text_merchantachoffsite'] = 'ACH خارج الموقع';
+$lang['AdminCompanyGateways.installed.text_merchantachstatus'] = 'حالة ACH';
+$lang['AdminCompanyGateways.installed.text_merchantachverification'] = 'التحقق من ACH';
 $lang['AdminCompanyGateways.installed.text_merchantcc'] = 'البطاقة الائتمانية';
 $lang['AdminCompanyGateways.installed.text_merchantccform'] = 'نموذج مخصص لبطاقة الائتمان';
 $lang['AdminCompanyGateways.installed.text_merchantccoffsite'] = 'بطاقة ائتمان خارج الموقع';

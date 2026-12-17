@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['AdminCompose.!error.draft_changed'] = 'Conținutul e-mailului s-a modificat de când a fost încărcată această previzualizare. Vă rugăm să verificați previzualizarea actualizată înainte de a trimite mesajul.';
 $lang['AdminCompose.!error.parse_error'] = 'Eroare de parseare a șablonului: %1$s';
 $lang['AdminCompose.!tooltip.log'] = 'Dacă este bifată, toate e-mailurile trimise vor fi înregistrate în Blesta.';
 $lang['AdminCompose.index.boxtitle'] = 'Compuneți e-mailul';
@@ -23,6 +24,9 @@ $lang['AdminCompose.index.heading_client_tags'] = 'Etichete de client';
 $lang['AdminCompose.index.heading_service_tags'] = 'Etichete de serviciu';
 $lang['AdminCompose.index.link_back'] = 'Înapoi';
 $lang['AdminCompose.index.page_title'] = 'Trimitere în masă > Compunere';
+$lang['AdminCompose.index.text_copied'] = 'Copiat';
+$lang['AdminCompose.index.text_copy_tag'] = 'Copiază eticheta în clipboard';
+$lang['AdminCompose.index.text_tags'] = 'Etichete disponibile';
 $lang['AdminCompose.index.text.note'] = 'Dacă nu este setată o versiune text, aceasta va fi generată automat din versiunea HTML.';
 $lang['AdminCompose.preview.boxtitle'] = 'Previzualizare Mailing';
 $lang['AdminCompose.preview.email_total'] = 'Numărul total de contacte care urmează să fie trimise prin e-mail: %1$s';

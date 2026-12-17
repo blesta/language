@@ -71,11 +71,14 @@ $lang['AdminCompanyGeneral.humanverification.field_captcha_enabled_forms_client_
 $lang['AdminCompanyGeneral.humanverification.field_captcha_internalcaptcha'] = 'Captcha Internal';
 $lang['AdminCompanyGeneral.humanverification.field_captcha_none'] = 'Tidak ada';
 $lang['AdminCompanyGeneral.humanverification.field_captcha_recaptcha'] = 'reCaptcha';
+$lang['AdminCompanyGeneral.humanverification.field_login_ip_verification'] = 'Mewajibkan Kode Verifikasi Email untuk Proses Masuk dari Alamat IP Baru';
 $lang['AdminCompanyGeneral.humanverification.field_recaptcha_pub_key'] = 'Kunci Situs reCaptcha';
 $lang['AdminCompanyGeneral.humanverification.field_recaptcha_shared_key'] = 'Kunci Bersama reCaptcha';
 $lang['AdminCompanyGeneral.humanverification.field_submit'] = 'Memperbarui Pengaturan';
 $lang['AdminCompanyGeneral.humanverification.heading_captcha_provider'] = 'Penyedia Captcha';
 $lang['AdminCompanyGeneral.humanverification.heading_enabled_forms'] = 'Formulir yang Diaktifkan';
+$lang['AdminCompanyGeneral.humanverification.heading_login_verification'] = 'Verifikasi Masuk';
+$lang['AdminCompanyGeneral.humanverification.note_login_ip_verification'] = 'Berlaku untuk staf, klien, dan kontak yang tidak menggunakan otentikasi dua faktor. Sebuah kode akan dikirimkan melalui email Keamanan Akun dan harus dimasukkan untuk menyelesaikan proses masuk.';
 $lang['AdminCompanyGeneral.international.boxtitle_international'] = 'Internasionalisasi';
 $lang['AdminCompanyGeneral.international.confirm_install'] = 'Apakah Anda yakin ingin menginstal bahasa %1$s?';
 $lang['AdminCompanyGeneral.international.confirm_uninstall'] = 'Apakah Anda yakin ingin menghapus instalasi bahasa %1$s? Bahasa ini akan dihapus instalasinya dan semua templat email dalam bahasa ini akan dihapus secara permanen.';

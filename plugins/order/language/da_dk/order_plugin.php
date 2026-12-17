@@ -14,6 +14,7 @@ $lang['AdminCompanyPlugins.settings.event.domains.disable'] = 'Denne begivenhed 
 $lang['AdminCompanyPlugins.settings.event.domains.enable'] = 'Denne begivenhed udløses, når et TLD aktiveres fra Domain Manager.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatedomainscompanysettingsafter'] = 'Denne hændelse udløses, når firmaindstillingerne i Domain Manager er blevet opdateret.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatepricingafter'] = 'Denne begivenhed udløses, når prissætningen af et TLD opdateres.';
+$lang['OrderPlugin.!error.templates_move_failed'] = 'Flyt disse skabelonpakker til %2$s manuelt, ellers vil alle bestillingsformularer, der bruger dem, falde tilbage til standardskabelonen: %1$s.';
 $lang['OrderPlugin.action_staff_client.affiliates'] = 'Administrer affiliate';
 $lang['OrderPlugin.admin_affiliates.name'] = 'Tilknyttede selskaber';
 $lang['OrderPlugin.admin_affiliates.payment_methods'] = 'Affiliate betalingsmetoder';

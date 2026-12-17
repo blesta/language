@@ -19,7 +19,9 @@ $lang['Users.!error.new_password.format_any_no_space'] = 'Parola en az %1$s kara
 $lang['Users.!error.new_password.format_custom'] = 'Şifre gereksinimleri karşılamıyor: %2$s';
 $lang['Users.!error.new_password.format_num'] = 'Şifre en az %1$s karakterden oluşmalı ve sadece rakam içermelidir.';
 $lang['Users.!error.new_password.matches'] = 'Şifreler eşleşmiyor.';
+$lang['Users.!error.otp.attempts'] = 'Çok fazla sayıda başarısız tek kullanımlık şifre denemesi tespit edildi.';
 $lang['Users.!error.otp.auth'] = 'Girilen tek seferlik şifre geçersiz. Maksimum uzunluk 16 karakterdir';
+$lang['Users.!error.otp.resend'] = 'Şu anda yeni bir doğrulama kodu gönderilemiyor. Lütfen bir dakika bekledikten sonra tekrar deneyin.';
 $lang['Users.!error.password_requirement.digit'] = 'rakam';
 $lang['Users.!error.password_requirement.length_between'] = '%1$s ve %2$s karakterleri arasında';
 $lang['Users.!error.password_requirement.length_exact'] = 'tam olarak %1$s karakterler';
@@ -38,4 +40,6 @@ $lang['Users.!error.username.auth'] = 'Bu kullanıcı/parola kombinasyonu için 
 $lang['Users.!error.username.company'] = 'Bu konumda oturum açma yetkiniz yok.';
 $lang['Users.!error.username.empty'] = 'Lütfen bir kullanıcı adı girin.';
 $lang['Users.!error.username.unique'] = 'O kullanıcı adı çoktan alındı.';
+$lang['Users.account_security.device'] = '%1$s üzerinde %2$s';
+$lang['Users.account_security.unknown'] = 'Bilinmiyor';
 

@@ -9,7 +9,15 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['ClientDialog.confirm.heading'] = 'Är du säker?';
+$lang['ClientDialog.confirm.heading_cancel'] = 'Bekräfta avbokning';
+$lang['ClientDialog.confirm.heading_delete'] = 'Bekräfta radering';
+$lang['ClientDialog.confirm.text_cancel'] = 'Avbryt';
+$lang['ClientDialog.confirm.text_confirm'] = 'Bekräfta';
+$lang['ClientDialog.confirm.text_delete'] = 'Ta bort';
+$lang['ClientDialog.confirm.text_keep'] = 'Spara';
 $lang['ClientDialog.confirm.text_no'] = 'Nej';
+$lang['ClientDialog.confirm.text_warning'] = 'Varning:';
 $lang['ClientDialog.confirm.text_yes'] = 'Ja';
 $lang['ClientDialog.password.btn_cancel'] = 'Avbryt';
 $lang['ClientDialog.password.btn_generate'] = 'Generera';

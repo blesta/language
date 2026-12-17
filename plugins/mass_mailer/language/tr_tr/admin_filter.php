@@ -47,5 +47,6 @@ $lang['AdminFilter.index.form.service_statuses'] = 'Hizmet Durumları';
 $lang['AdminFilter.index.heading.client_filters'] = 'İstemci Filtreleme Seçenekleri';
 $lang['AdminFilter.index.heading.service_filters'] = 'Hizmet Filtreleme Seçenekleri';
 $lang['AdminFilter.index.page_title'] = 'Toplu Posta > Filtre';
+$lang['AdminFilter.index.text.package_keyboard_hint'] = 'Paketleri seçmek için tıklayın veya ok tuşlarını kullanın; birden fazla paket seçmek için Boşluk tuşuna basın; paketleri listeler arasında taşımak için Enter tuşuna veya ok tuşlarına basın.';
 $lang['AdminFilter.text.all'] = 'Tümü';
 

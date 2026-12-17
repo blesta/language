@@ -30,6 +30,7 @@ $lang['Transactions.!error.name.length'] = 'La lunghezza del nome non può super
 $lang['Transactions.!error.parent_transaction_id.length'] = 'La lunghezza dell\'ID della transazione padre non può superare i 128 caratteri.';
 $lang['Transactions.!error.reference_id.length'] = 'La lunghezza dell\'ID di riferimento non può superare i 128 caratteri.';
 $lang['Transactions.!error.status.format'] = 'Stato della transazione non valido.';
+$lang['Transactions.!error.transaction_id.client_matches'] = 'Non è stato possibile applicare gli importi delle fatture perché una o più fatture non sono relative al cliente della transazione.';
 $lang['Transactions.!error.transaction_id.currency_matches'] = 'Non è stato possibile applicare gli importi della fattura perché non corrispondono alla valuta della transazione.';
 $lang['Transactions.!error.transaction_id.exists'] = 'ID transazione non valido.';
 $lang['Transactions.!error.transaction_id.length'] = 'La lunghezza dell\'ID transazione non può superare i 128 caratteri.';

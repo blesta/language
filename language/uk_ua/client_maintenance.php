@@ -11,4 +11,5 @@
 
 $lang['ClientMaintenance.index.maintenance_heading'] = 'Режим обслуговування';
 $lang['ClientMaintenance.index.page_title'] = 'Обслуговування';
+$lang['ClientMaintenance.index.refresh'] = 'Оновити сторінку';
 

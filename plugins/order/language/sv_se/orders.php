@@ -11,6 +11,7 @@
 
 $lang['Orders.!success.order_canceled'] = 'Beställningen annullerades framgångsrikt.';
 $lang['Orders.index.boxtitle_orders'] = 'Orderhistorik';
+$lang['Orders.index.confirm_cancel'] = 'Är du säker på att du vill avbryta den här beställningen?';
 $lang['Orders.index.heading_date_ordered'] = 'Beställningsdatum';
 $lang['Orders.index.heading_invoice_number'] = 'Faktura #';
 $lang['Orders.index.heading_options'] = 'Åtgärder';
@@ -21,7 +22,7 @@ $lang['Orders.index.heading_total'] = 'Totalt';
 $lang['Orders.index.no_results'] = 'Du har inga order.';
 $lang['Orders.index.option_cancel'] = 'Avbryt';
 $lang['Orders.index.option_view'] = 'Utsikt';
-$lang['Orders.view.boxtitle_view_order'] = 'Visa order';
+$lang['Orders.view.boxtitle_view_order'] = 'Beställningsnummer%1$s';
 $lang['Orders.view.field_back_order_history'] = 'Tillbaka till orderhistorik';
 $lang['Orders.view.heading_amount'] = 'Belopp';
 $lang['Orders.view.heading_applied'] = 'Tillämpad';
@@ -46,5 +47,6 @@ $lang['Orders.view.no_services'] = 'Inga tjänster är kopplade till denna order
 $lang['Orders.view.no_transactions'] = 'Inga transaktioner är kopplade till denna order.';
 $lang['Orders.view.option_manage'] = 'Hantera';
 $lang['Orders.view.option_view'] = 'Utsikt';
+$lang['Orders.view.page_title'] = 'Beställningsnummer%1$s';
 $lang['Orders.view.recurring_term'] = '%1$s %2$s @ %3$s';
 

@@ -13,6 +13,7 @@ $lang['AdminLogin.!error.captcha.invalid'] = 'O captcha inserido é inválido. P
 $lang['AdminLogin.!error.step_up_expired'] = 'A sessão de aceleração expirou.';
 $lang['AdminLogin.!error.unknown_user'] = 'Esse nome de usuário não é reconhecido ou a senha não pode ser redefinida.';
 $lang['AdminLogin.!info.otp'] = 'A autenticação de dois fatores é necessária para este usuário. Digite sua OTP (senha de uso único) abaixo.';
+$lang['AdminLogin.!info.otp_email'] = 'Foi detectado um acesso a partir de um novo endereço IP. Digite abaixo o código de verificação enviado para o seu endereço de e-mail.';
 $lang['AdminLogin.!info.reset_password'] = 'Digite seu nome de usuário abaixo e um link sensível ao tempo será enviado por e-mail para que você possa definir uma nova senha.';
 $lang['AdminLogin.!info.step_up'] = 'Para continuar, é necessário verificar seu acesso novamente, digitando sua senha abaixo.';
 $lang['AdminLogin.!info.step_up_otp'] = 'Para continuar, é necessário verificar seu acesso novamente, digitando sua OTP (senha de uso único) abaixo.';

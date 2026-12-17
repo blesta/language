@@ -47,6 +47,7 @@ $lang['Services.!error.prorate.format'] = 'Dacă trebuie să se facă prorate tr
 $lang['Services.!error.qty.available'] = 'S-a atins limita de cantitate. Dacă este posibil, vă rugăm să selectați o cantitate mai mică.';
 $lang['Services.!error.qty.format'] = 'Cantitatea trebuie să fie un număr.';
 $lang['Services.!error.qty.length'] = 'Lungimea cantității nu poate depăși 10 caractere.';
+$lang['Services.!error.qty.min'] = 'Cantitatea trebuie să fie de cel puțin 1.';
 $lang['Services.!error.service_id.exists'] = 'ID de serviciu invalid.';
 $lang['Services.!error.service_id.has_children'] = 'Acest serviciu nu poate fi eliminat deoarece are servicii copii. Vă rugăm să anulați sau să ștergeți aceste servicii și să încercați din nou.';
 $lang['Services.!error.status.format'] = 'Stare invalidă.';

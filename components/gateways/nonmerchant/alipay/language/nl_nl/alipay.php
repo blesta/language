@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['Alipay.!error.failed.response'] = 'De transactie kon niet worden geverifieerd.';
 $lang['Alipay.!error.merchant_email.valid'] = 'Je moet een geldig e-mailadres invoeren.';
 $lang['Alipay.!error.merchant_uid.valid'] = 'U moet een geldige Merchant UID/PID invoeren.';
 $lang['Alipay.!error.signature_key.valid'] = 'U moet een geldige handtekeningsleutel invoeren.';

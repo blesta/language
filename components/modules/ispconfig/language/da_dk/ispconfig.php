@@ -10,7 +10,9 @@
  */
 
 $lang['Ispconfig.!error.account_limit_valid'] = 'Account Limit skal være tom (for ubegrænsede konti) eller indstillet til en heltalsværdi.';
+$lang['Ispconfig.!error.api.client_not_found'] = 'ISPConfig-klienten »%1$s « kunne ikke findes.';
 $lang['Ispconfig.!error.api.internal'] = 'Der opstod en intern fejl, eller serveren svarede ikke på anmodningen.';
+$lang['Ispconfig.!error.api.shared_client'] = 'ISPConfig-klienten »%1$s « bruges af en anden tjeneste, så en ændring af dens begrænsningsskabelon vil påvirke begge. Du bør i stedet ændre begrænsningerne i ISPConfig eller ændre pakken uden at bruge modulet.';
 $lang['Ispconfig.!error.host_name_valid'] = 'Værtsnavnet ser ud til at være ugyldigt.';
 $lang['Ispconfig.!error.ispconfig_domain.format'] = 'Indtast venligst et gyldigt domænenavn, f.eks. domain.com.';
 $lang['Ispconfig.!error.ispconfig_domain.test'] = 'Domænenavnet kan ikke starte med \'test\'.';

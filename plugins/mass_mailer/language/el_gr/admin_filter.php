@@ -47,5 +47,6 @@ $lang['AdminFilter.index.form.service_statuses'] = 'Καταστάσεις υπ�
 $lang['AdminFilter.index.heading.client_filters'] = 'Επιλογές φιλτραρίσματος πελατών';
 $lang['AdminFilter.index.heading.service_filters'] = 'Επιλογές φιλτραρίσματος υπηρεσιών';
 $lang['AdminFilter.index.page_title'] = 'Mass Mailer > Φίλτρο';
+$lang['AdminFilter.index.text.package_keyboard_hint'] = 'Κάντε κλικ ή χρησιμοποιήστε τα πλήκτρα βέλους για να επιλέξετε πακέτα, το πλήκτρο Space για να επιλέξετε περισσότερα από ένα και το πλήκτρο Enter ή τα πλήκτρα βέλους για να τα μετακινήσετε μεταξύ των λιστών.';
 $lang['AdminFilter.text.all'] = 'Όλα';
 

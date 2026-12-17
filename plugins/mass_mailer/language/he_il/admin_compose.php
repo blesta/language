@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['AdminCompose.!error.draft_changed'] = 'הדואר השתנה מאז שהטיוטה הזו נטענה. אנא עיינו בטיוטה המעודכנת לפני השליחה.';
 $lang['AdminCompose.!error.parse_error'] = 'שגיאה בניתוח התבנית: %1$s';
 $lang['AdminCompose.!tooltip.log'] = 'אם תיבה זו מסומנת, כל הודעות הדוא"ל שנשלחות יירשמו ב-Blesta.';
 $lang['AdminCompose.index.boxtitle'] = 'כתוב דוא"ל';
@@ -23,6 +24,9 @@ $lang['AdminCompose.index.heading_client_tags'] = 'תגיות לקוח';
 $lang['AdminCompose.index.heading_service_tags'] = 'תגיות שירות';
 $lang['AdminCompose.index.link_back'] = 'חזרה';
 $lang['AdminCompose.index.page_title'] = 'שליחת דואר המוני &gt; חיבור';
+$lang['AdminCompose.index.text_copied'] = 'הועתק';
+$lang['AdminCompose.index.text_copy_tag'] = 'העתק את התג ללוח';
+$lang['AdminCompose.index.text_tags'] = 'תגיות זמינות';
 $lang['AdminCompose.index.text.note'] = 'אם לא הוגדרה גרסת טקסט, היא תיווצר באופן אוטומטי מהגרסה ב-HTML.';
 $lang['AdminCompose.preview.boxtitle'] = 'תצוגה מקדימה של הדיוור';
 $lang['AdminCompose.preview.email_total'] = 'סה"כ אנשי הקשר שיש לשלוח להם דוא"ל: %1$s';

@@ -16,6 +16,7 @@ $lang['Affiliates.index.boxtitle_affiliates'] = 'Översikt över affiliates';
 $lang['Affiliates.index.commission_type'] = 'Utbetalningsnivå';
 $lang['Affiliates.index.conversion_fraction'] = '%1$s/%2$s i genomsnitt';
 $lang['Affiliates.index.conversion_rate'] = 'Konverteringsgrad';
+$lang['Affiliates.index.copy_referral_link'] = 'Kopiera till urklipp';
 $lang['Affiliates.index.field.commission_fixed'] = '%1$s engångsbelopp för varje avslutad värvning';
 $lang['Affiliates.index.field.commission_percentage'] = '%1$s av varje förfluten referens';
 $lang['Affiliates.index.inactive'] = 'Detta dotterbolag har markerats som inaktivt.';

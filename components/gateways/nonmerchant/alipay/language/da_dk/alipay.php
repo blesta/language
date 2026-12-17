@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['Alipay.!error.failed.response'] = 'Transaktionen kunne ikke bekræftes.';
 $lang['Alipay.!error.merchant_email.valid'] = 'Du skal indtaste en gyldig e-mailadresse.';
 $lang['Alipay.!error.merchant_uid.valid'] = 'Du skal indtaste et gyldigt Merchant UID/PID.';
 $lang['Alipay.!error.signature_key.valid'] = 'Du skal indtaste en gyldig signaturnøgle.';

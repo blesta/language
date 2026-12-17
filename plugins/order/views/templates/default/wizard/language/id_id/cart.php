@@ -1,0 +1,24 @@
+<?php
+/**
+ * Cart
+ *
+ * @package blesta
+ * @subpackage blesta.language.id_id
+ * @copyright Copyright (c) 2026, Phillips Data, Inc.
+ * @license http://www.blesta.com/license/ The Blesta License Agreement
+ * @link http://www.blesta.com/ Blesta
+ */
+
+$lang['Cart.index.coupon'] = 'Kupon';
+$lang['Cart.index.edit_item'] = 'Sunting';
+$lang['Cart.index.have_coupon'] = 'Gunakan kode kupon';
+$lang['Cart.index.header_cart'] = 'Ringkasan Pesanan';
+$lang['Cart.index.header_note'] = 'Pajak yang berlaku akan dihitung setelah Anda mendaftar atau masuk.';
+$lang['Cart.index.order_more_btn'] = 'Klik untuk memesan barang lainnya';
+$lang['Cart.index.order_more_note'] = 'Atau daftar/masuk dan lanjutkan proses pembayaran.';
+$lang['Cart.index.remove_item'] = 'Hapus';
+$lang['Cart.index.table_description'] = 'Deskripsi';
+$lang['Cart.index.table_price'] = 'Harga';
+$lang['Cart.index.table_qty'] = 'Jumlah';
+$lang['Cart.index.table_term'] = 'Istilah';
+

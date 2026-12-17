@@ -18,6 +18,7 @@ $lang['OrderAffiliatePayouts.!error.payout_id.exists'] = 'Neplatné ID výplaty.
 $lang['OrderAffiliatePayouts.!error.requested_amount.format'] = 'Požadovaná částka musí být číselná.';
 $lang['OrderAffiliatePayouts.!error.requested_amount.valid'] = 'Požadovaná částka je mimo limity pro výplatu.';
 $lang['OrderAffiliatePayouts.!error.requested_currency.length'] = 'Požadovaný kód měny musí mít délku 3 znaky.';
+$lang['OrderAffiliatePayouts.!error.requested_currency.valid'] = 'Požadovaná měna není k dispozici pro výplaty.';
 $lang['OrderAffiliatePayouts.!error.status.valid'] = 'Vyberte platný stav výplaty.';
 $lang['OrderAffiliatePayouts.bell.payout_requested.message'] = '%1$s požádal o výplatu ve výši %2$s';
 $lang['OrderAffiliatePayouts.bell.payout_requested.title'] = 'Požadovaná výplata';

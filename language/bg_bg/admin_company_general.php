@@ -71,11 +71,14 @@ $lang['AdminCompanyGeneral.humanverification.field_captcha_enabled_forms_client_
 $lang['AdminCompanyGeneral.humanverification.field_captcha_internalcaptcha'] = 'Вътрешна Captcha';
 $lang['AdminCompanyGeneral.humanverification.field_captcha_none'] = 'Няма';
 $lang['AdminCompanyGeneral.humanverification.field_captcha_recaptcha'] = 'reCaptcha';
+$lang['AdminCompanyGeneral.humanverification.field_login_ip_verification'] = 'Изискване на код за потвърждение по имейл при влизане от нови IP адреси';
 $lang['AdminCompanyGeneral.humanverification.field_recaptcha_pub_key'] = 'Ключ за сайта на reCaptcha';
 $lang['AdminCompanyGeneral.humanverification.field_recaptcha_shared_key'] = 'Споделен ключ на reCaptcha';
 $lang['AdminCompanyGeneral.humanverification.field_submit'] = 'Актуализиране на настройките';
 $lang['AdminCompanyGeneral.humanverification.heading_captcha_provider'] = 'Доставчик на Captcha';
 $lang['AdminCompanyGeneral.humanverification.heading_enabled_forms'] = 'Активирани формуляри';
+$lang['AdminCompanyGeneral.humanverification.heading_login_verification'] = 'Проверка на влизането';
+$lang['AdminCompanyGeneral.humanverification.note_login_ip_verification'] = 'Прилага се за служители, клиенти и контакти, които не използват двуфакторна автентификация. Кодът се изпраща в имейла за сигурността на акаунта и трябва да бъде въведен, за да се завърши влизането в системата.';
 $lang['AdminCompanyGeneral.international.boxtitle_international'] = 'Интернационализация';
 $lang['AdminCompanyGeneral.international.confirm_install'] = 'Сигурни ли сте, че искате да инсталирате езика %1$s?';
 $lang['AdminCompanyGeneral.international.confirm_uninstall'] = 'Сигурни ли сте, че искате да деинсталирате езика %1$s? Този език ще бъде деинсталиран и всички имейл шаблони на този език ще бъдат изтрити окончателно.';

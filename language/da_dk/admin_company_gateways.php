@@ -9,9 +9,15 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['AdminCompanyGateways.!error.oauth_gateway_invalid'] = 'Den gateway, der skal godkendes, findes ikke.';
+$lang['AdminCompanyGateways.!error.oauth_not_supported'] = 'Gatewayen understøtter ikke denne form for godkendelse.';
+$lang['AdminCompanyGateways.!error.oauth_request_invalid'] = 'Autorisationsanmodningen er ugyldig.';
 $lang['AdminCompanyGateways.!success.default_gateways_updated'] = 'Standard handelsgateways er blevet opdateret.';
 $lang['AdminCompanyGateways.!success.installed'] = 'Gatewayen blev installeret med succes.';
 $lang['AdminCompanyGateways.!success.manage_updated'] = 'Gatewayen blev opdateret med succes.';
+$lang['AdminCompanyGateways.!success.oauth_cancelled'] = 'Den igangværende godkendelse blev annulleret.';
+$lang['AdminCompanyGateways.!success.oauth_disconnected'] = 'Gatewayen blev afbrudt uden problemer.';
+$lang['AdminCompanyGateways.!success.oauth_revocations_retried'] = 'Den tidligere tilknyttede konto er blevet afkoblet.';
 $lang['AdminCompanyGateways.!success.uninstalled'] = 'Gatewayen blev afinstalleret med succes.';
 $lang['AdminCompanyGateways.!success.upgraded'] = 'Gatewayen blev opgraderet med succes.';
 $lang['AdminCompanyGateways.!tab.available'] = 'Tilgængelig';
@@ -28,6 +34,8 @@ $lang['AdminCompanyGateways.available.text_merchant_none'] = 'Der er ingen tilg�
 $lang['AdminCompanyGateways.available.text_merchantach'] = 'ACH';
 $lang['AdminCompanyGateways.available.text_merchantachform'] = 'ACH brugerdefineret formular';
 $lang['AdminCompanyGateways.available.text_merchantachoffsite'] = 'ACH offsite';
+$lang['AdminCompanyGateways.available.text_merchantachstatus'] = 'ACH-status';
+$lang['AdminCompanyGateways.available.text_merchantachverification'] = 'ACH-verifikation';
 $lang['AdminCompanyGateways.available.text_merchantcc'] = 'Kreditkort';
 $lang['AdminCompanyGateways.available.text_merchantccform'] = 'Brugerdefineret formular til kreditkort';
 $lang['AdminCompanyGateways.available.text_merchantccoffsite'] = 'Kreditkort offsite';
@@ -40,6 +48,9 @@ $lang['AdminCompanyGateways.installed.btn_save'] = 'Opdatering';
 $lang['AdminCompanyGateways.installed.btn_uninstall'] = 'Fjern';
 $lang['AdminCompanyGateways.installed.btn_upgrade'] = 'Opgradering';
 $lang['AdminCompanyGateways.installed.confirm_uninstall'] = 'Er du sikker på, at du vil afinstallere denne gateway?';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite'] = 'Denne gateway gemmer betalingsoplysninger eksternt, og de betalingskonti, der er gemt på %1$s, er knyttet til den. Hvis du geninstallerer gatewayen, tildeles den et nyt ID, hvilket betyder, at disse betalingskonti ikke længere vil være knyttet til den, og betalingerne vil mislykkes. Er du sikker på, at du vil afinstallere denne gateway?';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite_button'] = 'Afinstaller alligevel';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite_title'] = 'Betalingskonti vil ikke længere fungere';
 $lang['AdminCompanyGateways.installed.heading_default_gateways'] = 'Standard Merchant Gateways';
 $lang['AdminCompanyGateways.installed.heading_merchant'] = 'Købmand';
 $lang['AdminCompanyGateways.installed.heading_nonmerchant'] = 'Ikke-forhandler';
@@ -52,6 +63,8 @@ $lang['AdminCompanyGateways.installed.text_merchant_none'] = 'Der er ingen insta
 $lang['AdminCompanyGateways.installed.text_merchantach'] = 'ACH';
 $lang['AdminCompanyGateways.installed.text_merchantachform'] = 'ACH brugerdefineret formular';
 $lang['AdminCompanyGateways.installed.text_merchantachoffsite'] = 'ACH offsite';
+$lang['AdminCompanyGateways.installed.text_merchantachstatus'] = 'ACH-status';
+$lang['AdminCompanyGateways.installed.text_merchantachverification'] = 'ACH-verifikation';
 $lang['AdminCompanyGateways.installed.text_merchantcc'] = 'Kreditkort';
 $lang['AdminCompanyGateways.installed.text_merchantccform'] = 'Brugerdefineret formular til kreditkort';
 $lang['AdminCompanyGateways.installed.text_merchantccoffsite'] = 'Kreditkort offsite';

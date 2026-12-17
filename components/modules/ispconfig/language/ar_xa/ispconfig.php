@@ -10,7 +10,9 @@
  */
 
 $lang['Ispconfig.!error.account_limit_valid'] = 'يجب ترك حد الحساب فارغاً (للحسابات غير المحدودة) أو تعيينه إلى قيمة صحيحة.';
+$lang['Ispconfig.!error.api.client_not_found'] = 'تعذر العثور على عميل ISPConfig "%1$s".';
 $lang['Ispconfig.!error.api.internal'] = 'حدث خطأ داخلي، أو لم يستجب الخادم للطلب.';
+$lang['Ispconfig.!error.api.shared_client'] = 'يتم استخدام عميل ISPConfig "%1$s" من قِبل خدمة أخرى، لذا فإن تغيير قالب الحدود الخاص به سيؤثر على كليهما. قم بتغيير الحدود في ISPConfig بدلاً من ذلك، أو قم بتغيير الحزمة دون استخدام الوحدة النمطية.';
 $lang['Ispconfig.!error.host_name_valid'] = 'يبدو أن اسم المضيف غير صالح.';
 $lang['Ispconfig.!error.ispconfig_domain.format'] = 'الرجاء إدخال اسم نطاق صالح، على سبيل المثال domain.com.';
 $lang['Ispconfig.!error.ispconfig_domain.test'] = 'لا يمكن أن يبدأ اسم النطاق بـ "اختبار".';

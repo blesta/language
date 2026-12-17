@@ -47,6 +47,7 @@ $lang['Services.!error.prorate.format'] = 'Дали да се прилага п�
 $lang['Services.!error.qty.available'] = 'Достигнат лимит на количеството. Ако е възможно, моля, изберете по-малко количество.';
 $lang['Services.!error.qty.format'] = 'Количеството трябва да е число.';
 $lang['Services.!error.qty.length'] = 'Дължината на количеството не може да надвишава 10 символа.';
+$lang['Services.!error.qty.min'] = 'Броят трябва да е най-малко 1.';
 $lang['Services.!error.service_id.exists'] = 'Невалиден идентификатор на услугата.';
 $lang['Services.!error.service_id.has_children'] = 'Тази услуга не може да бъде изтрита, тъй като има подчинени услуги. Моля, отменете или изтрийте тези услуги и опитайте отново.';
 $lang['Services.!error.status.format'] = 'Невалиден статус.';

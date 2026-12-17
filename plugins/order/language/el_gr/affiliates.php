@@ -16,6 +16,7 @@ $lang['Affiliates.index.boxtitle_affiliates'] = 'Επισκόπηση θυγατ
 $lang['Affiliates.index.commission_type'] = 'Επίπεδο πληρωμών';
 $lang['Affiliates.index.conversion_fraction'] = '%1$s/%2$s κατά μέσο όρο';
 $lang['Affiliates.index.conversion_rate'] = 'Ποσοστό μετατροπής';
+$lang['Affiliates.index.copy_referral_link'] = 'Αντιγραφή στο πρόχειρο';
 $lang['Affiliates.index.field.commission_fixed'] = '%1$s εφάπαξ για κάθε ώριμη παραπομπή';
 $lang['Affiliates.index.field.commission_percentage'] = '%1$s κάθε ώριμης παραπομπής';
 $lang['Affiliates.index.inactive'] = 'Αυτή η θυγατρική έχει χαρακτηριστεί ανενεργή.';

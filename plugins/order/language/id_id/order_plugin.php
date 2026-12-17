@@ -14,6 +14,7 @@ $lang['AdminCompanyPlugins.settings.event.domains.disable'] = 'Peristiwa ini dip
 $lang['AdminCompanyPlugins.settings.event.domains.enable'] = 'Peristiwa ini dipicu saat TLD diaktifkan dari Manajer Domain.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatedomainscompanysettingsafter'] = 'Peristiwa ini dipicu setelah pengaturan perusahaan Manajer Domain diperbarui.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatepricingafter'] = 'Peristiwa ini dipicu setelah harga TLD diperbarui.';
+$lang['OrderPlugin.!error.templates_move_failed'] = 'Pindahkan paket templat formulir pemesanan ini ke %2$s secara manual; jika tidak, formulir pemesanan apa pun yang menggunakan templat tersebut akan menggunakan templat default: %1$s.';
 $lang['OrderPlugin.action_staff_client.affiliates'] = 'Kelola Afiliasi';
 $lang['OrderPlugin.admin_affiliates.name'] = 'Afiliasi';
 $lang['OrderPlugin.admin_affiliates.payment_methods'] = 'Metode Pembayaran Afiliasi';

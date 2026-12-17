@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['Cart.!error.cart_stale'] = 'Din varukorg har ändrats sedan sidan laddades. Kontrollera innehållet och försök igen.';
 $lang['Cart.!error.coupon_applied'] = 'Kupongen kunde inte tillämpas.';
 $lang['Cart.!success.all_items_removed'] = 'Alla artiklar har tagits bort från din kundvagn.';
 $lang['Cart.!success.coupon_applied'] = 'Kupongen användes framgångsrikt.';

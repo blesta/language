@@ -10,6 +10,7 @@
  */
 
 $lang['ClientMain.index.any'] = 'Orice';
+$lang['ClientMain.index.boxtitle_recent_tickets'] = 'Tichete de asistență recente';
 $lang['ClientMain.index.boxtitle_tickets'] = 'Bilete';
 $lang['ClientMain.index.category_closed'] = 'Închis';
 $lang['ClientMain.index.category_open'] = 'Deschideți';
@@ -32,5 +33,6 @@ $lang['ClientMain.index.minutes'] = '%1$s minute';
 $lang['ClientMain.index.no_results'] = 'În prezent nu există niciun bilet cu acest statut.';
 $lang['ClientMain.index.option_close'] = 'Închideți';
 $lang['ClientMain.index.option_reply'] = 'Răspuns';
+$lang['ClientMain.index.option_view'] = 'Vizualizare';
 $lang['ClientMain.index.page_title'] = 'Suport > Bilete';
 

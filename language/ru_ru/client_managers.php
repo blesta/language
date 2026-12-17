@@ -46,6 +46,7 @@ $lang['ClientManagers.index.heading_status'] = 'Статус';
 $lang['ClientManagers.index.no_results'] = 'Вы не пригласили ни одного пользователя для управления этой учетной записью.';
 $lang['ClientManagers.index.option_edit'] = 'Редактировать';
 $lang['ClientManagers.index.option_revoke'] = 'Отменить';
+$lang['ClientManagers.index.page_title'] = 'Руководители';
 $lang['ClientManagers.index.text_status_accepted'] = 'Принято';
 $lang['ClientManagers.index.text_status_pending'] = 'В ожидании';
 $lang['ClientManagers.invite.boxtitle_management_invitation'] = 'Приглашение руководства';

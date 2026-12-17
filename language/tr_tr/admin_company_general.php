@@ -71,11 +71,14 @@ $lang['AdminCompanyGeneral.humanverification.field_captcha_enabled_forms_client_
 $lang['AdminCompanyGeneral.humanverification.field_captcha_internalcaptcha'] = 'Dahili Captcha';
 $lang['AdminCompanyGeneral.humanverification.field_captcha_none'] = 'Hiçbiri';
 $lang['AdminCompanyGeneral.humanverification.field_captcha_recaptcha'] = 'reCaptcha';
+$lang['AdminCompanyGeneral.humanverification.field_login_ip_verification'] = 'Yeni IP adreslerinden yapılan oturum açma işlemlerinde e-posta doğrulama kodu istenmesi';
 $lang['AdminCompanyGeneral.humanverification.field_recaptcha_pub_key'] = 'reCaptcha Site Anahtarı';
 $lang['AdminCompanyGeneral.humanverification.field_recaptcha_shared_key'] = 'reCaptcha Paylaşılan Anahtar';
 $lang['AdminCompanyGeneral.humanverification.field_submit'] = 'Ayarları Güncelle';
 $lang['AdminCompanyGeneral.humanverification.heading_captcha_provider'] = 'Captcha Sağlayıcı';
 $lang['AdminCompanyGeneral.humanverification.heading_enabled_forms'] = 'Etkin Formlar';
+$lang['AdminCompanyGeneral.humanverification.heading_login_verification'] = 'Giriş Doğrulaması';
+$lang['AdminCompanyGeneral.humanverification.note_login_ip_verification'] = 'Bu durum, iki faktörlü kimlik doğrulaması olmayan personel, müşteriler ve irtibat kişileri için geçerlidir. Hesap Güvenliği e-postasıyla birlikte bir kod gönderilir ve oturum açma işlemini tamamlamak için bu kodun girilmesi gerekir.';
 $lang['AdminCompanyGeneral.international.boxtitle_international'] = 'Uluslararasılaştırma';
 $lang['AdminCompanyGeneral.international.confirm_install'] = 'Dili %1$s yüklemek istediğinizden emin misiniz?';
 $lang['AdminCompanyGeneral.international.confirm_uninstall'] = 'Dili %1$s kaldırmak istediğinizden emin misiniz? Bu dil kaldırılacak ve bu dildeki tüm e-posta şablonları kalıcı olarak silinecektir.';

@@ -251,6 +251,7 @@ $lang['Internetbs.tab_whois.section_Admin'] = 'Järjestelmänvalvoja';
 $lang['Internetbs.tab_whois.section_Billing'] = 'Laskutus';
 $lang['Internetbs.tab_whois.section_Registrant'] = 'Rekisteröijä';
 $lang['Internetbs.tab_whois.section_Technical'] = 'Tekninen';
+$lang['Internetbs.transfer.Domain'] = 'Verkkotunnus';
 $lang['Internetbs.transfer.transferAuthInfo'] = 'EPP-koodi';
 $lang['Internetbs.whois.Admin_City'] = 'Kaupunki';
 $lang['Internetbs.whois.Admin_CountryCode'] = 'Maakoodi';

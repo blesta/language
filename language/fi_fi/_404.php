@@ -11,5 +11,7 @@
 
 $lang['404.heading_error'] = '404';
 $lang['404.text_error'] = 'Valitettavasti sivua, jota yrität avata, ei ole olemassa tai se on mahdollisesti siirretty toiseen paikkaan.';
+$lang['404.text_go_back'] = 'Palaa takaisin';
 $lang['404.text_go_to_home'] = 'Siirry etusivulle';
+$lang['404.title_error'] = 'Sivua ei löydy';
 

@@ -11,8 +11,13 @@
 
 $lang['AdminSystemGeneral.!error.cache_dir'] = 'Direktori cache haruslah direktori yang dapat ditulis.';
 $lang['AdminSystemGeneral.!error.cache_dir_marker'] = 'Perubahan direktori cache tidak dapat diterapkan karena berkas penanda pada config/cache.dir.php tidak dapat ditulis atau dihapus. Berikan izin tulis pada direktori konfigurasi (dan pada berkas penanda, jika ada) dan coba lagi.';
+$lang['AdminSystemGeneral.!error.dir_not_canonical'] = 'Direktori web upload, temp, log, cache, dan root harus berupa jalur absolut dan tidak boleh mengandung segmen "." atau "..".';
 $lang['AdminSystemGeneral.!error.geoip_mbstring_required'] = 'Ekstensi mbstring diperlukan untuk fitur ini.';
-$lang['AdminSystemGeneral.!error.upload_dir'] = 'Direktori unggahan harus ada dan berada di luar direktori web root.';
+$lang['AdminSystemGeneral.!error.log_dir'] = 'Direktori log harus berada di luar direktori root dokumen server web dan direktori instalasi Blesta.';
+$lang['AdminSystemGeneral.!error.root_web_dir'] = 'Direktori web akar harus merupakan direktori dokumen akar server web yang menampung instalasi ini.';
+$lang['AdminSystemGeneral.!error.root_web_dir_contains_dirs'] = 'Direktori upload, temp, dan log harus berada di luar direktori root web.';
+$lang['AdminSystemGeneral.!error.temp_dir'] = 'Direktori sementara harus berada di luar direktori root dokumen server web dan direktori instalasi Blesta.';
+$lang['AdminSystemGeneral.!error.upload_dir'] = 'Direktori unggahan harus sudah ada dan terletak di luar direktori root dokumen server web serta direktori instalasi Blesta.';
 $lang['AdminSystemGeneral.!notice.text_open_basedir_description'] = 'PHP open_basedir diaktifkan. Akses file dibatasi untuk: %1$s. Direktori di luar jalur ini tidak dapat diakses.';
 $lang['AdminSystemGeneral.!paymenttypes.is_lang'] = 'Centang kotak ini hanya jika Anda telah menambahkan definisi bahasa untuk jenis pembayaran ini di file bahasa khusus.';
 $lang['AdminSystemGeneral.!paymenttypes.type'] = 'Ketika diatur ke debit, transaksi yang menggunakan jenis pembayaran ini dianggap berbasis pendapatan, sedangkan kredit tidak berbasis pendapatan.';

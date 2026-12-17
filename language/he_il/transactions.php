@@ -30,6 +30,7 @@ $lang['Transactions.!error.name.length'] = 'אורך השם לא יעלה על 3
 $lang['Transactions.!error.parent_transaction_id.length'] = 'אורך מזהה העסקה הראשית לא יעלה על 128 תווים.';
 $lang['Transactions.!error.reference_id.length'] = 'אורך מזהה ההתייחסות לא יעלה על 128 תווים.';
 $lang['Transactions.!error.status.format'] = 'סטטוס העסקה אינו תקין.';
+$lang['Transactions.!error.transaction_id.client_matches'] = 'לא ניתן היה ליישם את סכומי החשבוניות משום שחשבונית אחת או יותר אינן שייכות ללקוח העסקה.';
 $lang['Transactions.!error.transaction_id.currency_matches'] = 'לא ניתן היה ליישם את סכומי החשבוניות מכיוון שהם אינם תואמים למטבע העסקה.';
 $lang['Transactions.!error.transaction_id.exists'] = 'מזהה העסקה אינו חוקי.';
 $lang['Transactions.!error.transaction_id.length'] = 'אורך מזהה העסקה לא יעלה על 128 תווים.';

@@ -11,4 +11,5 @@
 
 $lang['ClientMaintenance.index.maintenance_heading'] = 'Underhållsläge';
 $lang['ClientMaintenance.index.page_title'] = 'Underhåll';
+$lang['ClientMaintenance.index.refresh'] = 'Uppdatera sidan';
 

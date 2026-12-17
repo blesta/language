@@ -21,5 +21,6 @@ $lang['ModuleManager.!error.module_rows[].valid'] = 'Одна или неско�
 $lang['ModuleManager.!error.name.empty'] = 'Вы должны указать имя группы.';
 $lang['ModuleManager.!error.name.valid'] = 'Имя недействительно.';
 $lang['ModuleManager.!error.type_id.valid'] = 'Идентификатор типа недействителен.';
+$lang['ModuleManager.!error.upgrade.exception'] = 'Не удалось обновить модуль « %1$s » для компании №%2$s: %3$s';
 $lang['ModuleManager.!error.version.valid'] = 'Версия недействительна.';
 

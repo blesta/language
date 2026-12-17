@@ -1,0 +1,34 @@
+<?php
+/**
+ * Main
+ *
+ * @package blesta
+ * @subpackage blesta.language.cs_cz
+ * @copyright Copyright (c) 2026, Phillips Data, Inc.
+ * @license http://www.blesta.com/license/ The Blesta License Agreement
+ * @link http://www.blesta.com/ Blesta
+ */
+
+$lang['Main.index.client_limit'] = 'Limit byl dosažen';
+$lang['Main.index.domain_bundle_eligble'] = 'Nárok na bezplatnou doménu';
+$lang['Main.index.field_currency'] = 'Měna:';
+$lang['Main.index.select_btn'] = 'Přidat do košíku';
+$lang['Main.index.sold_out'] = 'Není skladem';
+$lang['Main.packages.term_day'] = '%1$s den';
+$lang['Main.packages.term_days'] = '%1$s dny';
+$lang['Main.packages.term_month'] = '%1$s měsíc';
+$lang['Main.packages.term_months'] = '%1$s měsíce';
+$lang['Main.packages.term_week'] = '%1$s týden';
+$lang['Main.packages.term_weeks'] = '%1$s týdnů';
+$lang['Main.packages.term_year'] = '%1$s rok';
+$lang['Main.packages.term_years'] = '%1$s roky';
+$lang['Main.packages.text_free_domain'] = 'Vyberte si balíček z této skupiny s cenovou variantou „ %1$s “ nebo vyšší a získejte doménu zdarma.';
+$lang['Main.steps.step_1_description'] = 'Vyberte si tarif';
+$lang['Main.steps.step_1_name'] = 'Krok 1';
+$lang['Main.steps.step_2_description'] = 'Konfigurace';
+$lang['Main.steps.step_2_name'] = 'Krok 2';
+$lang['Main.steps.step_3_description'] = 'Zobrazit objednávku';
+$lang['Main.steps.step_3_name'] = 'Krok 3';
+$lang['Main.steps.step_4_description'] = 'Pokladna';
+$lang['Main.steps.step_4_name'] = 'Krok 4';
+

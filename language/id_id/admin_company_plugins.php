@@ -62,6 +62,7 @@ $lang['AdminCompanyPlugins.settings.event.clients.delete'] = 'Peristiwa ini dipi
 $lang['AdminCompanyPlugins.settings.event.clients.deletenote'] = 'Peristiwa ini dipicu ketika catatan klien dihapus.';
 $lang['AdminCompanyPlugins.settings.event.clients.edit'] = 'Peristiwa ini dipicu ketika klien diperbarui.';
 $lang['AdminCompanyPlugins.settings.event.clients.editnote'] = 'Peristiwa ini dipicu ketika catatan klien diperbarui.';
+$lang['AdminCompanyPlugins.settings.event.clientsearch.getresults'] = 'Peristiwa ini dipicu ketika seorang klien melakukan pencarian di portal klien.';
 $lang['AdminCompanyPlugins.settings.event.companies.add'] = 'Peristiwa ini dipicu ketika sebuah perusahaan dibuat.';
 $lang['AdminCompanyPlugins.settings.event.companies.delete'] = 'Peristiwa ini dipicu ketika sebuah perusahaan dihapus.';
 $lang['AdminCompanyPlugins.settings.event.companies.edit'] = 'Peristiwa ini dipicu ketika perusahaan diperbarui.';

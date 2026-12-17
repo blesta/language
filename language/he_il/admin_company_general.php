@@ -71,11 +71,14 @@ $lang['AdminCompanyGeneral.humanverification.field_captcha_enabled_forms_client_
 $lang['AdminCompanyGeneral.humanverification.field_captcha_internalcaptcha'] = 'קפטצ\'ה פנימית';
 $lang['AdminCompanyGeneral.humanverification.field_captcha_none'] = 'אין';
 $lang['AdminCompanyGeneral.humanverification.field_captcha_recaptcha'] = 'reCaptcha';
+$lang['AdminCompanyGeneral.humanverification.field_login_ip_verification'] = 'לדרוש קוד אימות בדוא"ל עבור כניסות מכתובות IP חדשות';
 $lang['AdminCompanyGeneral.humanverification.field_recaptcha_pub_key'] = 'מפתח אתר reCaptcha';
 $lang['AdminCompanyGeneral.humanverification.field_recaptcha_shared_key'] = 'מפתח משותף של reCaptcha';
 $lang['AdminCompanyGeneral.humanverification.field_submit'] = 'עדכון הגדרות';
 $lang['AdminCompanyGeneral.humanverification.heading_captcha_provider'] = 'ספק קפטצ\'ה';
 $lang['AdminCompanyGeneral.humanverification.heading_enabled_forms'] = 'טפסים מופעלים';
+$lang['AdminCompanyGeneral.humanverification.heading_login_verification'] = 'אימות כניסה';
+$lang['AdminCompanyGeneral.humanverification.note_login_ip_verification'] = 'הוראות אלה חלות על עובדים, לקוחות ואנשי קשר שאין להם אימות דו-שלבי. קוד נשלח בהודעת הדוא"ל בנושא אבטחת החשבון, ויש להזין אותו כדי להשלים את תהליך הכניסה.';
 $lang['AdminCompanyGeneral.international.boxtitle_international'] = 'גלובליזציה';
 $lang['AdminCompanyGeneral.international.confirm_install'] = 'האם אתה בטוח שברצונך להתקין את השפה %1$s?';
 $lang['AdminCompanyGeneral.international.confirm_uninstall'] = 'האם אתה בטוח שברצונך להסיר את השפה %1$s? השפה תוסר וכל תבניות הדוא"ל בשפה זו יימחקו לצמיתות.';

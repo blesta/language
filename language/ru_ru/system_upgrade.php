@@ -10,6 +10,7 @@
  */
 
 $lang['SystemUpgrade.!error.backup_db_failed'] = 'Резервное копирование базы данных не удалось. Обновление не может быть продолжено без надежного резервного копирования.';
+$lang['SystemUpgrade.!error.backup_dir_unsafe'] = 'Использование каталога резервного копирования %1$s небезопасно: он должен принадлежать пользователю веб-сервера, чтобы его можно было сделать закрытым (режим 0700).';
 $lang['SystemUpgrade.!error.backup_files_failed'] = 'Резервное копирование файлов не удалось. Обновление не может быть продолжено без надежного резервного копирования.';
 $lang['SystemUpgrade.!error.download_failed'] = 'Не удалось загрузить файл выпуска.';
 $lang['SystemUpgrade.!error.environment_fail'] = 'Одна или несколько проверок среды завершились неудачно. Пожалуйста, решите проблемы перед обновлением.';
@@ -24,6 +25,7 @@ $lang['SystemUpgrade.!error.signature_missing'] = 'Релиз не содерж�
 $lang['SystemUpgrade.!error.upgrade_locked'] = 'Обновление уже идет (его начал сотрудник с идентификатором %1$s по адресу %2$s).';
 $lang['SystemUpgrade.!error.upgrader_crashed'] = 'Похоже, что процесс обновления неожиданно завершился. Проверьте приведенные ниже пути резервного копирования для восстановления.';
 $lang['SystemUpgrade.!error.upgrader_failed'] = 'Не удалось подготовить или запустить процесс обновления.';
+$lang['SystemUpgrade.!error.workdir_failed'] = 'Не удалось создать частный рабочий каталог для обновления. Убедитесь, что в настройках временного каталога указано место, доступное для записи, и что одновременно не запущено другое обновление.';
 $lang['SystemUpgrade.environment.config_fail'] = 'Конфигурация: файл blesta.php не доступен для записи.';
 $lang['SystemUpgrade.environment.config_pass'] = 'Конфигурация: файл blesta.php доступен для записи.';
 $lang['SystemUpgrade.environment.disk_pass'] = 'Дисковое пространство: %1$s доступно.';
@@ -32,10 +34,12 @@ $lang['SystemUpgrade.environment.exec_fail'] = 'Доступ к оболочке
 $lang['SystemUpgrade.environment.exec_pass'] = 'Доступ к оболочке: доступна функция exec().';
 $lang['SystemUpgrade.environment.mysqldump_fail'] = 'Резервное копирование базы данных: команда mysqldump недоступна. Пожалуйста, установите инструменты mysql-client.';
 $lang['SystemUpgrade.environment.mysqldump_pass'] = 'Резервное копирование базы данных: доступна команда mysqldump.';
-$lang['SystemUpgrade.environment.os_fail'] = 'Самообновление поддерживается только в средах Linux.';
-$lang['SystemUpgrade.environment.os_pass'] = 'Операционная система: Обнаружен Linux.';
+$lang['SystemUpgrade.environment.os_fail'] = 'Автоматическое обновление поддерживается только в средах Linux и macOS.';
+$lang['SystemUpgrade.environment.os_pass'] = 'Операционная система: обнаружена поддерживаемая среда.';
 $lang['SystemUpgrade.environment.ownership_fail'] = 'Право собственности на файлы: каталоги ключей %1$s не принадлежат пользователю веб-сервера.';
 $lang['SystemUpgrade.environment.ownership_pass'] = 'Право собственности на файлы: Все ключевые каталоги принадлежат пользователю веб-сервера.';
+$lang['SystemUpgrade.environment.posix_fail'] = 'Проверка прав владения файлами: расширение PHP posix недоступно. Оно необходимо для проверки прав владения файлами обновления.';
+$lang['SystemUpgrade.environment.posix_pass'] = 'Проверка прав владения файлами: доступно расширение PHP posix.';
 $lang['SystemUpgrade.environment.rsync_fail'] = 'Синхронизация файлов: команда rsync недоступна. Пожалуйста, установите rsync.';
 $lang['SystemUpgrade.environment.rsync_pass'] = 'Синхронизация файлов: доступна команда rsync.';
 $lang['SystemUpgrade.environment.setsid_pass'] = 'Отсоединение процесса: доступна команда setid.';

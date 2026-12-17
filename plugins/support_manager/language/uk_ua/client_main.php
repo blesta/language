@@ -10,6 +10,7 @@
  */
 
 $lang['ClientMain.index.any'] = 'Будь-який';
+$lang['ClientMain.index.boxtitle_recent_tickets'] = 'Останні звернення до служби підтримки';
 $lang['ClientMain.index.boxtitle_tickets'] = 'Квитки';
 $lang['ClientMain.index.category_closed'] = 'Закрито.';
 $lang['ClientMain.index.category_open'] = 'Відчинено';
@@ -32,5 +33,6 @@ $lang['ClientMain.index.minutes'] = '%1$s хвилин';
 $lang['ClientMain.index.no_results'] = 'Наразі квитків з таким статусом немає.';
 $lang['ClientMain.index.option_close'] = 'Закрити';
 $lang['ClientMain.index.option_reply'] = 'Відповісти';
+$lang['ClientMain.index.option_view'] = 'Переглянути';
 $lang['ClientMain.index.page_title'] = 'Підтримка > Квитки';
 

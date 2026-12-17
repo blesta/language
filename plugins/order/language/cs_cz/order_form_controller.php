@@ -10,4 +10,5 @@
  */
 
 $lang['OrderFormController.!notice.items_removed'] = 'Některé položky byly z vašeho košíku odstraněny z důvodu omezení balení';
+$lang['OrderFormController.domain_group.name'] = 'Domény';
 

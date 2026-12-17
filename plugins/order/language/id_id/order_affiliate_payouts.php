@@ -18,6 +18,7 @@ $lang['OrderAffiliatePayouts.!error.payout_id.exists'] = 'ID pembayaran tidak va
 $lang['OrderAffiliatePayouts.!error.requested_amount.format'] = 'Jumlah yang diminta harus berupa angka.';
 $lang['OrderAffiliatePayouts.!error.requested_amount.valid'] = 'Jumlah yang diminta berada di luar batas pembayaran.';
 $lang['OrderAffiliatePayouts.!error.requested_currency.length'] = 'Kode mata uang yang diminta harus terdiri dari 3 karakter.';
+$lang['OrderAffiliatePayouts.!error.requested_currency.valid'] = 'Mata uang yang diminta tidak tersedia untuk penarikan dana.';
 $lang['OrderAffiliatePayouts.!error.status.valid'] = 'Pilih status pembayaran yang valid.';
 $lang['OrderAffiliatePayouts.bell.payout_requested.message'] = '%1$s meminta pembayaran sebesar %2$s';
 $lang['OrderAffiliatePayouts.bell.payout_requested.title'] = 'Pembayaran Diminta';

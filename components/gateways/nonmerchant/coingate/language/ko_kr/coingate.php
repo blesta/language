@@ -12,10 +12,17 @@
 $lang['Coingate.!error.api_key.empty'] = 'API 키는 비어있을 수 없습니다.';
 $lang['Coingate.!error.api_secret.empty'] = 'API 시크릿은 비워둘 수 없습니다.';
 $lang['Coingate.!error.app_id.empty'] = '앱 ID는 비워둘 수 없습니다.';
+$lang['Coingate.!error.client.invalid'] = 'CoinGate 주문에 유효한 클라이언트가 참조되어 있지 않습니다.';
 $lang['Coingate.!error.failed.response'] = '트랜잭션을 처리할 수 없습니다.';
+$lang['Coingate.!error.invoices.invalid'] = 'CoinGate 주문에서 참조된 청구서를 확인할 수 없었기 때문에 결제가 처리되지 않았습니다.';
+$lang['Coingate.!error.order.malformed'] = '검증을 위해 불러온 CoinGate 주문 정보가 불완전합니다.';
+$lang['Coingate.!error.order.missing'] = '해당 알림에는 CoinGate 주문이 명시되어 있지 않았다.';
+$lang['Coingate.!error.order.not_found'] = 'CoinGate 측에 따르면, 알림에 명시된 ID로 등록된 주문은 없다고 합니다.';
+$lang['Coingate.!error.order.unavailable'] = 'CoinGate 주문을 확인하기 위해 불러올 수 없습니다. 알림을 다시 시도해 주십시오.';
 $lang['Coingate.!error.payment.canceled'] = '거래가 취소되어 처리할 수 없습니다.';
 $lang['Coingate.!error.payment.expired'] = '거래가 만료되어 처리할 수 없습니다.';
 $lang['Coingate.!error.payment.invalid'] = '거래가 유효하지 않아서 처리할 수 없습니다.';
+$lang['Coingate.!error.token.invalid'] = '이 콜백 토큰은 CoinGate 주문에 유효하지 않습니다.';
 $lang['Coingate.api_key'] = 'API 키';
 $lang['Coingate.api_secret'] = 'API 비밀';
 $lang['Coingate.app_id'] = '앱 ID';

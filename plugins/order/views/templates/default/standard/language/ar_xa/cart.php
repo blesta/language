@@ -1,0 +1,22 @@
+<?php
+/**
+ * Cart
+ *
+ * @package blesta
+ * @subpackage blesta.language.ar_xa
+ * @copyright Copyright (c) 2026, Phillips Data, Inc.
+ * @license http://www.blesta.com/license/ The Blesta License Agreement
+ * @link http://www.blesta.com/ Blesta
+ */
+
+$lang['Cart.index.checkout_btn'] = 'الخروج';
+$lang['Cart.index.edit_item'] = 'تحرير';
+$lang['Cart.index.empty_cart'] = 'سلة التسوق فارغة. ابدأ <a href="%1$s">باختيار باقة »</a>';
+$lang['Cart.index.header_cart'] = 'مراجعة الطلب';
+$lang['Cart.index.order_more_btn'] = 'اطلب المزيد من المنتجات';
+$lang['Cart.index.remove_item'] = 'إزالة';
+$lang['Cart.index.table_description'] = 'الوصف';
+$lang['Cart.index.table_price'] = 'السعر';
+$lang['Cart.index.table_qty'] = 'الكمية';
+$lang['Cart.index.table_term'] = 'المصطلح';
+

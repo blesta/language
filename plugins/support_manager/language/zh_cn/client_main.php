@@ -10,6 +10,7 @@
  */
 
 $lang['ClientMain.index.any'] = '任何';
+$lang['ClientMain.index.boxtitle_recent_tickets'] = '最近的工单';
 $lang['ClientMain.index.boxtitle_tickets'] = '门票';
 $lang['ClientMain.index.category_closed'] = '关闭';
 $lang['ClientMain.index.category_open'] = '开放';
@@ -32,5 +33,6 @@ $lang['ClientMain.index.minutes'] = '%1$s 分钟';
 $lang['ClientMain.index.no_results'] = '目前没有处于这种状态的机票。';
 $lang['ClientMain.index.option_close'] = '关闭';
 $lang['ClientMain.index.option_reply'] = '答复';
+$lang['ClientMain.index.option_view'] = '查看';
 $lang['ClientMain.index.page_title'] = '支持 > 机票';
 

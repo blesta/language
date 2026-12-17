@@ -21,5 +21,6 @@ $lang['ModuleManager.!error.module_rows[].valid'] = 'Eine oder mehrere der angeg
 $lang['ModuleManager.!error.name.empty'] = 'Sie müssen einen Namen für die Gruppe angeben.';
 $lang['ModuleManager.!error.name.valid'] = 'Der Name ist ungültig.';
 $lang['ModuleManager.!error.type_id.valid'] = 'Die Typ-ID ist ungültig.';
+$lang['ModuleManager.!error.upgrade.exception'] = 'Das Modul „ %1$s “ konnte für das Unternehmen Nr.%2$s nicht aktualisiert werden: %3$s';
 $lang['ModuleManager.!error.version.valid'] = 'Version ist ungültig.';
 

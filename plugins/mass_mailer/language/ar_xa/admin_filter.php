@@ -47,5 +47,6 @@ $lang['AdminFilter.index.form.service_statuses'] = 'حالات الخدمة';
 $lang['AdminFilter.index.heading.client_filters'] = 'خيارات تصفية العميل';
 $lang['AdminFilter.index.heading.service_filters'] = 'خيارات تصفية الخدمة';
 $lang['AdminFilter.index.page_title'] = 'بريد جماعي &gt; مرشح';
+$lang['AdminFilter.index.text.package_keyboard_hint'] = 'انقر أو استخدم مفاتيح الأسهم لاختيار الحزم، واستخدم مفتاح المسافة لاختيار أكثر من حزمة واحدة، ثم استخدم مفتاح Enter أو مفاتيح الأسهم لنقلها بين القوائم.';
 $lang['AdminFilter.text.all'] = 'الكل';
 

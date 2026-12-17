@@ -16,6 +16,7 @@ $lang['Affiliates.index.boxtitle_affiliates'] = 'Přehled partnerů';
 $lang['Affiliates.index.commission_type'] = 'Úroveň výplaty';
 $lang['Affiliates.index.conversion_fraction'] = '%1$s/%2$s v průměru';
 $lang['Affiliates.index.conversion_rate'] = 'Konverzní poměr';
+$lang['Affiliates.index.copy_referral_link'] = 'Kopírovat do schránky';
 $lang['Affiliates.index.field.commission_fixed'] = '%1$s jednorázově za každé zralé doporučení';
 $lang['Affiliates.index.field.commission_percentage'] = '%1$s každého dospělého doporučení';
 $lang['Affiliates.index.inactive'] = 'Tato pobočka byla označena jako neaktivní.';

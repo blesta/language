@@ -47,5 +47,6 @@ $lang['AdminFilter.index.form.service_statuses'] = '服务状态';
 $lang['AdminFilter.index.heading.client_filters'] = '客户端过滤选项';
 $lang['AdminFilter.index.heading.service_filters'] = '服务过滤选项';
 $lang['AdminFilter.index.page_title'] = '群发邮件器 > 筛选器';
+$lang['AdminFilter.index.text.package_keyboard_hint'] = '点击或使用方向键选择软件包，按空格键可选择多个，按回车键或使用方向键可在不同列表之间移动它们。';
 $lang['AdminFilter.text.all'] = '全部';
 

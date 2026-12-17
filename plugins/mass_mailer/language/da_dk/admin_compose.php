@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['AdminCompose.!error.draft_changed'] = 'Mailen er blevet ændret, siden denne forhåndsvisning blev indlæst. Se venligst den opdaterede forhåndsvisning, inden du sender.';
 $lang['AdminCompose.!error.parse_error'] = 'Skabelon-parsefejl: %1$s';
 $lang['AdminCompose.!tooltip.log'] = 'Hvis markeret, vil alle e-mails, der sendes, blive logget i Blesta.';
 $lang['AdminCompose.index.boxtitle'] = 'Skriv mail';
@@ -23,6 +24,9 @@ $lang['AdminCompose.index.heading_client_tags'] = 'Kunde-tags';
 $lang['AdminCompose.index.heading_service_tags'] = 'Service-tags';
 $lang['AdminCompose.index.link_back'] = 'Tilbage';
 $lang['AdminCompose.index.page_title'] = 'Massemailer > Skriv';
+$lang['AdminCompose.index.text_copied'] = 'Kopieret';
+$lang['AdminCompose.index.text_copy_tag'] = 'Kopier tag til udklipsholderen';
+$lang['AdminCompose.index.text_tags'] = 'Tilgængelige tags';
 $lang['AdminCompose.index.text.note'] = 'Hvis der ikke er angivet en tekstversion, genereres den automatisk ud fra HTML-versionen.';
 $lang['AdminCompose.preview.boxtitle'] = 'Forhåndsvisning af mailing';
 $lang['AdminCompose.preview.email_total'] = 'Antal kontakter, der skal e-mailes: %1$s';

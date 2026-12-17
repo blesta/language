@@ -10,6 +10,7 @@
  */
 
 $lang['ClientMain.index.any'] = 'Apa saja';
+$lang['ClientMain.index.boxtitle_recent_tickets'] = 'Tiket Dukungan Terbaru';
 $lang['ClientMain.index.boxtitle_tickets'] = 'Tiket';
 $lang['ClientMain.index.category_closed'] = 'Ditutup';
 $lang['ClientMain.index.category_open'] = 'Buka';
@@ -32,5 +33,6 @@ $lang['ClientMain.index.minutes'] = '%1$s menit';
 $lang['ClientMain.index.no_results'] = 'Saat ini tidak ada tiket dengan status ini.';
 $lang['ClientMain.index.option_close'] = 'Tutup';
 $lang['ClientMain.index.option_reply'] = 'Balas';
+$lang['ClientMain.index.option_view'] = 'Lihat';
 $lang['ClientMain.index.page_title'] = 'Dukungan > Tiket';
 

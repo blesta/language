@@ -47,5 +47,6 @@ $lang['AdminFilter.index.form.service_statuses'] = 'Statut des services';
 $lang['AdminFilter.index.heading.client_filters'] = 'Options de filtrage des clients';
 $lang['AdminFilter.index.heading.service_filters'] = 'Options de filtrage des services';
 $lang['AdminFilter.index.page_title'] = 'Mass Mailer > Filtre';
+$lang['AdminFilter.index.text.package_keyboard_hint'] = 'Cliquez ou utilisez les touches fléchées pour choisir des paquets, la barre d\'espace pour en sélectionner plusieurs, puis la touche Entrée ou les touches fléchées pour les déplacer d\'une liste à l\'autre.';
 $lang['AdminFilter.text.all'] = 'Tous';
 

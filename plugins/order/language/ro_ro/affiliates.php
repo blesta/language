@@ -16,6 +16,7 @@ $lang['Affiliates.index.boxtitle_affiliates'] = 'Prezentare generală a afiliaț
 $lang['Affiliates.index.commission_type'] = 'Nivelul de plată';
 $lang['Affiliates.index.conversion_fraction'] = '%1$s/%2$s în medie';
 $lang['Affiliates.index.conversion_rate'] = 'Rata de conversie';
+$lang['Affiliates.index.copy_referral_link'] = 'Copiază în clipboard';
 $lang['Affiliates.index.field.commission_fixed'] = '%1$s o singură dată pentru fiecare recomandare maturată';
 $lang['Affiliates.index.field.commission_percentage'] = '%1$s din fiecare sesizare ajunsă la maturitate';
 $lang['Affiliates.index.inactive'] = 'Acest afiliat a fost marcat ca fiind inactiv.';

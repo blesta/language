@@ -12,6 +12,7 @@
 $lang['AdminCompanyThemes.!error.import_file.missing'] = 'يُرجى تحميل قالب للاستيراد.';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_admin'] = 'السمة المستوردة ليست سمة واجهة المسؤول.';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_client'] = 'السمة المستوردة ليست سمة واجهة عميل.';
+$lang['AdminCompanyThemes.!notice.theme_not_applied'] = 'لا يقوم قالب العميل «Meridian» حاليًا بتطبيق ألوان السمة أو CSS المخصص، لذا فإن الألوان وCSS المخصص المُحدَّدين هنا لا يؤثران على منطقة العميل. لتطبيقهما، قم بتفعيل خيار «تطبيق ألوان السمة وCSS المخصص» ضمن <a href="%1$s">«المظهر» &gt; «القالب</a>».';
 $lang['AdminCompanyThemes.!success.theme_added'] = 'تمت إضافة السمة "%1$s" بنجاح.';
 $lang['AdminCompanyThemes.!success.theme_deleted'] = 'تم حذف القالب "%1$s" بنجاح.';
 $lang['AdminCompanyThemes.!success.theme_updated'] = 'تم تحديث القالب "%1$s" بنجاح.';

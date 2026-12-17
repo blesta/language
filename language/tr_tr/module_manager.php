@@ -21,5 +21,6 @@ $lang['ModuleManager.!error.module_rows[].valid'] = 'Belirtilen satırlardan bir
 $lang['ModuleManager.!error.name.empty'] = 'Grup için bir ad belirtmelisiniz.';
 $lang['ModuleManager.!error.name.valid'] = 'İsim geçersiz.';
 $lang['ModuleManager.!error.type_id.valid'] = 'Tip Kimliği geçersiz.';
+$lang['ModuleManager.!error.upgrade.exception'] = '%1$s modülü, #%2$s numaralı şirket için güncellenemedi: %3$s';
 $lang['ModuleManager.!error.version.valid'] = 'Sürüm geçersiz.';
 

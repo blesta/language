@@ -16,6 +16,7 @@ $lang['Affiliates.index.boxtitle_affiliates'] = 'Satış Ortaklığına Genel Ba
 $lang['Affiliates.index.commission_type'] = 'Ödeme Seviyesi';
 $lang['Affiliates.index.conversion_fraction'] = 'Ortalama %1$s/%2$s';
 $lang['Affiliates.index.conversion_rate'] = 'Dönüşüm Oranı';
+$lang['Affiliates.index.copy_referral_link'] = 'Panoya kopyala';
 $lang['Affiliates.index.field.commission_fixed'] = 'Her olgunlaşmış yönlendirme için tek seferlik %1$s';
 $lang['Affiliates.index.field.commission_percentage'] = '%1$s her bir vadesi dolmuş yönlendirmenin';
 $lang['Affiliates.index.inactive'] = 'Bu iştirak pasif olarak işaretlenmiştir.';

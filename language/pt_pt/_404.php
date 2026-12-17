@@ -11,5 +11,7 @@
 
 $lang['404.heading_error'] = '404';
 $lang['404.text_error'] = 'Lamentamos, mas a página a que está a tentar aceder não existe ou pode ter sido transferida.';
+$lang['404.text_go_back'] = 'Voltar';
 $lang['404.text_go_to_home'] = 'Ir para o início';
+$lang['404.title_error'] = 'Página não encontrada';
 

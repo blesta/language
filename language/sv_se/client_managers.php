@@ -46,6 +46,7 @@ $lang['ClientManagers.index.heading_status'] = 'Status';
 $lang['ClientManagers.index.no_results'] = 'Du har inte bjudit in några användare att hantera detta konto.';
 $lang['ClientManagers.index.option_edit'] = 'Redigera';
 $lang['ClientManagers.index.option_revoke'] = 'Återkalla';
+$lang['ClientManagers.index.page_title'] = 'Chefer';
 $lang['ClientManagers.index.text_status_accepted'] = 'Godkänd';
 $lang['ClientManagers.index.text_status_pending'] = 'Pågående';
 $lang['ClientManagers.invite.boxtitle_management_invitation'] = 'Inbjudan från ledningen';

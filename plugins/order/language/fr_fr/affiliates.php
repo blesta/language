@@ -16,6 +16,7 @@ $lang['Affiliates.index.boxtitle_affiliates'] = 'Aperçu de l\'affiliation';
 $lang['Affiliates.index.commission_type'] = 'Niveau de paiement';
 $lang['Affiliates.index.conversion_fraction'] = '%1$s/%2$s en moyenne';
 $lang['Affiliates.index.conversion_rate'] = 'Taux de conversion';
+$lang['Affiliates.index.copy_referral_link'] = 'Copier dans le presse-papiers';
 $lang['Affiliates.index.field.commission_fixed'] = '%1$s en une seule fois pour chaque parrainage effectué';
 $lang['Affiliates.index.field.commission_percentage'] = '%1$s de chaque référence échue';
 $lang['Affiliates.index.inactive'] = 'Cet affilié a été marqué comme inactif.';

@@ -19,7 +19,9 @@ $lang['Users.!error.new_password.format_any_no_space'] = 'يجب ألا تقل �
 $lang['Users.!error.new_password.format_custom'] = 'كلمة المرور لا تفي بالمتطلبات: %2$s';
 $lang['Users.!error.new_password.format_num'] = 'يجب ألا يقل عدد أحرف كلمة المرور عن %1$s وأن تحتوي على أرقام فقط.';
 $lang['Users.!error.new_password.matches'] = 'كلمات المرور غير متطابقة.';
+$lang['Users.!error.otp.attempts'] = 'تم الكشف عن عدد كبير جدًّا من المحاولات الفاشلة لإدخال كلمة المرور لمرة واحدة.';
 $lang['Users.!error.otp.auth'] = 'كلمة المرور التي تم إدخالها لمرة واحدة غير صالحة. الحد الأقصى للطول هو 16 حرفاً';
+$lang['Users.!error.otp.resend'] = 'لا يمكن إرسال رمز التحقق الجديد في الوقت الحالي. يرجى الانتظار لمدة دقيقة قبل إعادة المحاولة.';
 $lang['Users.!error.password_requirement.digit'] = 'رقمي';
 $lang['Users.!error.password_requirement.length_between'] = 'بين %1$s و %2$s ';
 $lang['Users.!error.password_requirement.length_exact'] = '%1$s بالضبط حرف';
@@ -38,4 +40,6 @@ $lang['Users.!error.username.auth'] = 'لم يتم العثور على أي تط
 $lang['Users.!error.username.company'] = 'غير مصرح لك بتسجيل الدخول في هذا الموقع.';
 $lang['Users.!error.username.empty'] = 'يُرجى إدخال اسم المستخدم.';
 $lang['Users.!error.username.unique'] = 'لقد تم أخذ اسم المستخدم هذا بالفعل.';
+$lang['Users.account_security.device'] = '%1$s في %2$s';
+$lang['Users.account_security.unknown'] = 'مجهول';
 

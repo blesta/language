@@ -13,6 +13,7 @@ $lang['AdminLogin.!error.captcha.invalid'] = 'Syötetty captcha-koodi oli virhee
 $lang['AdminLogin.!error.step_up_expired'] = 'Step up -istunnon voimassaoloaika on päättynyt.';
 $lang['AdminLogin.!error.unknown_user'] = 'Kyseistä käyttäjätunnusta ei tunnisteta tai salasanaa ei voida nollata.';
 $lang['AdminLogin.!info.otp'] = 'Tälle käyttäjälle vaaditaan kaksivaiheinen todennus. Syötä kertakäyttöinen salasanasi (OTP) alla olevaan kenttään.';
+$lang['AdminLogin.!info.otp_email'] = 'Järjestelmä havaitsi kirjautumisen uudelta IP-osoitteelta. Syötä alla sähköpostiosoitteeseesi lähetetty vahvistuskoodi.';
 $lang['AdminLogin.!info.reset_password'] = 'Kirjoita käyttäjätunnuksesi alla olevaan kenttään, niin saat sähköpostitse ajallisesti rajoitetun linkin, jonka avulla voit asettaa uuden salasanan.';
 $lang['AdminLogin.!info.step_up'] = 'Jotta voit jatkaa, sinun on vahvistettava käyttöoikeutesi uudelleen syöttämällä salasanasi alla olevaan kenttään.';
 $lang['AdminLogin.!info.step_up_otp'] = 'Jotta voit jatkaa, sinun on vahvistettava käyttöoikeutesi uudelleen syöttämällä kertakäyttöinen salasanasi (OTP) alla olevaan kenttään.';

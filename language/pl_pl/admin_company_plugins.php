@@ -62,6 +62,7 @@ $lang['AdminCompanyPlugins.settings.event.clients.delete'] = 'To zdarzenie jest 
 $lang['AdminCompanyPlugins.settings.event.clients.deletenote'] = 'To zdarzenie jest wyzwalane, gdy notatka klienta zostanie usunięta.';
 $lang['AdminCompanyPlugins.settings.event.clients.edit'] = 'To zdarzenie jest wyzwalane, gdy klient jest aktualizowany.';
 $lang['AdminCompanyPlugins.settings.event.clients.editnote'] = 'To zdarzenie jest wyzwalane, gdy notatka klienta jest aktualizowana.';
+$lang['AdminCompanyPlugins.settings.event.clientsearch.getresults'] = 'To zdarzenie jest wyzwalane, gdy klient przeprowadza wyszukiwanie w portalu klienta.';
 $lang['AdminCompanyPlugins.settings.event.companies.add'] = 'To zdarzenie jest wyzwalane, gdy tworzona jest spółka.';
 $lang['AdminCompanyPlugins.settings.event.companies.delete'] = 'To zdarzenie jest wyzwalane, gdy firma zostanie usunięta.';
 $lang['AdminCompanyPlugins.settings.event.companies.edit'] = 'To zdarzenie jest wyzwalane, gdy firma jest aktualizowana.';

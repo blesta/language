@@ -13,6 +13,7 @@ $lang['AdminLogin.!error.captcha.invalid'] = '입력한 보안 문자가 잘못�
 $lang['AdminLogin.!error.step_up_expired'] = '스텝업 세션이 만료되었습니다.';
 $lang['AdminLogin.!error.unknown_user'] = '해당 사용자 아이디가 인식되지 않거나 비밀번호를 재설정할 수 없는 경우입니다.';
 $lang['AdminLogin.!info.otp'] = '이 사용자에게는 2단계 인증이 필요합니다. 아래에 OTP(일회용 비밀번호)를 입력하세요.';
+$lang['AdminLogin.!info.otp_email'] = '새로운 IP 주소에서 로그인 시도가 감지되었습니다. 아래에 이메일 주소로 전송된 인증 코드를 입력해 주세요.';
 $lang['AdminLogin.!info.reset_password'] = '아래에 사용자 아이디를 입력하면 새 비밀번호를 설정할 수 있도록 시간 제한 링크가 이메일로 전송됩니다.';
 $lang['AdminLogin.!info.step_up'] = '계속하려면 아래에 비밀번호를 입력하여 다시 접속을 인증해야 합니다.';
 $lang['AdminLogin.!info.step_up_otp'] = '계속하려면 아래에 OTP(일회용 비밀번호)를 입력하여 다시 한 번 접속을 인증해야 합니다.';

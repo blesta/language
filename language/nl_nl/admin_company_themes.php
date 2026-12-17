@@ -12,6 +12,7 @@
 $lang['AdminCompanyThemes.!error.import_file.missing'] = 'Upload een thema om te importeren.';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_admin'] = 'Het geïmporteerde thema is geen thema voor de beheerinterface.';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_client'] = 'Het geïmporteerde thema is geen thema voor de gebruikersinterface.';
+$lang['AdminCompanyThemes.!notice.theme_not_applied'] = 'De Meridian-clientsjabloon past momenteel geen themakleuren of aangepaste CSS toe, dus de kleuren en aangepaste CSS die hier zijn ingesteld, hebben geen effect in het clientgedeelte. Om ze toe te passen, schakel je "Themakleuren en aangepaste CSS toepassen" in onder <a href="%1$s">Uiterlijk &gt; Sjabloon</a>.';
 $lang['AdminCompanyThemes.!success.theme_added'] = 'Het thema "%1$s" is toegevoegd.';
 $lang['AdminCompanyThemes.!success.theme_deleted'] = 'Het thema "%1$s" is succesvol verwijderd.';
 $lang['AdminCompanyThemes.!success.theme_updated'] = 'Het thema "%1$s" is bijgewerkt.';

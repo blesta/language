@@ -11,6 +11,7 @@
 
 $lang['SupportManagerDepartments.!error.attachment_types.length'] = 'De lijst met bevestigingstypes mag niet langer zijn dan 255 tekens.';
 $lang['SupportManagerDepartments.!error.auto_delete.format'] = 'Of de veldgegevens automatisch moeten worden verwijderd na het sluiten van een ticket moet worden ingesteld op 0 of 1.';
+$lang['SupportManagerDepartments.!error.box_name.exists'] = 'De mailboxmap "%1$s" bestaat niet.';
 $lang['SupportManagerDepartments.!error.client_add.format'] = 'Of de client mag toevoegen moet worden ingesteld op 0 of 1.';
 $lang['SupportManagerDepartments.!error.clients_only.format'] = 'Of clients tickets mogen openen of beantwoorden moet worden ingesteld op 0 of 1.';
 $lang['SupportManagerDepartments.!error.close_ticket_interval.format'] = 'Selecteer een geldig gesloten ticketinterval.';

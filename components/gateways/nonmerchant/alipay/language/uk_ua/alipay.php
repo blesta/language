@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['Alipay.!error.failed.response'] = 'Операцію не вдалося перевірити.';
 $lang['Alipay.!error.merchant_email.valid'] = 'Ви повинні ввести дійсну адресу електронної пошти.';
 $lang['Alipay.!error.merchant_uid.valid'] = 'Ви повинні ввести дійсний Merchant UID/PID.';
 $lang['Alipay.!error.signature_key.valid'] = 'Ви повинні ввести дійсний ключ підпису.';

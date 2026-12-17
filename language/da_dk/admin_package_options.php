@@ -10,6 +10,8 @@
  */
 
 $lang['AdminPackageOptions.!error.import_file.missing'] = 'Upload venligst en Package Option til import.';
+$lang['AdminPackageOptions.!error.import_module.missing'] = 'Vælg venligst et modul, der skal importeres fra.';
+$lang['AdminPackageOptions.!error.import_module.not_found'] = 'Det valgte modul indeholder ingen indstillinger, der kan importeres.';
 $lang['AdminPackageOptions.!error.option_delete_in_use'] = 'Pakkeindstillingen kan ikke slettes, fordi en eller flere af dens værdier er i brug af en tjeneste.';
 $lang['AdminPackageOptions.!error.value_image.type'] = 'Billedet med indstillingsværdien skal være en JPEG-, PNG-, GIF- eller WebP-fil.';
 $lang['AdminPackageOptions.!error.value_image.upload'] = 'Billedet af indstillingsværdien kunne ikke uploades.';
@@ -86,15 +88,21 @@ $lang['AdminPackageOptions.addgroup.field_addgroupsubmit'] = 'Opret gruppe';
 $lang['AdminPackageOptions.addgroup.field_description'] = 'Beskrivelse';
 $lang['AdminPackageOptions.addgroup.field_import_file'] = 'Importer fil';
 $lang['AdminPackageOptions.addgroup.field_importgroupsubmit'] = 'Importgruppe';
+$lang['AdminPackageOptions.addgroup.field_importmodulesubmit'] = 'Import fra modul';
+$lang['AdminPackageOptions.addgroup.field_module'] = 'Modul';
 $lang['AdminPackageOptions.addgroup.field_name'] = 'Navn';
 $lang['AdminPackageOptions.addgroup.heading_basic'] = 'Grundlæggende';
 $lang['AdminPackageOptions.addgroup.heading_import'] = 'Importgruppe';
+$lang['AdminPackageOptions.addgroup.heading_import_file'] = 'Import fra fil';
+$lang['AdminPackageOptions.addgroup.heading_import_module'] = 'Import fra modul';
 $lang['AdminPackageOptions.addgroup.heading_packages'] = 'Pakke-medlemskab';
 $lang['AdminPackageOptions.addgroup.page_title'] = 'Ny gruppe af pakkemuligheder';
 $lang['AdminPackageOptions.addgroup.tab_add'] = 'Tilføj gruppe';
 $lang['AdminPackageOptions.addgroup.tab_import'] = 'Importgruppe';
 $lang['AdminPackageOptions.addgroup.text_availablepackages'] = 'Tilgængelige pakker';
+$lang['AdminPackageOptions.addgroup.text_import_module_info'] = 'Vælg et modul for automatisk at importere dets konfigurerbare indstillinger som en ny gruppe.';
 $lang['AdminPackageOptions.addgroup.text_memberpackages'] = 'Medlemspakker';
+$lang['AdminPackageOptions.addgroup.text_no_modules'] = 'Der er ingen moduler med konfigurerbare indstillinger tilgængelige.';
 $lang['AdminPackageOptions.edit.boxtitle_editoption'] = 'Mulighed for opdatering af pakke';
 $lang['AdminPackageOptions.edit.categorylink_editoption'] = 'Tilføj ekstra mulighed';
 $lang['AdminPackageOptions.edit.field_addable'] = 'Kunden kan tilføje';

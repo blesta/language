@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['AdminCompose.!error.draft_changed'] = 'A correspondência sofreu alterações desde que esta visualização foi carregada. Verifique a visualização atualizada antes de enviar.';
 $lang['AdminCompose.!error.parse_error'] = 'Erro de análise do modelo: %1$s';
 $lang['AdminCompose.!tooltip.log'] = 'Se marcada, todos os e-mails enviados serão registrados no Blesta.';
 $lang['AdminCompose.index.boxtitle'] = 'Compor correio eletrônico';
@@ -23,6 +24,9 @@ $lang['AdminCompose.index.heading_client_tags'] = 'Etiquetas de clientes';
 $lang['AdminCompose.index.heading_service_tags'] = 'Etiquetas de serviço';
 $lang['AdminCompose.index.link_back'] = 'Voltar';
 $lang['AdminCompose.index.page_title'] = 'Correio eletrônico em massa > Compor';
+$lang['AdminCompose.index.text_copied'] = 'Copiado';
+$lang['AdminCompose.index.text_copy_tag'] = 'Copiar tag para a área de transferência';
+$lang['AdminCompose.index.text_tags'] = 'Tags disponíveis';
 $lang['AdminCompose.index.text.note'] = 'Se nenhuma versão de texto for definida, ela será gerada automaticamente a partir da versão HTML.';
 $lang['AdminCompose.preview.boxtitle'] = 'Preview Mailing';
 $lang['AdminCompose.preview.email_total'] = 'Total de contatos a serem enviados por e-mail: %1$s';

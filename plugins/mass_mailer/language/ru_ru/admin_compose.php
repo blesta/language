@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['AdminCompose.!error.draft_changed'] = 'Содержимое письма изменилось с момента загрузки этого предварительного просмотра. Перед отправкой ознакомьтесь с обновленным предварительным просмотром.';
 $lang['AdminCompose.!error.parse_error'] = 'Ошибка разбора шаблона: %1$s';
 $lang['AdminCompose.!tooltip.log'] = 'Если флажок установлен, все отправленные электронные письма будут регистрироваться в Blesta.';
 $lang['AdminCompose.index.boxtitle'] = 'Составить письмо';
@@ -23,6 +24,9 @@ $lang['AdminCompose.index.heading_client_tags'] = 'Метки клиента';
 $lang['AdminCompose.index.heading_service_tags'] = 'Теги услуги';
 $lang['AdminCompose.index.link_back'] = 'Назад';
 $lang['AdminCompose.index.page_title'] = 'Программа массовой рассылки > Составить';
+$lang['AdminCompose.index.text_copied'] = 'Скопировано';
+$lang['AdminCompose.index.text_copy_tag'] = 'Скопировать тег в буфер обмена';
+$lang['AdminCompose.index.text_tags'] = 'Доступные теги';
 $lang['AdminCompose.index.text.note'] = 'Если версия Text не задана, она будет сгенерирована автоматически из версии HTML.';
 $lang['AdminCompose.preview.boxtitle'] = 'Предварительная рассылка';
 $lang['AdminCompose.preview.email_total'] = 'Всего контактов, которые будут отправлены по электронной почте: %1$s';

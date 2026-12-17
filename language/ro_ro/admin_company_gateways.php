@@ -9,9 +9,15 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['AdminCompanyGateways.!error.oauth_gateway_invalid'] = 'Poarta de acces necesară pentru autorizare nu există.';
+$lang['AdminCompanyGateways.!error.oauth_not_supported'] = 'Gateway-ul nu acceptă această metodă de autentificare.';
+$lang['AdminCompanyGateways.!error.oauth_request_invalid'] = 'Cererea de autorizare nu este valabilă.';
 $lang['AdminCompanyGateways.!success.default_gateways_updated'] = 'Gateway-urile comerciale implicite au fost actualizate cu succes.';
 $lang['AdminCompanyGateways.!success.installed'] = 'Poarta a fost instalată cu succes.';
 $lang['AdminCompanyGateways.!success.manage_updated'] = 'Pasarela a fost actualizată cu succes.';
+$lang['AdminCompanyGateways.!success.oauth_cancelled'] = 'Autorizarea în curs a fost anulată.';
+$lang['AdminCompanyGateways.!success.oauth_disconnected'] = 'Gateway-ul a fost deconectat cu succes.';
+$lang['AdminCompanyGateways.!success.oauth_revocations_retried'] = 'Contul conectat anterior a fost deconectat.';
 $lang['AdminCompanyGateways.!success.uninstalled'] = 'Poarta de acces a fost dezinstalată cu succes.';
 $lang['AdminCompanyGateways.!success.upgraded'] = 'Pasarela a fost actualizată cu succes.';
 $lang['AdminCompanyGateways.!tab.available'] = 'Disponibil';
@@ -28,6 +34,8 @@ $lang['AdminCompanyGateways.available.text_merchant_none'] = 'Nu există gateway
 $lang['AdminCompanyGateways.available.text_merchantach'] = 'ACH';
 $lang['AdminCompanyGateways.available.text_merchantachform'] = 'Formular personalizat ACH';
 $lang['AdminCompanyGateways.available.text_merchantachoffsite'] = 'ACH offsite';
+$lang['AdminCompanyGateways.available.text_merchantachstatus'] = 'Starea ACH';
+$lang['AdminCompanyGateways.available.text_merchantachverification'] = 'Verificarea ACH';
 $lang['AdminCompanyGateways.available.text_merchantcc'] = 'Card de credit';
 $lang['AdminCompanyGateways.available.text_merchantccform'] = 'Formular personalizat pentru card de credit';
 $lang['AdminCompanyGateways.available.text_merchantccoffsite'] = 'Card de credit offsite';
@@ -40,6 +48,9 @@ $lang['AdminCompanyGateways.installed.btn_save'] = 'Actualizare';
 $lang['AdminCompanyGateways.installed.btn_uninstall'] = 'Dezinstalați';
 $lang['AdminCompanyGateways.installed.btn_upgrade'] = 'Actualizare';
 $lang['AdminCompanyGateways.installed.confirm_uninstall'] = 'Sunteți sigur că doriți să dezinstalați acest gateway?';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite'] = 'Această poartă de plată stochează detaliile de plată în afara site-ului, iar unul sau mai multe conturi de plată stocate pe %1$s sunt asociate cu aceasta. Reinstalarea porții de plată îi atribuie un nou ID, astfel încât aceste conturi de plată nu vor mai fi asociate cu ea, iar plățile vor eșua. Sunteți sigur că doriți să dezinstalați această poartă de plată?';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite_button'] = 'Dezinstalează oricum';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite_title'] = 'Conturile de plăți nu vor mai funcționa';
 $lang['AdminCompanyGateways.installed.heading_default_gateways'] = 'Gateway-uri comerciale implicite';
 $lang['AdminCompanyGateways.installed.heading_merchant'] = 'Comerciant';
 $lang['AdminCompanyGateways.installed.heading_nonmerchant'] = 'Non-Merchant';
@@ -52,6 +63,8 @@ $lang['AdminCompanyGateways.installed.text_merchant_none'] = 'Nu sunt instalate 
 $lang['AdminCompanyGateways.installed.text_merchantach'] = 'ACH';
 $lang['AdminCompanyGateways.installed.text_merchantachform'] = 'Formular personalizat ACH';
 $lang['AdminCompanyGateways.installed.text_merchantachoffsite'] = 'ACH offsite';
+$lang['AdminCompanyGateways.installed.text_merchantachstatus'] = 'Starea ACH';
+$lang['AdminCompanyGateways.installed.text_merchantachverification'] = 'Verificarea ACH';
 $lang['AdminCompanyGateways.installed.text_merchantcc'] = 'Card de credit';
 $lang['AdminCompanyGateways.installed.text_merchantccform'] = 'Formular personalizat pentru card de credit';
 $lang['AdminCompanyGateways.installed.text_merchantccoffsite'] = 'Card de credit offsite';

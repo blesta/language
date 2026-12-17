@@ -47,5 +47,6 @@ $lang['AdminFilter.index.form.service_statuses'] = 'Service-Status';
 $lang['AdminFilter.index.heading.client_filters'] = 'Optionen für die Kundenfilterung';
 $lang['AdminFilter.index.heading.service_filters'] = 'Optionen zur Dienstfilterung';
 $lang['AdminFilter.index.page_title'] = 'Massenversand > Filter';
+$lang['AdminFilter.index.text.package_keyboard_hint'] = 'Klicken Sie oder verwenden Sie die Pfeiltasten, um Pakete auszuwählen, die Leertaste, um mehrere auszuwählen, und die Eingabetaste oder die Pfeiltasten, um sie zwischen den Listen zu verschieben.';
 $lang['AdminFilter.text.all'] = 'Alle';
 

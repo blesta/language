@@ -13,6 +13,7 @@ $lang['AdminLogin.!error.captcha.invalid'] = 'De ingevoerde captcha was ongeldig
 $lang['AdminLogin.!error.step_up_expired'] = 'De opstapsessie is afgelopen.';
 $lang['AdminLogin.!error.unknown_user'] = 'De gebruikersnaam wordt niet herkend of het wachtwoord kan niet opnieuw worden ingesteld.';
 $lang['AdminLogin.!info.otp'] = 'Authenticatie met twee factoren is vereist voor deze gebruiker. Voer hieronder uw OTP (eenmalig wachtwoord) in.';
+$lang['AdminLogin.!info.otp_email'] = 'Er is een inlogpoging vanaf een nieuw IP-adres gedetecteerd. Voer hieronder de verificatiecode in die naar uw e-mailadres is verzonden.';
 $lang['AdminLogin.!info.reset_password'] = 'Voer hieronder je gebruikersnaam in en er wordt een tijdgevoelige link naar je gemaild zodat je een nieuw wachtwoord kunt instellen.';
 $lang['AdminLogin.!info.step_up'] = 'Om verder te kunnen gaan, moet u uw toegang opnieuw verifiëren door hieronder uw wachtwoord in te voeren.';
 $lang['AdminLogin.!info.step_up_otp'] = 'Om verder te kunnen gaan, moet u uw toegang opnieuw verifiëren door hieronder uw OTP (eenmalig wachtwoord) in te voeren.';

@@ -18,6 +18,7 @@ $lang['OrderAffiliatePayouts.!error.payout_id.exists'] = 'Невалиден и�
 $lang['OrderAffiliatePayouts.!error.requested_amount.format'] = 'Исканата сума трябва да е число.';
 $lang['OrderAffiliatePayouts.!error.requested_amount.valid'] = 'Заявената сума е извън лимитите за изплащане.';
 $lang['OrderAffiliatePayouts.!error.requested_currency.length'] = 'Заявеният код на валутата трябва да е с дължина 3 символа.';
+$lang['OrderAffiliatePayouts.!error.requested_currency.valid'] = 'Исканата валута не е налична за изплащания.';
 $lang['OrderAffiliatePayouts.!error.status.valid'] = 'Моля, изберете валиден статус на изплащане.';
 $lang['OrderAffiliatePayouts.bell.payout_requested.message'] = '%1$s поиска изплащане на %2$s';
 $lang['OrderAffiliatePayouts.bell.payout_requested.title'] = 'Заявено изплащане';

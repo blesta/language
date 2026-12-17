@@ -46,6 +46,7 @@ $lang['ClientManagers.index.heading_status'] = 'Status';
 $lang['ClientManagers.index.no_results'] = 'Anda belum mengundang pengguna mana pun untuk mengelola akun ini.';
 $lang['ClientManagers.index.option_edit'] = 'Sunting';
 $lang['ClientManagers.index.option_revoke'] = 'Mencabut';
+$lang['ClientManagers.index.page_title'] = 'Manajer';
 $lang['ClientManagers.index.text_status_accepted'] = 'Diterima';
 $lang['ClientManagers.index.text_status_pending'] = 'Tertunda';
 $lang['ClientManagers.invite.boxtitle_management_invitation'] = 'Undangan Manajemen';

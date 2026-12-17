@@ -11,8 +11,13 @@
 
 $lang['AdminSystemGeneral.!error.cache_dir'] = 'Le répertoire de cache doit être un répertoire existant accessible en écriture.';
 $lang['AdminSystemGeneral.!error.cache_dir_marker'] = 'Le changement de répertoire de cache ne peut pas être appliqué car le fichier marqueur dans config/cache.dir.php ne peut pas être écrit ou supprimé. Accordez l\'autorisation d\'écriture sur le répertoire config (et sur le fichier marqueur, s\'il existe) et réessayez.';
+$lang['AdminSystemGeneral.!error.dir_not_canonical'] = 'Les répertoires web « upload », « temp », « log », « cache » et « root » doivent être des chemins absolus et ne doivent pas contenir de segments « . » ou « .. ».';
 $lang['AdminSystemGeneral.!error.geoip_mbstring_required'] = 'L\'extension mbstring est nécessaire pour cette fonctionnalité.';
-$lang['AdminSystemGeneral.!error.upload_dir'] = 'Le répertoire de téléchargement doit exister et se trouver en dehors du répertoire web racine.';
+$lang['AdminSystemGeneral.!error.log_dir'] = 'Le répertoire des fichiers journaux doit se trouver en dehors de la racine des documents du serveur Web et du répertoire d\'installation de Blesta.';
+$lang['AdminSystemGeneral.!error.root_web_dir'] = 'Le répertoire racine du site Web doit correspondre à la racine des documents du serveur Web hébergeant cette installation.';
+$lang['AdminSystemGeneral.!error.root_web_dir_contains_dirs'] = 'Les répertoires « upload », « temp » et « log » doivent se trouver en dehors du répertoire racine du site web.';
+$lang['AdminSystemGeneral.!error.temp_dir'] = 'Le répertoire temporaire doit se trouver en dehors de la racine des documents du serveur web et du répertoire d\'installation de Blesta.';
+$lang['AdminSystemGeneral.!error.upload_dir'] = 'Le répertoire de téléchargement doit exister et se trouver en dehors de la racine des documents du serveur web et du répertoire d\'installation de Blesta.';
 $lang['AdminSystemGeneral.!notice.text_open_basedir_description'] = 'PHP open_basedir est activé. L\'accès aux fichiers est limité à : %1$s. Les répertoires situés en dehors de ces chemins ne sont pas accessibles.';
 $lang['AdminSystemGeneral.!paymenttypes.is_lang'] = 'Ne cochez cette case que si vous avez ajouté une définition de langue pour ce type de paiement dans le fichier de langues personnalisé.';
 $lang['AdminSystemGeneral.!paymenttypes.type'] = 'Lorsqu\'il est défini comme débit, les transactions utilisant ce type de paiement sont considérées comme basées sur le revenu, tandis que le crédit n\'est pas basé sur le revenu.';

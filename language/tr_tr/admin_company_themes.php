@@ -12,6 +12,7 @@
 $lang['AdminCompanyThemes.!error.import_file.missing'] = 'Lütfen içe aktarmak için bir tema yükleyin.';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_admin'] = 'İçe aktarılan tema bir yönetici arayüzü teması değildir.';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_client'] = 'İçe aktarılan tema bir istemci arayüzü teması değildir.';
+$lang['AdminCompanyThemes.!notice.theme_not_applied'] = 'Meridian istemci şablonu şu anda tema renklerini veya özel CSS\'yi uygulamamaktadır; bu nedenle burada ayarlanan renkler ve özel CSS, istemci alanında herhangi bir etki yaratmamaktadır. Bunları uygulamak için, <a href="%1$s">Görünüm ve His &gt; Şablon</a> altındaki "Tema Renklerini ve Özel CSS\'yi Uygula" seçeneğini etkinleştirin.';
 $lang['AdminCompanyThemes.!success.theme_added'] = '"%1$s" teması başarıyla eklendi.';
 $lang['AdminCompanyThemes.!success.theme_deleted'] = '"%1$s" teması başarıyla silindi.';
 $lang['AdminCompanyThemes.!success.theme_updated'] = '"%1$s" teması başarıyla güncellendi.';

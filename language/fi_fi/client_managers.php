@@ -46,6 +46,7 @@ $lang['ClientManagers.index.heading_status'] = 'Tila';
 $lang['ClientManagers.index.no_results'] = 'Et ole kutsunut yhtään käyttäjää hallinnoimaan tätä tiliä.';
 $lang['ClientManagers.index.option_edit'] = 'Muokkaa';
 $lang['ClientManagers.index.option_revoke'] = 'Peruuta';
+$lang['ClientManagers.index.page_title'] = 'Johtajat';
 $lang['ClientManagers.index.text_status_accepted'] = 'Hyväksytty';
 $lang['ClientManagers.index.text_status_pending'] = 'Käsiteltävänä';
 $lang['ClientManagers.invite.boxtitle_management_invitation'] = 'Johdon kutsu';

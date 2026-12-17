@@ -71,11 +71,14 @@ $lang['AdminCompanyGeneral.humanverification.field_captcha_enabled_forms_client_
 $lang['AdminCompanyGeneral.humanverification.field_captcha_internalcaptcha'] = '내부 캡차';
 $lang['AdminCompanyGeneral.humanverification.field_captcha_none'] = '없음';
 $lang['AdminCompanyGeneral.humanverification.field_captcha_recaptcha'] = '재캡차';
+$lang['AdminCompanyGeneral.humanverification.field_login_ip_verification'] = '새로운 IP 주소에서 로그인할 때 이메일 인증 코드 입력 필수';
 $lang['AdminCompanyGeneral.humanverification.field_recaptcha_pub_key'] = '재캡차 사이트 키';
 $lang['AdminCompanyGeneral.humanverification.field_recaptcha_shared_key'] = '재캡차 공유 키';
 $lang['AdminCompanyGeneral.humanverification.field_submit'] = '설정 업데이트';
 $lang['AdminCompanyGeneral.humanverification.heading_captcha_provider'] = '캡차 공급자';
 $lang['AdminCompanyGeneral.humanverification.heading_enabled_forms'] = '사용 가능한 양식';
+$lang['AdminCompanyGeneral.humanverification.heading_login_verification'] = '로그인 확인';
+$lang['AdminCompanyGeneral.humanverification.note_login_ip_verification'] = '2단계 인증을 설정하지 않은 직원, 고객 및 연락처에게 적용됩니다. 계정 보안 이메일을 통해 코드가 전송되며, 로그인을 완료하려면 이 코드를 입력해야 합니다.';
 $lang['AdminCompanyGeneral.international.boxtitle_international'] = '국제화';
 $lang['AdminCompanyGeneral.international.confirm_install'] = '언어 %1$s를 설치하시겠습니까?';
 $lang['AdminCompanyGeneral.international.confirm_uninstall'] = '언어 %1$s를 제거하시겠습니까? 이 언어가 제거되고 이 언어로 된 모든 이메일 템플릿이 영구적으로 삭제됩니다.';

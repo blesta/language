@@ -10,7 +10,9 @@
  */
 
 $lang['Ispconfig.!error.account_limit_valid'] = 'Account Limit (Лимит на сметките) трябва да остане празен (за неограничени сметки) или да се зададе някаква целочислена стойност.';
+$lang['Ispconfig.!error.api.client_not_found'] = 'Не беше намерен клиентът на ISPConfig „%1$s “.';
 $lang['Ispconfig.!error.api.internal'] = 'Възникнала е вътрешна грешка или сървърът не е отговорил на заявката.';
+$lang['Ispconfig.!error.api.shared_client'] = 'Клиентът на ISPConfig „%1$s “ се използва от друга услуга, така че промяната на шаблона за ограниченията му би засегнала и двете. Вместо това променете ограниченията в ISPConfig или променете пакета, без да използвате модула.';
 $lang['Ispconfig.!error.host_name_valid'] = 'Името на хоста изглежда невалидно.';
 $lang['Ispconfig.!error.ispconfig_domain.format'] = 'Моля, въведете валидно име на домейн, напр. domain.com.';
 $lang['Ispconfig.!error.ispconfig_domain.test'] = 'Името на домейна не може да започва с \'test\'.';

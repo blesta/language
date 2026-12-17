@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['Alipay.!error.failed.response'] = 'Δεν ήταν δυνατή η επαλήθευση της συναλλαγής.';
 $lang['Alipay.!error.merchant_email.valid'] = 'Πρέπει να εισαγάγετε μια έγκυρη διεύθυνση ηλεκτρονικού ταχυδρομείου.';
 $lang['Alipay.!error.merchant_uid.valid'] = 'Πρέπει να εισαγάγετε ένα έγκυρο UID/PID εμπόρου.';
 $lang['Alipay.!error.signature_key.valid'] = 'Πρέπει να εισαγάγετε ένα έγκυρο κλειδί υπογραφής.';

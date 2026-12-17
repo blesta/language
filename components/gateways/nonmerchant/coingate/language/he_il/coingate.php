@@ -12,10 +12,17 @@
 $lang['Coingate.!error.api_key.empty'] = 'מפתח ה-API לא יכול להיות ריק';
 $lang['Coingate.!error.api_secret.empty'] = 'ה-API Secret לא יכול להיות ריק';
 $lang['Coingate.!error.app_id.empty'] = 'מזהה האפליקציה לא יכול להיות ריק.';
+$lang['Coingate.!error.client.invalid'] = 'ההזמנה של CoinGate אינה מתייחסת ללקוח תקף.';
 $lang['Coingate.!error.failed.response'] = 'לא ניתן היה לבצע את העסקה.';
+$lang['Coingate.!error.invoices.invalid'] = 'לא ניתן היה לאמת את החשבוניות שהוזכרו בהזמנה של CoinGate, ולכן התשלום לא הועבר.';
+$lang['Coingate.!error.order.malformed'] = 'ההזמנה של CoinGate שהוצגה לצורך אימות אינה שלמה.';
+$lang['Coingate.!error.order.missing'] = 'בהודעה לא צוין כי מדובר בהזמנה של CoinGate.';
+$lang['Coingate.!error.order.not_found'] = 'CoinGate מדווחת כי אין הזמנה עם המזהה שצוין בהודעה.';
+$lang['Coingate.!error.order.unavailable'] = 'לא ניתן היה לאחזר את ההזמנה מ-CoinGate לצורך אימות. יש לנסות שוב לשלוח את ההודעה.';
 $lang['Coingate.!error.payment.canceled'] = 'העסקה בוטלה ולא ניתן היה לבצע אותה.';
 $lang['Coingate.!error.payment.expired'] = 'העסקה פקעה ולא ניתן היה לבצע אותה.';
 $lang['Coingate.!error.payment.invalid'] = 'העסקה אינה חוקית ולא ניתן היה לבצע אותה.';
+$lang['Coingate.!error.token.invalid'] = 'אסימון הקריאה החוזרת אינו תקף להזמנה ב-CoinGate.';
 $lang['Coingate.api_key'] = 'מפתח API';
 $lang['Coingate.api_secret'] = 'מפתח API סודי';
 $lang['Coingate.app_id'] = 'מזהה האפליקציה';

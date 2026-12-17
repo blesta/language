@@ -11,8 +11,13 @@
 
 $lang['AdminSystemGeneral.!error.cache_dir'] = 'ספריית המטמון חייבת להיות ספרייה קיימת שניתן לכתוב אליה.';
 $lang['AdminSystemGeneral.!error.cache_dir_marker'] = 'לא ניתן לבצע את שינוי ספריית המטמון מכיוון שלא ניתן לכתוב או למחוק את קובץ הסימון ב-config/cache.dir.php. הענק הרשאת כתיבה לספריית config (ולקובץ הסימון, אם קיים) ונסה שוב.';
+$lang['AdminSystemGeneral.!error.dir_not_canonical'] = 'ספריות האינטרנט upload, temp, log, cache ו-root חייבות להיות נתיבים מוחלטים, ואסור שיכילו קטעים מסוג "." או "..".';
 $lang['AdminSystemGeneral.!error.geoip_mbstring_required'] = 'הרחבת mbstring נדרשת לצורך תכונה זו.';
-$lang['AdminSystemGeneral.!error.upload_dir'] = 'ספריית ההעלאה חייבת להתקיים ולהיות מחוץ לספריית השורש של האתר.';
+$lang['AdminSystemGeneral.!error.log_dir'] = 'ספריית היומנים חייבת להיות מחוץ לשורש המסמכים של שרת האינטרנט ומחוץ לספריית ההתקנה של Blesta.';
+$lang['AdminSystemGeneral.!error.root_web_dir'] = 'ספריית השורש של האתר חייבת להיות ספריית השורש של שרת האינטרנט המכילה את ההתקנה הזו.';
+$lang['AdminSystemGeneral.!error.root_web_dir_contains_dirs'] = 'ספריות ה-upload, ה-temp וה-log חייבות להיות מחוץ לספריית השורש של האתר.';
+$lang['AdminSystemGeneral.!error.temp_dir'] = 'ספריית ה-temp חייבת להיות מחוץ לשורש המסמכים של שרת האינטרנט ומחוץ לספריית ההתקנה של Blesta.';
+$lang['AdminSystemGeneral.!error.upload_dir'] = 'ספריית ההעלאה חייבת להתקיים ולהיות מחוץ לשורש המסמכים של שרת האינטרנט ומחוץ לספריית ההתקנה של Blesta.';
 $lang['AdminSystemGeneral.!notice.text_open_basedir_description'] = 'המאפיין open_basedir ב-PHP מופעל. הגישה לקבצים מוגבלת ל: %1$s. לא ניתן לגשת לתיקיות שמחוץ לנתיבים אלה.';
 $lang['AdminSystemGeneral.!paymenttypes.is_lang'] = 'סמן תיבה זו רק אם הוספת הגדרת שפה עבור סוג תשלום זה בקובץ השפה המותאם אישית.';
 $lang['AdminSystemGeneral.!paymenttypes.type'] = 'כאשר מוגדר כחיוב, עסקאות המשתמשות בסוג תשלום זה נחשבות כעסקאות מבוססות הכנסה, בעוד שעסקאות המוגדרות כזיכוי אינן מבוססות הכנסה.';

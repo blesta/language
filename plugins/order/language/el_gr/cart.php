@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['Cart.!error.cart_stale'] = 'Το καλάθι σας έχει αλλάξει από τη στιγμή που φορτώθηκε αυτή η σελίδα. Παρακαλούμε ελέγξτε το και δοκιμάστε ξανά.';
 $lang['Cart.!error.coupon_applied'] = 'Το κουπόνι δεν μπόρεσε να εφαρμοστεί.';
 $lang['Cart.!success.all_items_removed'] = 'Όλα τα προϊόντα έχουν αφαιρεθεί από το καλάθι σας.';
 $lang['Cart.!success.coupon_applied'] = 'Το κουπόνι εφαρμόστηκε με επιτυχία.';

@@ -10,6 +10,7 @@
  */
 
 $lang['SystemUpgrade.!error.backup_db_failed'] = 'Datenbanksicherung fehlgeschlagen. Das Upgrade kann ohne eine zuverlässige Sicherung nicht durchgeführt werden.';
+$lang['SystemUpgrade.!error.backup_dir_unsafe'] = 'Das Sicherungsverzeichnis „ %1$s “ kann nicht sicher verwendet werden: Es muss dem Webserver-Benutzer gehören, damit es als privat gekennzeichnet werden kann (Modus 0700).';
 $lang['SystemUpgrade.!error.backup_files_failed'] = 'Dateisicherung fehlgeschlagen. Das Upgrade kann ohne eine zuverlässige Sicherung nicht durchgeführt werden.';
 $lang['SystemUpgrade.!error.download_failed'] = 'Der Download der Freigabedatei ist fehlgeschlagen.';
 $lang['SystemUpgrade.!error.environment_fail'] = 'Eine oder mehrere Umgebungsprüfungen sind fehlgeschlagen. Bitte beheben Sie die Probleme, bevor Sie das Upgrade durchführen.';
@@ -24,6 +25,7 @@ $lang['SystemUpgrade.!error.signature_missing'] = 'Die Freigabe enthält keine k
 $lang['SystemUpgrade.!error.upgrade_locked'] = 'Ein Upgrade ist bereits im Gange (gestartet von der Mitarbeiter-ID %1$s unter %2$s).';
 $lang['SystemUpgrade.!error.upgrader_crashed'] = 'Der Upgrade-Prozess scheint unerwartet abgebrochen worden zu sein. Prüfen Sie die nachstehenden Sicherungspfade für die Wiederherstellung.';
 $lang['SystemUpgrade.!error.upgrader_failed'] = 'Der Upgrade-Prozess konnte nicht vorbereitet oder gestartet werden.';
+$lang['SystemUpgrade.!error.workdir_failed'] = 'Das Erstellen eines privaten Arbeitsverzeichnisses für das Upgrade ist fehlgeschlagen. Stellen Sie sicher, dass die Einstellung für das temporäre Verzeichnis auf einen beschreibbaren Speicherort verweist und dass kein anderes Upgrade gleichzeitig gestartet wurde.';
 $lang['SystemUpgrade.environment.config_fail'] = 'Konfiguration: blesta.php ist nicht beschreibbar.';
 $lang['SystemUpgrade.environment.config_pass'] = 'Konfiguration: blesta.php ist beschreibbar.';
 $lang['SystemUpgrade.environment.disk_pass'] = 'Speicherplatz: %1$s verfügbar.';
@@ -32,10 +34,12 @@ $lang['SystemUpgrade.environment.exec_fail'] = 'Shell-Zugriff: Die Funktion exec
 $lang['SystemUpgrade.environment.exec_pass'] = 'Shell-Zugriff: Die Funktion exec() ist verfügbar.';
 $lang['SystemUpgrade.environment.mysqldump_fail'] = 'Datenbank-Backup: Der Befehl mysqldump ist nicht verfügbar. Bitte installieren Sie mysql-client tools.';
 $lang['SystemUpgrade.environment.mysqldump_pass'] = 'Datenbank-Backup: Der Befehl mysqldump ist verfügbar.';
-$lang['SystemUpgrade.environment.os_fail'] = 'Die Selbstaktualisierung wird nur in Linux-Umgebungen unterstützt.';
-$lang['SystemUpgrade.environment.os_pass'] = 'Das Betriebssystem: Linux erkannt.';
+$lang['SystemUpgrade.environment.os_fail'] = 'Das automatische Upgrade wird nur unter Linux und macOS unterstützt.';
+$lang['SystemUpgrade.environment.os_pass'] = 'Betriebssystem: Unterstützte Umgebung erkannt.';
 $lang['SystemUpgrade.environment.ownership_fail'] = 'Dateibesitz: %1$s Schlüsselverzeichnisse sind nicht im Besitz des Webserver-Benutzers.';
 $lang['SystemUpgrade.environment.ownership_pass'] = 'Dateibesitz: Alle wichtigen Verzeichnisse sind Eigentum des Webserver-Benutzers.';
+$lang['SystemUpgrade.environment.posix_fail'] = 'Überprüfung der Dateibesitzrechte: Die PHP-POSIX-Erweiterung ist nicht verfügbar. Sie wird benötigt, um die Besitzrechte der Upgrade-Dateien zu überprüfen.';
+$lang['SystemUpgrade.environment.posix_pass'] = 'Prüfung der Dateibesitzrechte: Die PHP-POSIX-Erweiterung ist verfügbar.';
 $lang['SystemUpgrade.environment.rsync_fail'] = 'Dateisynchronisation: Der Befehl rsync ist nicht verfügbar. Bitte installieren Sie rsync.';
 $lang['SystemUpgrade.environment.rsync_pass'] = 'Dateisynchronisation: Der Befehl rsync ist verfügbar.';
 $lang['SystemUpgrade.environment.setsid_pass'] = 'Prozessabtrennung: Der Befehl setsid ist verfügbar.';

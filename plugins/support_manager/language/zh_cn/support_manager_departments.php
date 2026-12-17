@@ -11,6 +11,7 @@
 
 $lang['SupportManagerDepartments.!error.attachment_types.length'] = '附件类型列表长度不得超过 255 个字符。';
 $lang['SupportManagerDepartments.!error.auto_delete.format'] = '关闭票单后是否自动删除字段数据必须设置为 0 或 1。';
+$lang['SupportManagerDepartments.!error.box_name.exists'] = '邮箱文件夹“%1$s ”不存在。';
 $lang['SupportManagerDepartments.!error.client_add.format'] = '是否允许客户端添加必须设为 0 或 1。';
 $lang['SupportManagerDepartments.!error.clients_only.format'] = '是否允许客户打开或回复票单必须设置为 0 或 1。';
 $lang['SupportManagerDepartments.!error.close_ticket_interval.format'] = '请选择有效的关闭票区间。';

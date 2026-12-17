@@ -47,6 +47,7 @@ $lang['Services.!error.prorate.format'] = '비례 배분 여부는 \'true\' 또�
 $lang['Services.!error.qty.available'] = '수량 제한에 도달했습니다. 가능하면 더 적은 수량을 선택해 주세요.';
 $lang['Services.!error.qty.format'] = '수량은 숫자여야 합니다.';
 $lang['Services.!error.qty.length'] = '수량 길이는 10자를 초과할 수 없습니다.';
+$lang['Services.!error.qty.min'] = '수량은 1개 이상이어야 합니다.';
 $lang['Services.!error.service_id.exists'] = '잘못된 서비스 ID입니다.';
 $lang['Services.!error.service_id.has_children'] = '이 서비스는 하위 서비스가 있기 때문에 삭제할 수 없습니다. 이러한 서비스를 취소하거나 삭제한 후 다시 시도하세요.';
 $lang['Services.!error.status.format'] = '유효하지 않은 상태입니다.';

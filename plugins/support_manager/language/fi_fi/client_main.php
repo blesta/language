@@ -10,6 +10,7 @@
  */
 
 $lang['ClientMain.index.any'] = 'Mikä tahansa';
+$lang['ClientMain.index.boxtitle_recent_tickets'] = 'Viimeaikaiset tukipyynnöt';
 $lang['ClientMain.index.boxtitle_tickets'] = 'Liput';
 $lang['ClientMain.index.category_closed'] = 'Suljettu';
 $lang['ClientMain.index.category_open'] = 'Avaa';
@@ -32,5 +33,6 @@ $lang['ClientMain.index.minutes'] = '%1$s pöytäkirja';
 $lang['ClientMain.index.no_results'] = 'Tällä hetkellä tässä tilassa olevia lippuja ei ole.';
 $lang['ClientMain.index.option_close'] = 'Sulje';
 $lang['ClientMain.index.option_reply'] = 'Vastaus';
+$lang['ClientMain.index.option_view'] = 'Näytä';
 $lang['ClientMain.index.page_title'] = 'Tuki &gt; Tukipyynnöt';
 

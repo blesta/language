@@ -15,5 +15,6 @@ $lang['GatewayManager.!error.currencies.not_default'] = 'Gateway ini digunakan s
 $lang['GatewayManager.!error.currencies[].exists'] = 'Setidaknya satu mata uang tidak diterima oleh gateway ini.';
 $lang['GatewayManager.!error.currencies[].in_use'] = 'Setidaknya satu mata uang saat ini digunakan oleh gateway lain.';
 $lang['GatewayManager.!error.name.valid'] = 'Nama tidak valid.';
+$lang['GatewayManager.!error.upgrade.exception'] = 'Gateway %1$s tidak dapat ditingkatkan untuk perusahaan #%2$s: %3$s';
 $lang['GatewayManager.!error.version.valid'] = 'Versi tidak valid.';
 

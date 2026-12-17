@@ -15,5 +15,6 @@ $lang['GatewayManager.!error.currencies.not_default'] = 'Bu ağ geçidi bir veya
 $lang['GatewayManager.!error.currencies[].exists'] = 'En az bir para birimi bu ağ geçidi tarafından kabul edilmemektedir.';
 $lang['GatewayManager.!error.currencies[].in_use'] = 'En az bir para birimi şu anda başka bir ağ geçidi tarafından kullanılıyor.';
 $lang['GatewayManager.!error.name.valid'] = 'İsim geçersiz.';
+$lang['GatewayManager.!error.upgrade.exception'] = '%1$s ağ geçidi, #%2$s numaralı şirket için güncellenemedi: %3$s';
 $lang['GatewayManager.!error.version.valid'] = 'Sürüm geçersiz.';
 

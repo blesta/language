@@ -21,5 +21,6 @@ $lang['ModuleManager.!error.module_rows[].valid'] = 'Una o più righe specificat
 $lang['ModuleManager.!error.name.empty'] = 'È necessario specificare un nome per il gruppo.';
 $lang['ModuleManager.!error.name.valid'] = 'Il nome non è valido.';
 $lang['ModuleManager.!error.type_id.valid'] = 'L\'ID del tipo non è valido.';
+$lang['ModuleManager.!error.upgrade.exception'] = 'Non è stato possibile aggiornare il modulo “ %1$s ” per l’azienda n.%2$s: %3$s';
 $lang['ModuleManager.!error.version.valid'] = 'La versione non è valida.';
 

@@ -71,11 +71,14 @@ $lang['AdminCompanyGeneral.humanverification.field_captcha_enabled_forms_client_
 $lang['AdminCompanyGeneral.humanverification.field_captcha_internalcaptcha'] = 'Intern Captcha';
 $lang['AdminCompanyGeneral.humanverification.field_captcha_none'] = 'Ingen';
 $lang['AdminCompanyGeneral.humanverification.field_captcha_recaptcha'] = 'reCaptcha';
+$lang['AdminCompanyGeneral.humanverification.field_login_ip_verification'] = 'Kräv en verifieringskod via e-post vid inloggningar från nya IP-adresser';
 $lang['AdminCompanyGeneral.humanverification.field_recaptcha_pub_key'] = 'reCaptcha nyckel för webbplats';
 $lang['AdminCompanyGeneral.humanverification.field_recaptcha_shared_key'] = 'reCaptcha delad nyckel';
 $lang['AdminCompanyGeneral.humanverification.field_submit'] = 'Uppdatera inställningar';
 $lang['AdminCompanyGeneral.humanverification.heading_captcha_provider'] = 'Leverantör av Captcha';
 $lang['AdminCompanyGeneral.humanverification.heading_enabled_forms'] = 'Aktiverade formulär';
+$lang['AdminCompanyGeneral.humanverification.heading_login_verification'] = 'Inloggningsverifiering';
+$lang['AdminCompanyGeneral.humanverification.note_login_ip_verification'] = 'Gäller personal, kunder och kontakter som inte har tvåfaktorsautentisering. En kod skickas i e-postmeddelandet om kontosäkerhet och måste anges för att inloggningen ska kunna slutföras.';
 $lang['AdminCompanyGeneral.international.boxtitle_international'] = 'Internationalisering';
 $lang['AdminCompanyGeneral.international.confirm_install'] = 'Är du säker på att du vill installera språket %1$s?';
 $lang['AdminCompanyGeneral.international.confirm_uninstall'] = 'Är du säker på att du vill avinstallera språket %1$s? Detta språk kommer att avinstalleras och alla e-postmallar på detta språk kommer att raderas permanent.';

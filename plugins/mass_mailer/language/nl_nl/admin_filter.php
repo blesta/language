@@ -47,5 +47,6 @@ $lang['AdminFilter.index.form.service_statuses'] = 'Servicestatussen';
 $lang['AdminFilter.index.heading.client_filters'] = 'Filteropties voor klanten';
 $lang['AdminFilter.index.heading.service_filters'] = 'Opties voor filteren van services';
 $lang['AdminFilter.index.page_title'] = 'Massamailer > Filter';
+$lang['AdminFilter.index.text.package_keyboard_hint'] = 'Klik of gebruik de pijltjestoetsen om pakketten te kiezen, druk op de spatiebalk om er meer dan één te selecteren en druk op Enter of gebruik de pijltjestoetsen om ze tussen lijsten te verplaatsen.';
 $lang['AdminFilter.text.all'] = 'Alle';
 

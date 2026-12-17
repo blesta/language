@@ -87,6 +87,7 @@ $lang['Invoices.!line_item.service_setup_fee_description'] = '%1$s - %2$s:n asen
 $lang['Invoices.!note_private.line_item'] = '- %1$s @ %2$s: %3$s';
 $lang['Invoices.!note_private.removed_lines'] = 'Poistetut rivit:';
 $lang['Invoices.!note_private.service_cancel_date'] = 'Reitti nro%1$s on peruutettu %2$s.';
+$lang['Invoices.!note_private.service_cancel_renewal'] = 'Palvelun nro%1$s uusinta on peruutettu, koska palvelu aiotaan lopettaa %2$s.';
 $lang['Invoices.cache_methods.json'] = 'JSON';
 $lang['Invoices.cache_methods.json_pdf'] = 'JSON + PDF';
 $lang['Invoices.cache_methods.none'] = 'Ei mitään';

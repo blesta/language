@@ -47,6 +47,7 @@ $lang['Services.!error.prorate.format'] = 'יש להגדיר את האפשרות
 $lang['Services.!error.qty.available'] = 'הגענו למגבלת הכמות. במידת האפשר, אנא בחר בכמות קטנה יותר.';
 $lang['Services.!error.qty.format'] = 'הכמות חייבת להיות מספר.';
 $lang['Services.!error.qty.length'] = 'אורך הכמות לא יעלה על 10 תווים.';
+$lang['Services.!error.qty.min'] = 'הכמות חייבת להיות לפחות 1.';
 $lang['Services.!error.service_id.exists'] = 'מזהה שירות לא חוקי.';
 $lang['Services.!error.service_id.has_children'] = 'לא ניתן למחוק שירות זה מכיוון שיש לו שירותים משניים. אנא בטל או מחק את השירותים הללו ונסה שוב.';
 $lang['Services.!error.status.format'] = 'סטטוס לא חוקי.';

@@ -16,6 +16,7 @@ $lang['Affiliates.index.boxtitle_affiliates'] = 'Преглед на афили�
 $lang['Affiliates.index.commission_type'] = 'Ниво на изплащане';
 $lang['Affiliates.index.conversion_fraction'] = '%1$s/%2$s средно';
 $lang['Affiliates.index.conversion_rate'] = 'Коефициент на преобразуване';
+$lang['Affiliates.index.copy_referral_link'] = 'Копирай в клипборда';
 $lang['Affiliates.index.field.commission_fixed'] = '%1$s еднократно за всяко завършено препращане';
 $lang['Affiliates.index.field.commission_percentage'] = '%1$s на всяко зряло препращане';
 $lang['Affiliates.index.inactive'] = 'Този филиал е отбелязан като неактивен.';

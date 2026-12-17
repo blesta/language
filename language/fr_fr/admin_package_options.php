@@ -10,6 +10,8 @@
  */
 
 $lang['AdminPackageOptions.!error.import_file.missing'] = 'Veuillez télécharger une option de paquet à importer.';
+$lang['AdminPackageOptions.!error.import_module.missing'] = 'Veuillez sélectionner un module à partir duquel effectuer l\'importation.';
+$lang['AdminPackageOptions.!error.import_module.not_found'] = 'Le module sélectionné ne contient aucune option pouvant être importée.';
 $lang['AdminPackageOptions.!error.option_delete_in_use'] = 'L\'option package ne peut pas être supprimée car une ou plusieurs de ses valeurs sont utilisées par un service.';
 $lang['AdminPackageOptions.!error.value_image.type'] = 'L\'image de la valeur de l\'option doit être un fichier JPEG, PNG, GIF ou WebP.';
 $lang['AdminPackageOptions.!error.value_image.upload'] = 'L\'image de la valeur de l\'option n\'a pas pu être téléchargée.';
@@ -86,15 +88,21 @@ $lang['AdminPackageOptions.addgroup.field_addgroupsubmit'] = 'Créer un groupe';
 $lang['AdminPackageOptions.addgroup.field_description'] = 'Description';
 $lang['AdminPackageOptions.addgroup.field_import_file'] = 'Fichier d\'importation';
 $lang['AdminPackageOptions.addgroup.field_importgroupsubmit'] = 'Groupe d\'importation';
+$lang['AdminPackageOptions.addgroup.field_importmodulesubmit'] = 'Importer depuis le module';
+$lang['AdminPackageOptions.addgroup.field_module'] = 'Module';
 $lang['AdminPackageOptions.addgroup.field_name'] = 'Nom';
 $lang['AdminPackageOptions.addgroup.heading_basic'] = 'De base';
 $lang['AdminPackageOptions.addgroup.heading_import'] = 'Groupe d\'importation';
+$lang['AdminPackageOptions.addgroup.heading_import_file'] = 'Importer depuis un fichier';
+$lang['AdminPackageOptions.addgroup.heading_import_module'] = 'Importer depuis le module';
 $lang['AdminPackageOptions.addgroup.heading_packages'] = 'Adhésion forfaitaire';
 $lang['AdminPackageOptions.addgroup.page_title'] = 'Nouveau groupe d\'options';
 $lang['AdminPackageOptions.addgroup.tab_add'] = 'Ajouter un groupe';
 $lang['AdminPackageOptions.addgroup.tab_import'] = 'Groupe d\'importation';
 $lang['AdminPackageOptions.addgroup.text_availablepackages'] = 'Packages disponibles';
+$lang['AdminPackageOptions.addgroup.text_import_module_info'] = 'Sélectionnez un module pour importer automatiquement ses options configurables en tant que nouveau groupe.';
 $lang['AdminPackageOptions.addgroup.text_memberpackages'] = 'Forfaits pour les membres';
+$lang['AdminPackageOptions.addgroup.text_no_modules'] = 'Aucun module comportant des options configurables n\'est disponible.';
 $lang['AdminPackageOptions.edit.boxtitle_editoption'] = 'Option de mise à jour du paquet';
 $lang['AdminPackageOptions.edit.categorylink_editoption'] = 'Ajouter une option supplémentaire';
 $lang['AdminPackageOptions.edit.field_addable'] = 'Le client peut ajouter';

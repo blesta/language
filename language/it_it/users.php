@@ -19,7 +19,9 @@ $lang['Users.!error.new_password.format_any_no_space'] = 'La password deve esser
 $lang['Users.!error.new_password.format_custom'] = 'La password non soddisfa i requisiti: %2$s';
 $lang['Users.!error.new_password.format_num'] = 'La password deve essere composta da almeno %1$s caratteri e contenere solo numeri.';
 $lang['Users.!error.new_password.matches'] = 'Le password non corrispondono.';
+$lang['Users.!error.otp.attempts'] = 'Sono stati rilevati troppi tentativi falliti di inserimento della password monouso.';
 $lang['Users.!error.otp.auth'] = 'La password unica inserita non è valida. La lunghezza massima è di 16 caratteri';
+$lang['Users.!error.otp.resend'] = 'Al momento non è possibile inviare un nuovo codice di verifica. Attendi un minuto prima di riprovare.';
 $lang['Users.!error.password_requirement.digit'] = 'cifra';
 $lang['Users.!error.password_requirement.length_between'] = 'tra %1$s e %2$s caratteri';
 $lang['Users.!error.password_requirement.length_exact'] = 'esattamente %1$s caratteri';
@@ -38,4 +40,6 @@ $lang['Users.!error.username.auth'] = 'Non è stata trovata alcuna corrispondenz
 $lang['Users.!error.username.company'] = 'Non si è autorizzati ad accedere a questa posizione.';
 $lang['Users.!error.username.empty'] = 'Inserire un nome utente.';
 $lang['Users.!error.username.unique'] = 'Quel nome utente è già stato preso.';
+$lang['Users.account_security.device'] = '%1$s su %2$s';
+$lang['Users.account_security.unknown'] = 'Sconosciuto';
 

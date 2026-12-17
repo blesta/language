@@ -11,6 +11,7 @@
 
 $lang['SupportManagerDepartments.!error.attachment_types.length'] = 'Délka seznamu typů příloh nesmí překročit 255 znaků.';
 $lang['SupportManagerDepartments.!error.auto_delete.format'] = 'Zda se mají data pole po uzavření tipu automaticky mazat, musí být nastaveno na 0 nebo 1.';
+$lang['SupportManagerDepartments.!error.box_name.exists'] = 'Složka poštovní schránky „%1$s “ neexistuje.';
 $lang['SupportManagerDepartments.!error.client_add.format'] = 'Zda má být klientovi povoleno přidávat, musí být nastaveno na 0 nebo 1.';
 $lang['SupportManagerDepartments.!error.clients_only.format'] = 'Zda má být klientům povoleno otevírat tipy nebo na ně odpovídat, musí být nastaveno na 0 nebo 1.';
 $lang['SupportManagerDepartments.!error.close_ticket_interval.format'] = 'Vyberte platný interval uzavření tipu.';

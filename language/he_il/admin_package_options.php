@@ -10,6 +10,8 @@
  */
 
 $lang['AdminPackageOptions.!error.import_file.missing'] = 'אנא העלה אפשרות חבילה לייבוא.';
+$lang['AdminPackageOptions.!error.import_module.missing'] = 'אנא בחר מודול שממנו ברצונך לייבא.';
+$lang['AdminPackageOptions.!error.import_module.not_found'] = 'המודול שנבחר אינו מכיל אפשרויות שניתן לייבא.';
 $lang['AdminPackageOptions.!error.option_delete_in_use'] = 'לא ניתן למחוק את אפשרות החבילה מכיוון שאחד או יותר מערכיה נמצאים בשימוש על ידי שירות.';
 $lang['AdminPackageOptions.!error.value_image.type'] = 'תמונת ערך האופציה חייבת להיות קובץ בפורמט JPEG, PNG, GIF או WebP.';
 $lang['AdminPackageOptions.!error.value_image.upload'] = 'לא ניתן היה להעלות את תמונת ערך האופציה.';
@@ -86,15 +88,21 @@ $lang['AdminPackageOptions.addgroup.field_addgroupsubmit'] = 'צור קבוצה'
 $lang['AdminPackageOptions.addgroup.field_description'] = 'תיאור';
 $lang['AdminPackageOptions.addgroup.field_import_file'] = 'ייבוא קובץ';
 $lang['AdminPackageOptions.addgroup.field_importgroupsubmit'] = 'קבוצת ייבוא';
+$lang['AdminPackageOptions.addgroup.field_importmodulesubmit'] = 'ייבוא מהמודול';
+$lang['AdminPackageOptions.addgroup.field_module'] = 'מודול';
 $lang['AdminPackageOptions.addgroup.field_name'] = 'שם';
 $lang['AdminPackageOptions.addgroup.heading_basic'] = 'בסיסי';
 $lang['AdminPackageOptions.addgroup.heading_import'] = 'קבוצת ייבוא';
+$lang['AdminPackageOptions.addgroup.heading_import_file'] = 'ייבוא מקובץ';
+$lang['AdminPackageOptions.addgroup.heading_import_module'] = 'ייבוא מהמודול';
 $lang['AdminPackageOptions.addgroup.heading_packages'] = 'חבילת מנוי';
 $lang['AdminPackageOptions.addgroup.page_title'] = 'קבוצת אפשרויות חבילה חדשה';
 $lang['AdminPackageOptions.addgroup.tab_add'] = 'הוסף קבוצה';
 $lang['AdminPackageOptions.addgroup.tab_import'] = 'קבוצת ייבוא';
 $lang['AdminPackageOptions.addgroup.text_availablepackages'] = 'חבילות זמינות';
+$lang['AdminPackageOptions.addgroup.text_import_module_info'] = 'בחר מודול כדי לייבא באופן אוטומטי את האפשרויות הניתנות להגדרה שלו כקבוצה חדשה.';
 $lang['AdminPackageOptions.addgroup.text_memberpackages'] = 'חבילות לחברים';
+$lang['AdminPackageOptions.addgroup.text_no_modules'] = 'אין מודולים עם אפשרויות הניתנות להגדרה.';
 $lang['AdminPackageOptions.edit.boxtitle_editoption'] = 'אפשרות עדכון חבילה';
 $lang['AdminPackageOptions.edit.categorylink_editoption'] = 'הוסף אפשרות נוספת';
 $lang['AdminPackageOptions.edit.field_addable'] = 'הלקוח יכול להוסיף';

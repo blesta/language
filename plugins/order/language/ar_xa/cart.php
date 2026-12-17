@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['Cart.!error.cart_stale'] = 'لقد طرأت تغييرات على سلة التسوق الخاصة بك منذ تحميل هذه الصفحة. يرجى مراجعتها ومحاولة الإدخال مرة أخرى.';
 $lang['Cart.!error.coupon_applied'] = 'لا يمكن تطبيق القسيمة.';
 $lang['Cart.!success.all_items_removed'] = 'تمت إزالة جميع العناصر من عربة التسوق الخاصة بك.';
 $lang['Cart.!success.coupon_applied'] = 'تم تطبيق القسيمة بنجاح.';

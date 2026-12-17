@@ -10,4 +10,5 @@
  */
 
 $lang['OrderFormController.!notice.items_removed'] = 'تمت إزالة بعض العناصر من عربة التسوق الخاصة بك بسبب قيود الطرود';
+$lang['OrderFormController.domain_group.name'] = 'النطاقات';
 

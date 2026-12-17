@@ -46,6 +46,7 @@ $lang['ClientManagers.index.heading_status'] = 'Статус';
 $lang['ClientManagers.index.no_results'] = 'Ви не запросили жодного користувача до керування цим акаунтом.';
 $lang['ClientManagers.index.option_edit'] = 'Редагувати';
 $lang['ClientManagers.index.option_revoke'] = 'Відкликати';
+$lang['ClientManagers.index.page_title'] = 'Керівники';
 $lang['ClientManagers.index.text_status_accepted'] = 'Прийнято';
 $lang['ClientManagers.index.text_status_pending'] = 'На розгляді';
 $lang['ClientManagers.invite.boxtitle_management_invitation'] = 'Запрошення керівництва';

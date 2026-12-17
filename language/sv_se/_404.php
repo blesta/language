@@ -11,5 +11,7 @@
 
 $lang['404.heading_error'] = '404';
 $lang['404.text_error'] = 'Tyvärr, den sida du försöker komma åt finns inte eller kan ha flyttats.';
+$lang['404.text_go_back'] = 'Gå tillbaka';
 $lang['404.text_go_to_home'] = 'Gå till startsidan';
+$lang['404.title_error'] = 'Sidan hittades inte';
 

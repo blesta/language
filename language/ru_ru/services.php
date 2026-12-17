@@ -47,6 +47,7 @@ $lang['Services.!error.prorate.format'] = 'Для параметра "Пропо
 $lang['Services.!error.qty.available'] = 'Достигнут лимит количества. Если возможно, пожалуйста, выберите меньшее количество.';
 $lang['Services.!error.qty.format'] = 'Количество должно быть числом.';
 $lang['Services.!error.qty.length'] = 'Длина количества не должна превышать 10 символов.';
+$lang['Services.!error.qty.min'] = 'Количество должно быть не менее 1.';
 $lang['Services.!error.service_id.exists'] = 'Неверный идентификатор службы.';
 $lang['Services.!error.service_id.has_children'] = 'Эта услуга не может быть удалена, поскольку в ней есть детские услуги. Пожалуйста, отмените или удалите эти услуги и повторите попытку.';
 $lang['Services.!error.status.format'] = 'Неверный статус.';

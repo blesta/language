@@ -11,6 +11,7 @@
 
 $lang['AdminSettings.!success.settings_updated'] = 'Партнерские настройки были обновлены.';
 $lang['AdminSettings.settings.boxtitle_settings'] = 'Общие настройки';
+$lang['AdminSettings.settings.field_allow_currency_selection'] = 'Разрешить выбор валюты выплаты';
 $lang['AdminSettings.settings.field_commission_amount'] = 'Сумма комиссии';
 $lang['AdminSettings.settings.field_commission_type'] = 'Тип комиссии';
 $lang['AdminSettings.settings.field_cookie_tld'] = 'Длительность использования cookie (в днях)';
@@ -24,6 +25,7 @@ $lang['AdminSettings.settings.field_withdrawal_currency'] = 'Валюта выв
 $lang['AdminSettings.settings.submit_cancel'] = 'Отмена';
 $lang['AdminSettings.settings.submit_settings'] = 'Сохранить настройки';
 $lang['AdminSettings.settings.text_inheritance'] = 'Настройки партнеров компании наследуются вновь созданными филиалами, но впоследствии переопределяются настройками отдельных партнеров';
+$lang['AdminSettings.settings.tooltip_allow_currency_selection'] = 'Могут ли партнеры запрашивать выплату в валюте, отличной от валюты вывода средств. Выбрать валюту можно только в том случае, если она настроена для данной компании и её обменный курс отличается от курса валюты вывода средств, поскольку выплаты в валютах с одинаковым курсом производятся в соотношении 1:1.';
 $lang['AdminSettings.settings.tooltip_commission_type'] = 'Метод расчета, используемый для определения реферальной комиссии.  Либо фиксированное значение за заказ, либо процент от общей суммы заказа.';
 $lang['AdminSettings.settings.tooltip_cookie_tld'] = 'Дни, в течение которых партнерский cookie остается действительным после перехода по реферальной ссылке.';
 $lang['AdminSettings.settings.tooltip_maturity_days'] = 'Количество дней после оплаты, когда реферал созревает и становится доступным для выплат.';

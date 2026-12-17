@@ -14,6 +14,7 @@ $lang['AdminCompanyPlugins.settings.event.domains.disable'] = 'To zdarzenie jest
 $lang['AdminCompanyPlugins.settings.event.domains.enable'] = 'To zdarzenie jest wyzwalane, gdy domena TLD zostanie włączona w Menedżerze domen.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatedomainscompanysettingsafter'] = 'To zdarzenie jest wyzwalane po zaktualizowaniu ustawień firmy w Menedżerze domen.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatepricingafter'] = 'To zdarzenie jest wyzwalane po aktualizacji cennika TLD.';
+$lang['OrderPlugin.!error.templates_move_failed'] = 'Przenieś te pakiety szablonów formularzy zamówień ręcznie na stronę %2$s; w przeciwnym razie każdy formularz zamówienia, który z nich korzysta, będzie wyświetlał szablon domyślny: %1$s.';
 $lang['OrderPlugin.action_staff_client.affiliates'] = 'Zarządzaj partnerem';
 $lang['OrderPlugin.admin_affiliates.name'] = 'Podmioty stowarzyszone';
 $lang['OrderPlugin.admin_affiliates.payment_methods'] = 'Metody płatności dla partnerów';

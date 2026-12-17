@@ -11,8 +11,13 @@
 
 $lang['AdminSystemGeneral.!error.cache_dir'] = 'O diretório de cache deve ser um diretório gravável existente.';
 $lang['AdminSystemGeneral.!error.cache_dir_marker'] = 'A alteração do diretório do cache não pode ser aplicada porque o arquivo de marcador em config/cache.dir.php não pode ser gravado ou removido. Conceda permissão de gravação no diretório config (e no arquivo de marcador, se ele existir) e tente novamente.';
+$lang['AdminSystemGeneral.!error.dir_not_canonical'] = 'Os diretórios web “upload”, “temp”, “log”, “cache” e “root” devem ser caminhos absolutos e não devem conter segmentos “.” ou “..”.';
 $lang['AdminSystemGeneral.!error.geoip_mbstring_required'] = 'A extensão mbstring é necessária para esse recurso.';
-$lang['AdminSystemGeneral.!error.upload_dir'] = 'O diretório de upload deve existir e estar fora do diretório raiz da Web.';
+$lang['AdminSystemGeneral.!error.log_dir'] = 'O diretório de logs deve estar fora da raiz de documentos do servidor web e do diretório de instalação do Blesta.';
+$lang['AdminSystemGeneral.!error.root_web_dir'] = 'O diretório raiz da web deve ser a raiz de documentos do servidor web que contém esta instalação.';
+$lang['AdminSystemGeneral.!error.root_web_dir_contains_dirs'] = 'Os diretórios “upload”, “temp” e “log” devem estar fora do diretório raiz da web.';
+$lang['AdminSystemGeneral.!error.temp_dir'] = 'O diretório temporário deve estar fora da raiz de documentos do servidor web e do diretório de instalação do Blesta.';
+$lang['AdminSystemGeneral.!error.upload_dir'] = 'O diretório de upload deve existir e estar fora da raiz de documentos do servidor web e do diretório de instalação do Blesta.';
 $lang['AdminSystemGeneral.!notice.text_open_basedir_description'] = 'PHP open_basedir está ativado. O acesso a arquivos é restrito a: %1$s. Os diretórios fora desses caminhos não podem ser acessados.';
 $lang['AdminSystemGeneral.!paymenttypes.is_lang'] = 'Marque essa caixa somente se você tiver adicionado uma definição de idioma para esse tipo de pagamento no arquivo de idioma personalizado.';
 $lang['AdminSystemGeneral.!paymenttypes.type'] = 'Quando definido como débito, as transações que usam esse tipo de pagamento são consideradas baseadas em renda, enquanto o crédito não é baseado em renda.';

@@ -47,6 +47,7 @@ $lang['Services.!error.prorate.format'] = 'Hvorvidt der skal ske en proportioner
 $lang['Services.!error.qty.available'] = 'Mængdegrænsen er nået. Hvis det er muligt, bedes du vælge en mindre mængde.';
 $lang['Services.!error.qty.format'] = 'Mængde skal være et tal.';
 $lang['Services.!error.qty.length'] = 'Mængden må ikke overstige 10 tegn.';
+$lang['Services.!error.qty.min'] = 'Antallet skal være mindst 1.';
 $lang['Services.!error.service_id.exists'] = 'Ugyldigt service-ID.';
 $lang['Services.!error.service_id.has_children'] = 'Denne tjeneste kan ikke slettes, fordi den har børnetjenester. Annullér eller slet disse tjenester, og prøv igen.';
 $lang['Services.!error.status.format'] = 'Ugyldig status.';

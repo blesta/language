@@ -251,6 +251,7 @@ $lang['Internetbs.tab_whois.section_Admin'] = '관리자';
 $lang['Internetbs.tab_whois.section_Billing'] = '청구';
 $lang['Internetbs.tab_whois.section_Registrant'] = '등록자';
 $lang['Internetbs.tab_whois.section_Technical'] = '기술';
+$lang['Internetbs.transfer.Domain'] = '도메인';
 $lang['Internetbs.transfer.transferAuthInfo'] = 'EPP 코드';
 $lang['Internetbs.whois.Admin_City'] = '도시';
 $lang['Internetbs.whois.Admin_CountryCode'] = '국가 코드';

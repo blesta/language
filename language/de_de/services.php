@@ -47,6 +47,7 @@ $lang['Services.!error.prorate.format'] = 'Ob anteilig, muss auf "true" oder "fa
 $lang['Services.!error.qty.available'] = 'Mengenbegrenzung erreicht. Wenn möglich, wählen Sie bitte eine kleinere Menge.';
 $lang['Services.!error.qty.format'] = 'Die Menge muss eine Zahl sein.';
 $lang['Services.!error.qty.length'] = 'Die Länge der Menge darf 10 Zeichen nicht überschreiten.';
+$lang['Services.!error.qty.min'] = 'Die Menge muss mindestens 1 betragen.';
 $lang['Services.!error.service_id.exists'] = 'Ungültige Dienst-ID.';
 $lang['Services.!error.service_id.has_children'] = 'Dieser Dienst kann nicht gelöscht werden, da er über untergeordnete Dienste verfügt. Bitte kündigen oder löschen Sie diese Dienste und versuchen Sie es erneut.';
 $lang['Services.!error.status.format'] = 'Ungültiger Status.';

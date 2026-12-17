@@ -47,6 +47,7 @@ $lang['Services.!error.prorate.format'] = 'L\'option de proratisation doit être
 $lang['Services.!error.qty.available'] = 'Limite de quantité atteinte. Si possible, veuillez sélectionner une quantité inférieure.';
 $lang['Services.!error.qty.format'] = 'La quantité doit être un nombre.';
 $lang['Services.!error.qty.length'] = 'La longueur de la quantité ne doit pas dépasser 10 caractères.';
+$lang['Services.!error.qty.min'] = 'La quantité doit être d\'au moins 1.';
 $lang['Services.!error.service_id.exists'] = 'ID de service non valide.';
 $lang['Services.!error.service_id.has_children'] = 'Ce service ne peut pas être supprimé car il comporte des services enfants. Veuillez annuler ou supprimer ces services et réessayer.';
 $lang['Services.!error.status.format'] = 'Statut non valide.';

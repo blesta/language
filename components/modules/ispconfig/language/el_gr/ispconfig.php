@@ -10,7 +10,9 @@
  */
 
 $lang['Ispconfig.!error.account_limit_valid'] = 'Το Όριο λογαριασμού πρέπει να παραμείνει κενό (για απεριόριστους λογαριασμούς) ή να οριστεί σε κάποια ακέραια τιμή.';
+$lang['Ispconfig.!error.api.client_not_found'] = 'Δεν ήταν δυνατή η εύρεση του πελάτη ISPConfig «%1$s ».';
 $lang['Ispconfig.!error.api.internal'] = 'Προέκυψε ένα εσωτερικό σφάλμα ή ο διακομιστής δεν απάντησε στην αίτηση.';
+$lang['Ispconfig.!error.api.shared_client'] = 'Ο πελάτης του ISPConfig «%1$s » χρησιμοποιείται από μια άλλη υπηρεσία, οπότε η αλλαγή του προτύπου ορίων του θα επηρεάσει και τις δύο. Αλλάξτε τα όρια στο ISPConfig ή τροποποιήστε το πακέτο χωρίς να χρησιμοποιήσετε το module.';
 $lang['Ispconfig.!error.host_name_valid'] = 'Το όνομα κεντρικού υπολογιστή φαίνεται να είναι άκυρο.';
 $lang['Ispconfig.!error.ispconfig_domain.format'] = 'Παρακαλούμε εισάγετε ένα έγκυρο όνομα τομέα, π.χ. domain.com.';
 $lang['Ispconfig.!error.ispconfig_domain.test'] = 'Το όνομα τομέα δεν μπορεί να αρχίζει με \'test\'.';

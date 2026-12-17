@@ -16,6 +16,7 @@ $lang['Affiliates.index.boxtitle_affiliates'] = 'Ikhtisar Afiliasi';
 $lang['Affiliates.index.commission_type'] = 'Tingkat Pembayaran';
 $lang['Affiliates.index.conversion_fraction'] = 'Rata-rata %1$s/%2$s';
 $lang['Affiliates.index.conversion_rate'] = 'Tingkat Konversi';
+$lang['Affiliates.index.copy_referral_link'] = 'Salin ke papan klip';
 $lang['Affiliates.index.field.commission_fixed'] = '%1$s sekali saja untuk setiap referensi yang telah jatuh tempo';
 $lang['Affiliates.index.field.commission_percentage'] = '%1$s dari setiap rujukan yang telah jatuh tempo';
 $lang['Affiliates.index.inactive'] = 'Afiliasi ini telah ditandai tidak aktif.';

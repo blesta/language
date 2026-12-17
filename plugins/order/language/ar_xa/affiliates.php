@@ -16,6 +16,7 @@ $lang['Affiliates.index.boxtitle_affiliates'] = 'نظرة عامة على الم
 $lang['Affiliates.index.commission_type'] = 'مستوى الدفع';
 $lang['Affiliates.index.conversion_fraction'] = '%1$s/%2$s في المتوسط';
 $lang['Affiliates.index.conversion_rate'] = 'معدل التحويل';
+$lang['Affiliates.index.copy_referral_link'] = 'نسخ إلى الحافظة';
 $lang['Affiliates.index.field.commission_fixed'] = '%1$s مرة واحدة لكل إحالة مستحقة';
 $lang['Affiliates.index.field.commission_percentage'] = '%1$s لكل إحالة مستحقة';
 $lang['Affiliates.index.inactive'] = 'تم وضع علامة على هذه الشركة التابعة غير نشطة.';

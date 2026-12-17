@@ -62,6 +62,7 @@ $lang['AdminCompanyPlugins.settings.event.clients.delete'] = 'Este evento é aci
 $lang['AdminCompanyPlugins.settings.event.clients.deletenote'] = 'Este evento é acionado quando uma nota de cliente é eliminada.';
 $lang['AdminCompanyPlugins.settings.event.clients.edit'] = 'Este evento é acionado quando um cliente é atualizado.';
 $lang['AdminCompanyPlugins.settings.event.clients.editnote'] = 'Este evento é acionado quando uma nota de cliente é actualizada.';
+$lang['AdminCompanyPlugins.settings.event.clientsearch.getresults'] = 'Este evento é acionado quando um cliente efetua uma pesquisa no portal do cliente.';
 $lang['AdminCompanyPlugins.settings.event.companies.add'] = 'Este evento é acionado quando é criada uma empresa.';
 $lang['AdminCompanyPlugins.settings.event.companies.delete'] = 'Este evento é acionado quando uma empresa é eliminada.';
 $lang['AdminCompanyPlugins.settings.event.companies.edit'] = 'Este evento é acionado quando uma empresa é actualizada.';

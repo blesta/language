@@ -13,6 +13,7 @@ $lang['AdminLogin.!error.captcha.invalid'] = 'Le captcha saisi n\'est pas valide
 $lang['AdminLogin.!error.step_up_expired'] = 'La session Step up a expiré.';
 $lang['AdminLogin.!error.unknown_user'] = 'Ce nom d\'utilisateur n\'est pas reconnu ou le mot de passe ne peut pas être réinitialisé.';
 $lang['AdminLogin.!info.otp'] = 'L\'authentification à deux facteurs est requise pour cet utilisateur. Veuillez saisir votre OTP (mot de passe à usage unique) ci-dessous.';
+$lang['AdminLogin.!info.otp_email'] = 'Une connexion provenant d\'une nouvelle adresse IP a été détectée. Veuillez saisir ci-dessous le code de vérification qui vous a été envoyé par e-mail.';
 $lang['AdminLogin.!info.reset_password'] = 'Saisissez votre nom d\'utilisateur ci-dessous et un lien vous sera envoyé par courrier électronique afin que vous puissiez créer un nouveau mot de passe.';
 $lang['AdminLogin.!info.step_up'] = 'Pour continuer, il est nécessaire de vérifier à nouveau votre accès en saisissant votre mot de passe ci-dessous.';
 $lang['AdminLogin.!info.step_up_otp'] = 'Pour continuer, il est nécessaire de vérifier à nouveau votre accès en saisissant votre OTP (mot de passe à usage unique) ci-dessous.';

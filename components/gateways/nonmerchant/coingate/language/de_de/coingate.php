@@ -12,10 +12,17 @@
 $lang['Coingate.!error.api_key.empty'] = 'API-Schlüssel darf nicht leer sein';
 $lang['Coingate.!error.api_secret.empty'] = 'API Secret darf nicht leer sein';
 $lang['Coingate.!error.app_id.empty'] = 'Die APP-ID darf nicht leer sein.';
+$lang['Coingate.!error.client.invalid'] = 'Die CoinGate-Bestellung verweist nicht auf einen gültigen Kunden.';
 $lang['Coingate.!error.failed.response'] = 'Die Transaktion konnte nicht verarbeitet werden.';
+$lang['Coingate.!error.invoices.invalid'] = 'Die in der CoinGate-Bestellung angegebenen Rechnungen konnten nicht überprüft werden, daher wurde die Zahlung nicht verbucht.';
+$lang['Coingate.!error.order.malformed'] = 'Die zur Überprüfung abgerufene CoinGate-Bestellung ist unvollständig.';
+$lang['Coingate.!error.order.missing'] = 'In der Meldung wurde kein CoinGate-Auftrag genannt.';
+$lang['Coingate.!error.order.not_found'] = 'CoinGate meldet, dass keine Bestellung mit der in der Benachrichtigung angegebenen ID vorliegt.';
+$lang['Coingate.!error.order.unavailable'] = 'Die CoinGate-Bestellung konnte zur Überprüfung nicht abgerufen werden. Die Benachrichtigung sollte erneut versucht werden.';
 $lang['Coingate.!error.payment.canceled'] = 'Die Transaktion wurde storniert und konnte nicht bearbeitet werden.';
 $lang['Coingate.!error.payment.expired'] = 'Die Transaktion ist abgelaufen und konnte nicht bearbeitet werden.';
 $lang['Coingate.!error.payment.invalid'] = 'Die Transaktion ist ungültig und konnte nicht bearbeitet werden.';
+$lang['Coingate.!error.token.invalid'] = 'Das Callback-Token ist für die CoinGate-Bestellung ungültig.';
 $lang['Coingate.api_key'] = 'API-Schlüssel';
 $lang['Coingate.api_secret'] = 'API-Geheimnis';
 $lang['Coingate.app_id'] = 'APP-ID';

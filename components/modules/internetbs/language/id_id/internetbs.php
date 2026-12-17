@@ -251,6 +251,7 @@ $lang['Internetbs.tab_whois.section_Admin'] = 'Admin';
 $lang['Internetbs.tab_whois.section_Billing'] = 'Penagihan';
 $lang['Internetbs.tab_whois.section_Registrant'] = 'Pendaftar';
 $lang['Internetbs.tab_whois.section_Technical'] = 'Teknis';
+$lang['Internetbs.transfer.Domain'] = 'Domain';
 $lang['Internetbs.transfer.transferAuthInfo'] = 'Kode EPP';
 $lang['Internetbs.whois.Admin_City'] = 'Kota';
 $lang['Internetbs.whois.Admin_CountryCode'] = 'Kode Negara';

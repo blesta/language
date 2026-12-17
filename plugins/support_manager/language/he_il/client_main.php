@@ -10,6 +10,7 @@
  */
 
 $lang['ClientMain.index.any'] = 'כל';
+$lang['ClientMain.index.boxtitle_recent_tickets'] = 'כרטיסי תמיכה אחרונים';
 $lang['ClientMain.index.boxtitle_tickets'] = 'כרטיסים';
 $lang['ClientMain.index.category_closed'] = 'סגור';
 $lang['ClientMain.index.category_open'] = 'פתוח';
@@ -32,5 +33,6 @@ $lang['ClientMain.index.minutes'] = '%1$s דקות';
 $lang['ClientMain.index.no_results'] = 'כרגע אין כרטיסים במצב זה.';
 $lang['ClientMain.index.option_close'] = 'סגור';
 $lang['ClientMain.index.option_reply'] = 'תגובה';
+$lang['ClientMain.index.option_view'] = 'הצג';
 $lang['ClientMain.index.page_title'] = 'תמיכה &gt; כרטיסים';
 

@@ -11,4 +11,5 @@
 
 $lang['ClientMaintenance.index.maintenance_heading'] = 'Vedligeholdelsestilstand';
 $lang['ClientMaintenance.index.page_title'] = 'Vedligeholdelse';
+$lang['ClientMaintenance.index.refresh'] = 'Opdater side';
 

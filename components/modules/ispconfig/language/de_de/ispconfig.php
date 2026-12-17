@@ -10,7 +10,9 @@
  */
 
 $lang['Ispconfig.!error.account_limit_valid'] = 'Kontolimit muss leer gelassen werden (für unbegrenzte Konten) oder auf einen ganzzahligen Wert gesetzt werden.';
+$lang['Ispconfig.!error.api.client_not_found'] = 'Der ISPConfig-Client „%1$s “ konnte nicht gefunden werden.';
 $lang['Ispconfig.!error.api.internal'] = 'Es ist ein interner Fehler aufgetreten, oder der Server hat nicht auf die Anfrage geantwortet.';
+$lang['Ispconfig.!error.api.shared_client'] = 'Der ISPConfig-Client „%1$s “ wird von einem anderen Dienst genutzt, sodass eine Änderung der Limitvorlage Auswirkungen auf beide hätte. Ändern Sie stattdessen die Limits in ISPConfig oder passen Sie das Paket an, ohne das Modul zu verwenden.';
 $lang['Ispconfig.!error.host_name_valid'] = 'Der Hostname scheint ungültig zu sein.';
 $lang['Ispconfig.!error.ispconfig_domain.format'] = 'Bitte geben Sie einen gültigen Domainnamen ein, z. B. domain.com.';
 $lang['Ispconfig.!error.ispconfig_domain.test'] = 'Der Domänenname kann nicht mit \'test\' beginnen.';

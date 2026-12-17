@@ -46,6 +46,7 @@ $lang['ClientManagers.index.heading_status'] = 'Durum';
 $lang['ClientManagers.index.no_results'] = 'Bu hesabı yönetmesi için herhangi bir kullanıcı davet etmediniz.';
 $lang['ClientManagers.index.option_edit'] = 'Düzenle';
 $lang['ClientManagers.index.option_revoke'] = 'İptal';
+$lang['ClientManagers.index.page_title'] = 'Yöneticiler';
 $lang['ClientManagers.index.text_status_accepted'] = 'Kabul Edildi';
 $lang['ClientManagers.index.text_status_pending'] = 'Beklemede';
 $lang['ClientManagers.invite.boxtitle_management_invitation'] = 'Yönetim Daveti';

@@ -46,6 +46,7 @@ $lang['ClientManagers.index.heading_status'] = 'Stare';
 $lang['ClientManagers.index.no_results'] = 'Nu ați invitat niciun utilizator să administreze acest cont.';
 $lang['ClientManagers.index.option_edit'] = 'Editați';
 $lang['ClientManagers.index.option_revoke'] = 'Revocare';
+$lang['ClientManagers.index.page_title'] = 'Manageri';
 $lang['ClientManagers.index.text_status_accepted'] = 'Acceptat';
 $lang['ClientManagers.index.text_status_pending'] = 'În așteptare';
 $lang['ClientManagers.invite.boxtitle_management_invitation'] = 'Invitație de management';

@@ -62,6 +62,7 @@ $lang['AdminCompanyPlugins.settings.event.clients.delete'] = 'Ця подія с
 $lang['AdminCompanyPlugins.settings.event.clients.deletenote'] = 'Ця подія спрацьовує, коли нотатка клієнта видаляється.';
 $lang['AdminCompanyPlugins.settings.event.clients.edit'] = 'Ця подія спрацьовує, коли клієнт оновлюється.';
 $lang['AdminCompanyPlugins.settings.event.clients.editnote'] = 'Ця подія спрацьовує при оновленні примітки клієнта.';
+$lang['AdminCompanyPlugins.settings.event.clientsearch.getresults'] = 'Ця подія спрацьовує, коли клієнт здійснює пошук на клієнтському порталі.';
 $lang['AdminCompanyPlugins.settings.event.companies.add'] = 'Ця подія запускається при створенні компанії.';
 $lang['AdminCompanyPlugins.settings.event.companies.delete'] = 'Ця подія спрацьовує, коли компанію видалено.';
 $lang['AdminCompanyPlugins.settings.event.companies.edit'] = 'Ця подія спрацьовує, коли компанія оновлюється.';

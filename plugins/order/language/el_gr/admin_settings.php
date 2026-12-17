@@ -11,6 +11,7 @@
 
 $lang['AdminSettings.!success.settings_updated'] = 'Οι ρυθμίσεις θυγατρικών έχουν ενημερωθεί.';
 $lang['AdminSettings.settings.boxtitle_settings'] = 'Γενικές ρυθμίσεις';
+$lang['AdminSettings.settings.field_allow_currency_selection'] = 'Να επιτρέπεται η επιλογή του νομίσματος πληρωμής';
 $lang['AdminSettings.settings.field_commission_amount'] = 'Ποσό προμήθειας';
 $lang['AdminSettings.settings.field_commission_type'] = 'Τύπος Επιτροπής';
 $lang['AdminSettings.settings.field_cookie_tld'] = 'Διάρκεια cookie (σε ημέρες)';
@@ -24,6 +25,7 @@ $lang['AdminSettings.settings.field_withdrawal_currency'] = 'Νόμισμα αν
 $lang['AdminSettings.settings.submit_cancel'] = 'Ακύρωση';
 $lang['AdminSettings.settings.submit_settings'] = 'Αποθήκευση ρυθμίσεων';
 $lang['AdminSettings.settings.text_inheritance'] = 'Οι ρυθμίσεις των θυγατρικών της εταιρείας κληρονομούνται από τις νεοδημιουργηθείσες θυγατρικές, αλλά στη συνέχεια παρακάμπτονται από τις ατομικές ρυθμίσεις των θυγατρικών.';
+$lang['AdminSettings.settings.tooltip_allow_currency_selection'] = 'Εάν οι συνεργάτες μπορούν να ζητήσουν την πληρωμή σε νόμισμα διαφορετικό από το νόμισμα ανάληψης. Ένα νόμισμα μπορεί να επιλεγεί μόνο εάν έχει ρυθμιστεί για την εν λόγω εταιρεία και η συναλλαγματική του ισοτιμία διαφέρει από εκείνη του νομίσματος ανάληψης, καθώς τα νομίσματα με την ίδια ισοτιμία πληρώνονται σε αναλογία 1:1.';
 $lang['AdminSettings.settings.tooltip_commission_type'] = 'Η μέθοδος υπολογισμού που χρησιμοποιείται για τον προσδιορισμό της προμήθειας παραπομπής.  Είτε μια σταθερή τιμή ανά παραγγελία είτε ένα ποσοστό επί του συνόλου της παραγγελίας.';
 $lang['AdminSettings.settings.tooltip_cookie_tld'] = 'Οι ημέρες κατά τις οποίες ένα cookie θυγατρικών παραμένει έγκυρο αφού ακολουθηθεί ένας σύνδεσμος παραπομπής.';
 $lang['AdminSettings.settings.tooltip_maturity_days'] = 'Ο αριθμός των ημερών μετά την πληρωμή μιας παραπομπής που ωριμάζει και γίνεται διαθέσιμη για πληρωμή.';

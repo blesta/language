@@ -11,6 +11,7 @@
 
 $lang['Orders.!success.order_canceled'] = 'Sipariş başarıyla iptal edildi.';
 $lang['Orders.index.boxtitle_orders'] = 'Sipariş Geçmişi';
+$lang['Orders.index.confirm_cancel'] = 'Bu siparişi iptal etmek istediğinizden emin misiniz?';
 $lang['Orders.index.heading_date_ordered'] = 'Sipariş Tarihi';
 $lang['Orders.index.heading_invoice_number'] = 'Fatura #';
 $lang['Orders.index.heading_options'] = 'Eylemler';
@@ -21,7 +22,7 @@ $lang['Orders.index.heading_total'] = 'Toplam';
 $lang['Orders.index.no_results'] = 'Herhangi bir siparişiniz yok.';
 $lang['Orders.index.option_cancel'] = 'İptal';
 $lang['Orders.index.option_view'] = 'Görünüm';
-$lang['Orders.view.boxtitle_view_order'] = 'Sipariş Görüntüle';
+$lang['Orders.view.boxtitle_view_order'] = 'Sipariş No.%1$s';
 $lang['Orders.view.field_back_order_history'] = 'Sipariş Geçmişine Geri Dön';
 $lang['Orders.view.heading_amount'] = 'Miktar';
 $lang['Orders.view.heading_applied'] = 'Uygulamalı';
@@ -46,5 +47,6 @@ $lang['Orders.view.no_services'] = 'Bu siparişle ilişkili herhangi bir hizmet 
 $lang['Orders.view.no_transactions'] = 'Bu siparişle ilişkili herhangi bir işlem yoktur.';
 $lang['Orders.view.option_manage'] = 'Yönetmek';
 $lang['Orders.view.option_view'] = 'Görünüm';
+$lang['Orders.view.page_title'] = 'Sipariş No.%1$s';
 $lang['Orders.view.recurring_term'] = '%1$s %2$s @ %3$s';
 

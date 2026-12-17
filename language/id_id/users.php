@@ -19,7 +19,9 @@ $lang['Users.!error.new_password.format_any_no_space'] = 'Kata sandi minimal har
 $lang['Users.!error.new_password.format_custom'] = 'Kata sandi tidak memenuhi persyaratan: %2$s';
 $lang['Users.!error.new_password.format_num'] = 'Kata sandi minimal harus terdiri dari %1$s karakter dan hanya terdiri dari angka.';
 $lang['Users.!error.new_password.matches'] = 'Kata sandi tidak cocok.';
+$lang['Users.!error.otp.attempts'] = 'Terdeteksi terlalu banyak upaya yang gagal dalam memasukkan kata sandi sekali pakai.';
 $lang['Users.!error.otp.auth'] = 'Kata sandi sekali pakai yang dimasukkan tidak valid. Panjang maksimum adalah 16 karakter';
+$lang['Users.!error.otp.resend'] = 'Kode verifikasi baru tidak dapat dikirim saat ini. Mohon tunggu sebentar sebelum mencoba lagi.';
 $lang['Users.!error.password_requirement.digit'] = 'digit';
 $lang['Users.!error.password_requirement.length_between'] = 'antara karakter %1$s dan %2$s ';
 $lang['Users.!error.password_requirement.length_exact'] = 'tepatnya %1$s karakter';
@@ -38,4 +40,6 @@ $lang['Users.!error.username.auth'] = 'Tidak ditemukan kecocokan untuk kombinasi
 $lang['Users.!error.username.company'] = 'Anda tidak berwenang untuk masuk di lokasi ini.';
 $lang['Users.!error.username.empty'] = 'Silakan masukkan nama pengguna.';
 $lang['Users.!error.username.unique'] = 'Nama pengguna tersebut telah digunakan.';
+$lang['Users.account_security.device'] = '%1$s tentang %2$s';
+$lang['Users.account_security.unknown'] = 'Tidak diketahui';
 

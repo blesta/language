@@ -11,8 +11,13 @@
 
 $lang['AdminSystemGeneral.!error.cache_dir'] = 'Cachebiblioteket skal være et eksisterende skrivbart bibliotek.';
 $lang['AdminSystemGeneral.!error.cache_dir_marker'] = 'Ændringen af cachebiblioteket kan ikke gennemføres, fordi markørfilen i config/cache.dir.php ikke kan skrives eller fjernes. Giv skrivetilladelse til config-biblioteket (og til markørfilen, hvis den findes), og prøv igen.';
+$lang['AdminSystemGeneral.!error.dir_not_canonical'] = 'Webmapperne »upload«, »temp«, »log«, »cache« og »root« skal være absolutte stier og må ikke indeholde segmenter som ».« eller »..«.';
 $lang['AdminSystemGeneral.!error.geoip_mbstring_required'] = 'Udvidelsen mbstring er nødvendig for denne funktion.';
-$lang['AdminSystemGeneral.!error.upload_dir'] = 'Upload-biblioteket skal eksistere og være uden for rod-webbiblioteket.';
+$lang['AdminSystemGeneral.!error.log_dir'] = 'Logmappen skal ligge uden for webserverens dokumentrod og Blesta-installationsmappen.';
+$lang['AdminSystemGeneral.!error.root_web_dir'] = 'Webkatalogets rodmappe skal være webserverens dokumentrod, der indeholder denne installation.';
+$lang['AdminSystemGeneral.!error.root_web_dir_contains_dirs'] = 'Mapperne »upload«, »temp« og »log« skal ligge uden for webrodmappen.';
+$lang['AdminSystemGeneral.!error.temp_dir'] = 'Den midlertidige mappe skal ligge uden for webserverens dokumentrod og Blesta-installationsmappen.';
+$lang['AdminSystemGeneral.!error.upload_dir'] = 'Upload-mappen skal findes og være placeret uden for webserverens dokumentrod og Blesta-installationsmappen.';
 $lang['AdminSystemGeneral.!notice.text_open_basedir_description'] = 'PHP open_basedir er aktiveret. Filadgang er begrænset til: %1$s. Der er ikke adgang til mapper uden for disse stier.';
 $lang['AdminSystemGeneral.!paymenttypes.is_lang'] = 'Markér kun dette felt, hvis du har tilføjet en sprogdefinition for denne betalingstype i den brugerdefinerede sprogfil.';
 $lang['AdminSystemGeneral.!paymenttypes.type'] = 'Når den er indstillet til debet, betragtes transaktioner med denne betalingstype som indkomstbaserede, mens kredit er ikke-indkomstbaseret.';

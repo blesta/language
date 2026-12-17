@@ -13,5 +13,6 @@ $lang['MessengerManager.!error.company_id.valid'] = 'Идентификатор�
 $lang['MessengerManager.!error.dir.valid'] = 'Директорията е невалидна.';
 $lang['MessengerManager.!error.messenger.missing'] = 'За дадения тип не е конфигуриран пратеник.';
 $lang['MessengerManager.!error.name.valid'] = 'Името е невалидно.';
+$lang['MessengerManager.!error.upgrade.exception'] = 'Не беше възможно актуализирането на приложението „ %1$s “ за фирма №%2$s: %3$s';
 $lang['MessengerManager.!error.version.valid'] = 'Версията е невалидна.';
 

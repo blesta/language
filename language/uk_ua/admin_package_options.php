@@ -10,6 +10,8 @@
  */
 
 $lang['AdminPackageOptions.!error.import_file.missing'] = 'Будь ласка, завантажте варіант пакета для імпорту.';
+$lang['AdminPackageOptions.!error.import_module.missing'] = 'Будь ласка, виберіть модуль, з якого потрібно імпортувати дані.';
+$lang['AdminPackageOptions.!error.import_module.not_found'] = 'Вибраний модуль не містить параметрів, які можна імпортувати.';
 $lang['AdminPackageOptions.!error.option_delete_in_use'] = 'Параметр пакету не може бути видалений, оскільки одне або декілька його значень використовуються сервісом.';
 $lang['AdminPackageOptions.!error.value_image.type'] = 'Значення параметра image має бути файлом у форматі JPEG, PNG, GIF або WebP.';
 $lang['AdminPackageOptions.!error.value_image.upload'] = 'Не вдалося завантажити зображення значення опції.';
@@ -86,15 +88,21 @@ $lang['AdminPackageOptions.addgroup.field_addgroupsubmit'] = 'Створити �
 $lang['AdminPackageOptions.addgroup.field_description'] = 'Опис';
 $lang['AdminPackageOptions.addgroup.field_import_file'] = 'Імпорт файлу';
 $lang['AdminPackageOptions.addgroup.field_importgroupsubmit'] = 'Імпортна група';
+$lang['AdminPackageOptions.addgroup.field_importmodulesubmit'] = 'Імпорт із модуля';
+$lang['AdminPackageOptions.addgroup.field_module'] = 'Модуль';
 $lang['AdminPackageOptions.addgroup.field_name'] = 'Ім\'я';
 $lang['AdminPackageOptions.addgroup.heading_basic'] = 'Базовий';
 $lang['AdminPackageOptions.addgroup.heading_import'] = 'Імпортна група';
+$lang['AdminPackageOptions.addgroup.heading_import_file'] = 'Імпорт із файлу';
+$lang['AdminPackageOptions.addgroup.heading_import_module'] = 'Імпорт із модуля';
 $lang['AdminPackageOptions.addgroup.heading_packages'] = 'Пакетне членство';
 $lang['AdminPackageOptions.addgroup.page_title'] = 'Нова група опцій пакета';
 $lang['AdminPackageOptions.addgroup.tab_add'] = 'Додати групу';
 $lang['AdminPackageOptions.addgroup.tab_import'] = 'Імпортна група';
 $lang['AdminPackageOptions.addgroup.text_availablepackages'] = 'Доступні пакети';
+$lang['AdminPackageOptions.addgroup.text_import_module_info'] = 'Виберіть модуль, щоб автоматично імпортувати його параметри налаштування як нову групу.';
 $lang['AdminPackageOptions.addgroup.text_memberpackages'] = 'Членські пакети';
+$lang['AdminPackageOptions.addgroup.text_no_modules'] = 'Модулів із настроюваними параметрами немає.';
 $lang['AdminPackageOptions.edit.boxtitle_editoption'] = 'Опція оновлення пакета';
 $lang['AdminPackageOptions.edit.categorylink_editoption'] = 'Додати додаткову опцію';
 $lang['AdminPackageOptions.edit.field_addable'] = 'Клієнт може додати';

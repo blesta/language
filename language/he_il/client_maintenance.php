@@ -11,4 +11,5 @@
 
 $lang['ClientMaintenance.index.maintenance_heading'] = 'מצב תחזוקה';
 $lang['ClientMaintenance.index.page_title'] = 'תחזוקה';
+$lang['ClientMaintenance.index.refresh'] = 'רענן את הדף';
 

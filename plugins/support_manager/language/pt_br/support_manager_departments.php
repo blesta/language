@@ -11,6 +11,7 @@
 
 $lang['SupportManagerDepartments.!error.attachment_types.length'] = 'A lista de tipos de anexos não pode ter mais de 255 caracteres.';
 $lang['SupportManagerDepartments.!error.auto_delete.format'] = 'A exclusão automática dos dados do campo após o fechamento de um tíquete deve ser definida como 0 ou 1.';
+$lang['SupportManagerDepartments.!error.box_name.exists'] = 'A pasta da caixa de correio “%1$s ” não existe.';
 $lang['SupportManagerDepartments.!error.client_add.format'] = 'A opção de permitir que o cliente adicione deve ser definida como 0 ou 1.';
 $lang['SupportManagerDepartments.!error.clients_only.format'] = 'A opção de permitir que os clientes abram ou respondam a tíquetes deve ser definida como 0 ou 1.';
 $lang['SupportManagerDepartments.!error.close_ticket_interval.format'] = 'Selecione um intervalo válido para fechar o bilhete.';

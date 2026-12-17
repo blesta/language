@@ -1,0 +1,19 @@
+<?php
+/**
+ * Signup
+ *
+ * @package blesta
+ * @subpackage blesta.language.uk_ua
+ * @copyright Copyright (c) 2026, Phillips Data, Inc.
+ * @license http://www.blesta.com/license/ The Blesta License Agreement
+ * @link http://www.blesta.com/ Blesta
+ */
+
+$lang['Signup.index.header_login'] = 'Увійти';
+$lang['Signup.index.header_login_or_signup'] = 'Зареєструватися або увійти';
+$lang['Signup.index.heading_authentication'] = 'Аутентифікація';
+$lang['Signup.index.heading_billing'] = 'Інформація про оплату';
+$lang['Signup.index.heading_contact'] = 'Контактна інформація';
+$lang['Signup.index.heading_settings'] = 'Додаткові налаштування';
+$lang['Signup.index.link_resetpassword'] = 'Скинути мій пароль';
+

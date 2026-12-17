@@ -62,6 +62,7 @@ $lang['AdminCompanyPlugins.settings.event.clients.delete'] = '删除客户端时
 $lang['AdminCompanyPlugins.settings.event.clients.deletenote'] = '删除客户备注时会触发该事件。';
 $lang['AdminCompanyPlugins.settings.event.clients.edit'] = '客户端更新时会触发该事件。';
 $lang['AdminCompanyPlugins.settings.event.clients.editnote'] = '更新客户备注时会触发该事件。';
+$lang['AdminCompanyPlugins.settings.event.clientsearch.getresults'] = '当客户在客户门户中进行搜索时，会触发此事件。';
 $lang['AdminCompanyPlugins.settings.event.companies.add'] = '创建公司时会触发该事件。';
 $lang['AdminCompanyPlugins.settings.event.companies.delete'] = '删除公司时会触发该事件。';
 $lang['AdminCompanyPlugins.settings.event.companies.edit'] = '公司更新时会触发该事件。';

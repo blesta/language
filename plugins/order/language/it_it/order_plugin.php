@@ -14,6 +14,7 @@ $lang['AdminCompanyPlugins.settings.event.domains.disable'] = 'Questo evento vie
 $lang['AdminCompanyPlugins.settings.event.domains.enable'] = 'Questo evento viene attivato quando un TLD viene abilitato da Domain Manager.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatedomainscompanysettingsafter'] = 'Questo evento viene attivato dopo l\'aggiornamento delle impostazioni aziendali di Domain Manager.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatepricingafter'] = 'Questo evento viene attivato dopo l\'aggiornamento dei prezzi di un TLD.';
+$lang['OrderPlugin.!error.templates_move_failed'] = 'Sposta manualmente questi pacchetti di modelli di moduli d\'ordine su %2$s; in caso contrario, qualsiasi modulo d\'ordine che li utilizzi ricorrerà al modello predefinito: %1$s.';
 $lang['OrderPlugin.action_staff_client.affiliates'] = 'Gestire l\'affiliazione';
 $lang['OrderPlugin.admin_affiliates.name'] = 'Affiliati';
 $lang['OrderPlugin.admin_affiliates.payment_methods'] = 'Metodi di pagamento degli affiliati';

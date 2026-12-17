@@ -16,6 +16,7 @@ $lang['Affiliates.index.boxtitle_affiliates'] = 'Przegląd programów partnerski
 $lang['Affiliates.index.commission_type'] = 'Poziom wypłaty';
 $lang['Affiliates.index.conversion_fraction'] = '%1$s/%2$s średnio';
 $lang['Affiliates.index.conversion_rate'] = 'Współczynnik konwersji';
+$lang['Affiliates.index.copy_referral_link'] = 'Skopiuj do schowka';
 $lang['Affiliates.index.field.commission_fixed'] = '%1$s jednorazowo za każde polecenie, które osiągnęło termin zapadalności';
 $lang['Affiliates.index.field.commission_percentage'] = '%1$s każdego dojrzałego polecenia';
 $lang['Affiliates.index.inactive'] = 'Ten partner został oznaczony jako nieaktywny.';

@@ -19,7 +19,9 @@ $lang['Users.!error.new_password.format_any_no_space'] = 'Пароль долж�
 $lang['Users.!error.new_password.format_custom'] = 'Пароль не соответствует требованиям: %2$s';
 $lang['Users.!error.new_password.format_num'] = 'Пароль должен состоять не менее чем из %1$s символов и содержать только цифры.';
 $lang['Users.!error.new_password.matches'] = 'Пароли не совпадают.';
+$lang['Users.!error.otp.attempts'] = 'Обнаружено слишком много неудачных попыток ввода одноразового пароля.';
 $lang['Users.!error.otp.auth'] = 'Введенный одноразовый пароль недействителен. Максимальная длина - 16 символов';
+$lang['Users.!error.otp.resend'] = 'В данный момент невозможно отправить новый код подтверждения. Подождите минуту и попробуйте ещё раз.';
 $lang['Users.!error.password_requirement.digit'] = 'цифра';
 $lang['Users.!error.password_requirement.length_between'] = 'между символами %1$s и %2$s ';
 $lang['Users.!error.password_requirement.length_exact'] = 'ровно %1$s символов';
@@ -38,4 +40,6 @@ $lang['Users.!error.username.auth'] = 'Не найдено совпадений 
 $lang['Users.!error.username.company'] = 'Вы не авторизованы для входа в систему в этом месте.';
 $lang['Users.!error.username.empty'] = 'Пожалуйста, введите имя пользователя.';
 $lang['Users.!error.username.unique'] = 'Это имя пользователя уже занято.';
+$lang['Users.account_security.device'] = '%1$s на %2$s';
+$lang['Users.account_security.unknown'] = 'Неизвестно';
 

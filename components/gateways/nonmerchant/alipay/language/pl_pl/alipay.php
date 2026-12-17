@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['Alipay.!error.failed.response'] = 'Nie udało się zweryfikować transakcji.';
 $lang['Alipay.!error.merchant_email.valid'] = 'Należy podać prawidłowy adres e-mail.';
 $lang['Alipay.!error.merchant_uid.valid'] = 'Należy wprowadzić prawidłowy identyfikator UID/PID sprzedawcy.';
 $lang['Alipay.!error.signature_key.valid'] = 'Należy wprowadzić prawidłowy klucz podpisu.';

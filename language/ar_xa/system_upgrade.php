@@ -10,6 +10,7 @@
  */
 
 $lang['SystemUpgrade.!error.backup_db_failed'] = 'فشل النسخ الاحتياطي لقاعدة البيانات. لا يمكن متابعة الترقية بدون نسخة احتياطية موثوقة.';
+$lang['SystemUpgrade.!error.backup_dir_unsafe'] = 'لا يُنصح باستخدام دليل النسخ الاحتياطي %1$s: يجب أن يكون مملوكًا لمستخدم خادم الويب حتى يمكن تعيينه كدليل خاص (الوضع 0700).';
 $lang['SystemUpgrade.!error.backup_files_failed'] = 'فشل النسخ الاحتياطي للملفات. لا يمكن متابعة الترقية بدون نسخة احتياطية موثوقة.';
 $lang['SystemUpgrade.!error.download_failed'] = 'فشل تنزيل ملف الإصدار.';
 $lang['SystemUpgrade.!error.environment_fail'] = 'فشل واحد أو أكثر من عمليات فحص البيئة. يرجى حل المشكلات قبل الترقية.';
@@ -24,6 +25,7 @@ $lang['SystemUpgrade.!error.signature_missing'] = 'لا يتضمن الإصدا�
 $lang['SystemUpgrade.!error.upgrade_locked'] = 'الترقية جارية بالفعل (بدأها الموظفون المعرف %1$s على %2$s).';
 $lang['SystemUpgrade.!error.upgrader_crashed'] = 'يبدو أن عملية الترقية قد توقفت بشكل غير متوقع. تحقق من مسارات النسخ الاحتياطي أدناه للاسترداد.';
 $lang['SystemUpgrade.!error.upgrader_failed'] = 'فشل إعداد أو تشغيل عملية الترقية.';
+$lang['SystemUpgrade.!error.workdir_failed'] = 'فشل إنشاء دليل عمل خاص لعملية الترقية. تأكد من أن إعداد الدليل المؤقت يشير إلى موقع قابل للكتابة، وأنه لم يتم بدء أي عملية ترقية أخرى في نفس الوقت.';
 $lang['SystemUpgrade.environment.config_fail'] = 'التكوين: blesta.php غير قابل للكتابة.';
 $lang['SystemUpgrade.environment.config_pass'] = 'التكوين: blesta.php قابل للكتابة.';
 $lang['SystemUpgrade.environment.disk_pass'] = 'مساحة القرص: %1$s متوفرة ';
@@ -32,10 +34,12 @@ $lang['SystemUpgrade.environment.exec_fail'] = 'الوصول إلى قذيفة: 
 $lang['SystemUpgrade.environment.exec_pass'] = 'الوصول إلى قذيفة: تتوفر الدالة exec().';
 $lang['SystemUpgrade.environment.mysqldump_fail'] = 'النسخ الاحتياطي لقاعدة البيانات: أمر mysqldump غير متوفر. يرجى تثبيت أدوات mysql-client.';
 $lang['SystemUpgrade.environment.mysqldump_pass'] = 'النسخ الاحتياطي لقاعدة البيانات: أمر mysqldump متاح.';
-$lang['SystemUpgrade.environment.os_fail'] = 'الترقية الذاتية مدعومة فقط في بيئات Linux.';
-$lang['SystemUpgrade.environment.os_pass'] = 'نظام التشغيل: تم اكتشاف نظام التشغيل: لينكس';
+$lang['SystemUpgrade.environment.os_fail'] = 'لا يُدعم الترقية الذاتية إلا في بيئات Linux و macOS.';
+$lang['SystemUpgrade.environment.os_pass'] = 'نظام التشغيل: تم الكشف عن بيئة مدعومة.';
 $lang['SystemUpgrade.environment.ownership_fail'] = 'ملكية الملف: %1$s دلائل المفاتيح غير مملوكة لمستخدم خادم الويب.';
 $lang['SystemUpgrade.environment.ownership_pass'] = 'ملكية الملف: جميع الدلائل الرئيسية مملوكة لمستخدم خادم الويب.';
+$lang['SystemUpgrade.environment.posix_fail'] = 'التحقق من ملكية الملفات: ملحق POSIX الخاص بـ PHP غير متوفر. وهو ضروري للتحقق من ملكية ملفات الترقية.';
+$lang['SystemUpgrade.environment.posix_pass'] = 'فحوصات ملكية الملفات: ملحق POSIX الخاص بـ PHP متاح.';
 $lang['SystemUpgrade.environment.rsync_fail'] = 'مزامنة الملفات: أمر rsync غير متوفر. يرجى تثبيت rsync.';
 $lang['SystemUpgrade.environment.rsync_pass'] = 'مزامنة الملفات: يتوفر أمر rsync.';
 $lang['SystemUpgrade.environment.setsid_pass'] = 'انفصال العملية: الأمر setid متوفر.';

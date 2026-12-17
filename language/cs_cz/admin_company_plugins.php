@@ -62,6 +62,7 @@ $lang['AdminCompanyPlugins.settings.event.clients.delete'] = 'Tato událost se s
 $lang['AdminCompanyPlugins.settings.event.clients.deletenote'] = 'Tato událost je vyvolána při odstranění poznámky klienta.';
 $lang['AdminCompanyPlugins.settings.event.clients.edit'] = 'Tato událost je spuštěna při aktualizaci klienta.';
 $lang['AdminCompanyPlugins.settings.event.clients.editnote'] = 'Tato událost je spuštěna při aktualizaci poznámky klienta.';
+$lang['AdminCompanyPlugins.settings.event.clientsearch.getresults'] = 'Tato událost se spustí, když klient provede vyhledávání v klientském portálu.';
 $lang['AdminCompanyPlugins.settings.event.companies.add'] = 'Tato událost se spustí při vytvoření společnosti.';
 $lang['AdminCompanyPlugins.settings.event.companies.delete'] = 'Tato událost se spustí, když je společnost odstraněna.';
 $lang['AdminCompanyPlugins.settings.event.companies.edit'] = 'Tato událost se spustí při aktualizaci společnosti.';

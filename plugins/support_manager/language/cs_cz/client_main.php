@@ -10,6 +10,7 @@
  */
 
 $lang['ClientMain.index.any'] = 'Jakýkoli';
+$lang['ClientMain.index.boxtitle_recent_tickets'] = 'Poslední žádosti o podporu';
 $lang['ClientMain.index.boxtitle_tickets'] = 'Vstupenky';
 $lang['ClientMain.index.category_closed'] = 'Uzavřeno';
 $lang['ClientMain.index.category_open'] = 'Otevřít';
@@ -32,5 +33,6 @@ $lang['ClientMain.index.minutes'] = '%1$s minut';
 $lang['ClientMain.index.no_results'] = 'V současné době nejsou k dispozici žádné tipy s tímto stavem.';
 $lang['ClientMain.index.option_close'] = 'Zavřít';
 $lang['ClientMain.index.option_reply'] = 'Odpovědět';
+$lang['ClientMain.index.option_view'] = 'Zobrazit';
 $lang['ClientMain.index.page_title'] = 'Podpora > Vstupenky';
 

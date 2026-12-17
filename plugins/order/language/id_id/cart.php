@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['Cart.!error.cart_stale'] = 'Isi keranjang belanja Anda telah berubah sejak halaman ini dimuat. Silakan periksa kembali dan coba lagi.';
 $lang['Cart.!error.coupon_applied'] = 'Kupon tidak dapat digunakan.';
 $lang['Cart.!success.all_items_removed'] = 'Semua item telah dihapus dari keranjang Anda.';
 $lang['Cart.!success.coupon_applied'] = 'Kupon berhasil diterapkan.';

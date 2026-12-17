@@ -47,6 +47,7 @@ $lang['Services.!error.prorate.format'] = 'L\'opzione di proroga deve essere imp
 $lang['Services.!error.qty.available'] = 'Il limite di quantità è stato raggiunto. Se possibile, selezionare una quantità inferiore.';
 $lang['Services.!error.qty.format'] = 'La quantità deve essere un numero.';
 $lang['Services.!error.qty.length'] = 'La lunghezza della quantità non può superare i 10 caratteri.';
+$lang['Services.!error.qty.min'] = 'La quantità deve essere almeno 1.';
 $lang['Services.!error.service_id.exists'] = 'ID servizio non valido.';
 $lang['Services.!error.service_id.has_children'] = 'Questo servizio non può essere cancellato perché contiene servizi per bambini. Cancellare o eliminare questi servizi e riprovare.';
 $lang['Services.!error.status.format'] = 'Stato non valido.';

@@ -47,6 +47,7 @@ $lang['Services.!error.prorate.format'] = 'Zda se má použít poměrná část,
 $lang['Services.!error.qty.available'] = 'Dosažen množstevní limit. Pokud je to možné, zvolte prosím menší množství.';
 $lang['Services.!error.qty.format'] = 'Množství musí být číslo.';
 $lang['Services.!error.qty.length'] = 'Délka množství nesmí překročit 10 znaků.';
+$lang['Services.!error.qty.min'] = 'Počet musí být alespoň 1.';
 $lang['Services.!error.service_id.exists'] = 'Neplatné ID služby.';
 $lang['Services.!error.service_id.has_children'] = 'Tuto službu nelze odstranit, protože obsahuje podřízené služby. Zrušte nebo odstraňte tyto služby a zkuste to znovu.';
 $lang['Services.!error.status.format'] = 'Neplatný stav.';

@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['Cart.!error.cart_stale'] = 'Ihr Warenkorb hat sich seit dem Laden dieser Seite geändert. Bitte überprüfen Sie ihn und versuchen Sie es erneut.';
 $lang['Cart.!error.coupon_applied'] = 'Der Coupon konnte nicht angewendet werden.';
 $lang['Cart.!success.all_items_removed'] = 'Alle Artikel wurden aus Ihrem Warenkorb entfernt.';
 $lang['Cart.!success.coupon_applied'] = 'Der Coupon wurde erfolgreich angewendet.';

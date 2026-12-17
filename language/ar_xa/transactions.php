@@ -30,6 +30,7 @@ $lang['Transactions.!error.name.length'] = 'لا يجوز أن يتجاوز طو
 $lang['Transactions.!error.parent_transaction_id.length'] = 'لا يجوز أن يتجاوز طول معرف المعاملة الأصل 128 حرفاً.';
 $lang['Transactions.!error.reference_id.length'] = 'لا يجوز أن يتجاوز طول المعرف المرجعي 128 حرفاً.';
 $lang['Transactions.!error.status.format'] = 'حالة المعاملة غير صالحة.';
+$lang['Transactions.!error.transaction_id.client_matches'] = 'تعذر تطبيق مبالغ الفواتير لأن فاتورة واحدة أو أكثر لا تخص عميل المعاملة.';
 $lang['Transactions.!error.transaction_id.currency_matches'] = 'لا يمكن تطبيق مبالغ الفواتير لأنها لا تتطابق مع عملة المعاملة.';
 $lang['Transactions.!error.transaction_id.exists'] = 'معرّف المعاملة غير صالح.';
 $lang['Transactions.!error.transaction_id.length'] = 'لا يجوز أن يتجاوز طول معرف المعاملة 128 حرفاً.';

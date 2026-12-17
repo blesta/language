@@ -12,6 +12,7 @@
 $lang['AdminCompanyThemes.!error.import_file.missing'] = '가져올 테마를 업로드하세요.';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_admin'] = '가져온 테마는 관리자 인터페이스 테마가 아닙니다.';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_client'] = '가져온 테마는 클라이언트 인터페이스 테마가 아닙니다.';
+$lang['AdminCompanyThemes.!notice.theme_not_applied'] = '현재 Meridian 클라이언트 템플릿은 테마 색상이나 사용자 정의 CSS를 적용하지 않으므로, 여기에서 설정한 색상과 사용자 정의 CSS는 클라이언트 영역에 반영되지 않습니다. 이를 적용하려면 [ <a href="%1$s">외관 및 느낌] &gt; [템플릿</a>]에서 “테마 색상 및 사용자 정의 CSS 적용”을 켜십시오.';
 $lang['AdminCompanyThemes.!success.theme_added'] = '"%1$s" 테마가 성공적으로 추가되었습니다.';
 $lang['AdminCompanyThemes.!success.theme_deleted'] = '"%1$s" 테마가 성공적으로 삭제되었습니다.';
 $lang['AdminCompanyThemes.!success.theme_updated'] = '"%1$s" 테마가 성공적으로 업데이트되었습니다.';

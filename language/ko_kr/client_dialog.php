@@ -9,7 +9,15 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['ClientDialog.confirm.heading'] = '정말 괜찮으신가요?';
+$lang['ClientDialog.confirm.heading_cancel'] = '취소 확인';
+$lang['ClientDialog.confirm.heading_delete'] = '삭제 확인';
+$lang['ClientDialog.confirm.text_cancel'] = '취소';
+$lang['ClientDialog.confirm.text_confirm'] = '확인';
+$lang['ClientDialog.confirm.text_delete'] = '삭제';
+$lang['ClientDialog.confirm.text_keep'] = '유지';
 $lang['ClientDialog.confirm.text_no'] = '아니요';
+$lang['ClientDialog.confirm.text_warning'] = '경고:';
 $lang['ClientDialog.confirm.text_yes'] = '예';
 $lang['ClientDialog.password.btn_cancel'] = '취소';
 $lang['ClientDialog.password.btn_generate'] = '생성';

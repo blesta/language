@@ -251,6 +251,7 @@ $lang['Internetbs.tab_whois.section_Admin'] = 'Yönetici';
 $lang['Internetbs.tab_whois.section_Billing'] = 'Faturalandırma';
 $lang['Internetbs.tab_whois.section_Registrant'] = 'Tescil Eden';
 $lang['Internetbs.tab_whois.section_Technical'] = 'Teknik';
+$lang['Internetbs.transfer.Domain'] = 'Etki Alanı';
 $lang['Internetbs.transfer.transferAuthInfo'] = 'EPP Kodu';
 $lang['Internetbs.whois.Admin_City'] = 'Şehir';
 $lang['Internetbs.whois.Admin_CountryCode'] = 'Ülke Kodu';

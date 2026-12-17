@@ -10,7 +10,9 @@
  */
 
 $lang['Ispconfig.!error.account_limit_valid'] = '账户限额必须留空（用于无限账户）或设置为某个整数值。';
+$lang['Ispconfig.!error.api.client_not_found'] = '找不到 ISPConfig 客户端“%1$s ”。';
 $lang['Ispconfig.!error.api.internal'] = '发生内部错误，或服务器未响应请求。';
+$lang['Ispconfig.!error.api.shared_client'] = 'ISPConfig 客户端“%1$s ”正被另一项服务使用，因此修改其限制模板会同时影响这两项服务。请改在 ISPConfig 中修改限制，或者在不使用该模块的情况下修改套餐。';
 $lang['Ispconfig.!error.host_name_valid'] = '主机名似乎无效。';
 $lang['Ispconfig.!error.ispconfig_domain.format'] = '请输入有效的域名，如 domain.com。';
 $lang['Ispconfig.!error.ispconfig_domain.test'] = '域名不能以 "test "开头。';

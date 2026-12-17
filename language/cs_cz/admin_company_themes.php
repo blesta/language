@@ -12,6 +12,7 @@
 $lang['AdminCompanyThemes.!error.import_file.missing'] = 'Nahrajte prosím téma pro import.';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_admin'] = 'Importované téma není tématem rozhraní správce.';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_client'] = 'Importovaný motiv není motivem klientského rozhraní.';
+$lang['AdminCompanyThemes.!notice.theme_not_applied'] = 'Šablona klienta Meridian v současné době nepoužívá barvy motivu ani vlastní CSS, takže barvy a vlastní CSS nastavené zde nemají v klientské oblasti žádný vliv. Chcete-li je použít, zapněte možnost „Použít barvy motivu a vlastní CSS“ v <a href="%1$s">části Vzhled a chování &gt; Šablona</a>.';
 $lang['AdminCompanyThemes.!success.theme_added'] = 'Téma "%1$s" bylo úspěšně přidáno.';
 $lang['AdminCompanyThemes.!success.theme_deleted'] = 'Téma "%1$s" bylo úspěšně odstraněno.';
 $lang['AdminCompanyThemes.!success.theme_updated'] = 'Téma "%1$s" bylo úspěšně aktualizováno.';

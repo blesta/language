@@ -14,6 +14,7 @@ $lang['AdminCompanyPlugins.settings.event.domains.disable'] = 'يتم تشغيل
 $lang['AdminCompanyPlugins.settings.event.domains.enable'] = 'يتم تشغيل هذا الحدث عندما يتم تمكين TLD من إدارة النطاقات.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatedomainscompanysettingsafter'] = 'يتم تشغيل هذا الحدث بعد تحديث إعدادات شركة مدير المجال.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatepricingafter'] = 'يتم تشغيل هذا الحدث بعد تحديث تسعير TLD.';
+$lang['OrderPlugin.!error.templates_move_failed'] = 'انقل حزم قوالب نماذج الطلبات هذه يدويًّا إلى %2$s ، وإلا فإن أي نموذج طلب يستخدمها سيعود إلى القالب الافتراضي: %1$s.';
 $lang['OrderPlugin.action_staff_client.affiliates'] = 'إدارة الشركات التابعة';
 $lang['OrderPlugin.admin_affiliates.name'] = 'الشركات التابعة';
 $lang['OrderPlugin.admin_affiliates.payment_methods'] = 'طرق الدفع بالعمولة';

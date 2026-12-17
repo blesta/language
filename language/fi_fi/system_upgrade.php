@@ -10,6 +10,7 @@
  */
 
 $lang['SystemUpgrade.!error.backup_db_failed'] = 'Tietokannan varmuuskopiointi epäonnistui. Päivitystä ei voida jatkaa ilman luotettavaa varmuuskopiota.';
+$lang['SystemUpgrade.!error.backup_dir_unsafe'] = 'Varmuuskopiohakemistoa %1$s ei ole turvallista käyttää: sen omistajan on oltava verkkopalvelimen käyttäjä, jotta se voidaan asettaa yksityiseksi (tila 0700).';
 $lang['SystemUpgrade.!error.backup_files_failed'] = 'Tiedostojen varmuuskopiointi epäonnistui. Päivitystä ei voida jatkaa ilman luotettavaa varmuuskopiota.';
 $lang['SystemUpgrade.!error.download_failed'] = 'Julkaisutiedoston lataaminen epäonnistui.';
 $lang['SystemUpgrade.!error.environment_fail'] = 'Yksi tai useampi ympäristötarkistus epäonnistui. Korjaa ongelmat ennen päivitystä.';
@@ -24,6 +25,7 @@ $lang['SystemUpgrade.!error.signature_missing'] = 'Julkaisussa ei ole salausalle
 $lang['SystemUpgrade.!error.upgrade_locked'] = 'Päivitys on jo käynnissä (aloittanut työntekijä tunnuksella %1$s osoitteessa %2$s).';
 $lang['SystemUpgrade.!error.upgrader_crashed'] = 'Päivitysprosessi näyttää pysähtyneen odottamattomasti. Tarkista alla olevat varmuuskopiointipolut palautusta varten.';
 $lang['SystemUpgrade.!error.upgrader_failed'] = 'Päivitysprosessin valmistelua tai käynnistämistä ei onnistuttu suorittamaan.';
+$lang['SystemUpgrade.!error.workdir_failed'] = 'Yksityisen työkansion luominen päivitystä varten epäonnistui. Tarkista, että väliaikaiskansion asetus osoittaa kirjoitusoikeuksin varustettuun sijaintiin ja että samanaikaisesti ei ole käynnistetty muuta päivitystä.';
 $lang['SystemUpgrade.environment.config_fail'] = 'Asetukset: blesta.php-tiedostoon ei ole kirjoitusoikeutta.';
 $lang['SystemUpgrade.environment.config_pass'] = 'Asetukset: blesta.php-tiedostoon on kirjoitusoikeus.';
 $lang['SystemUpgrade.environment.disk_pass'] = 'Levytila: Käytettävissä %1$s.';
@@ -32,10 +34,12 @@ $lang['SystemUpgrade.environment.exec_fail'] = 'Shell-käyttöoikeus: exec()-fun
 $lang['SystemUpgrade.environment.exec_pass'] = 'Shell-käyttöoikeus: exec()-funktio on käytettävissä.';
 $lang['SystemUpgrade.environment.mysqldump_fail'] = 'Tietokannan varmuuskopiointi: mysqldump-komentoa ei ole käytettävissä. Asenna mysql-client-työkalut.';
 $lang['SystemUpgrade.environment.mysqldump_pass'] = 'Tietokannan varmuuskopiointi: mysqldump-komento on käytettävissä.';
-$lang['SystemUpgrade.environment.os_fail'] = 'Itsepäivitys on tuettu vain Linux-ympäristöissä.';
-$lang['SystemUpgrade.environment.os_pass'] = 'Käyttöjärjestelmä: Tunnistettu Linux.';
+$lang['SystemUpgrade.environment.os_fail'] = 'Itsepäivitys on tuettu vain Linux- ja macOS-ympäristöissä.';
+$lang['SystemUpgrade.environment.os_pass'] = 'Käyttöjärjestelmä: tuettu ympäristö havaittu.';
 $lang['SystemUpgrade.environment.ownership_fail'] = 'Tiedostojen omistajuus: %1$s:n avainhakemistot eivät ole verkkopalvelimen käyttäjän omistuksessa.';
 $lang['SystemUpgrade.environment.ownership_pass'] = 'Tiedostojen omistajuus: Kaikki keskeiset hakemistot ovat verkkopalvelimen käyttäjän omistuksessa.';
+$lang['SystemUpgrade.environment.posix_fail'] = 'Tiedostojen omistusoikeuden tarkistukset: PHP:n posix-laajennus ei ole käytettävissä. Sitä tarvitaan päivitystiedostojen omistusoikeuden tarkistamiseen.';
+$lang['SystemUpgrade.environment.posix_pass'] = 'Tiedostojen omistusoikeuksien tarkistukset: PHP:n posix-laajennus on käytettävissä.';
 $lang['SystemUpgrade.environment.rsync_fail'] = 'Tiedostojen synkronointi: rsync-komentoa ei ole käytettävissä. Asenna rsync.';
 $lang['SystemUpgrade.environment.rsync_pass'] = 'Tiedostojen synkronointi: rsync-komento on käytettävissä.';
 $lang['SystemUpgrade.environment.setsid_pass'] = 'Prosessin irrottaminen: setsid-komento on käytettävissä.';

@@ -11,6 +11,7 @@
 
 $lang['SupportManagerDepartments.!error.attachment_types.length'] = 'Список типів вкладень не може перевищувати 255 символів.';
 $lang['SupportManagerDepartments.!error.auto_delete.format'] = 'Чи потрібно автоматично видаляти дані поля після закриття тікета, має бути встановлено в 0 або 1.';
+$lang['SupportManagerDepartments.!error.box_name.exists'] = 'Папка поштової скриньки «%1$s » не існує.';
 $lang['SupportManagerDepartments.!error.client_add.format'] = 'Чи дозволяти клієнту додавати, має бути встановлено на 0 або 1.';
 $lang['SupportManagerDepartments.!error.clients_only.format'] = 'Чи дозволяти клієнтам відкривати тікети або відповідати на них, має бути встановлено на 0 або 1.';
 $lang['SupportManagerDepartments.!error.close_ticket_interval.format'] = 'Будь ласка, оберіть дійсний інтервал для закриття квитків.';

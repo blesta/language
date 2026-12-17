@@ -15,5 +15,6 @@ $lang['GatewayManager.!error.currencies.not_default'] = 'Această poartă este u
 $lang['GatewayManager.!error.currencies[].exists'] = 'Cel puțin o monedă nu este acceptată de această poartă.';
 $lang['GatewayManager.!error.currencies[].in_use'] = 'Cel puțin o monedă este utilizată în prezent de o altă poartă.';
 $lang['GatewayManager.!error.name.valid'] = 'Numele este invalid.';
+$lang['GatewayManager.!error.upgrade.exception'] = 'Nu s-a putut efectua actualizarea gateway-ului %1$s pentru compania nr.%2$s: %3$s';
 $lang['GatewayManager.!error.version.valid'] = 'Versiunea nu este valabilă.';
 

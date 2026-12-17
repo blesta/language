@@ -15,5 +15,6 @@ $lang['GatewayManager.!error.currencies.not_default'] = 'Tato brána se použív
 $lang['GatewayManager.!error.currencies[].exists'] = 'Tato brána nepřijímá alespoň jednu měnu.';
 $lang['GatewayManager.!error.currencies[].in_use'] = 'Alespoň jedna měna je v současné době používána jinou bránou.';
 $lang['GatewayManager.!error.name.valid'] = 'Název je neplatný.';
+$lang['GatewayManager.!error.upgrade.exception'] = 'Bránu %1$s se nepodařilo aktualizovat pro společnost č.%2$s: %3$s';
 $lang['GatewayManager.!error.version.valid'] = 'Verze je neplatná.';
 

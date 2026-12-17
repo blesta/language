@@ -10,6 +10,8 @@
  */
 
 $lang['AdminPackageOptions.!error.import_file.missing'] = 'Bitte laden Sie eine Paketoption zum Importieren hoch.';
+$lang['AdminPackageOptions.!error.import_module.missing'] = 'Bitte wählen Sie ein Modul aus, aus dem importiert werden soll.';
+$lang['AdminPackageOptions.!error.import_module.not_found'] = 'Das ausgewählte Modul enthält keine importierbaren Optionen.';
 $lang['AdminPackageOptions.!error.option_delete_in_use'] = 'Die Paketoption kann nicht gelöscht werden, da einer oder mehrere ihrer Werte von einem Dienst verwendet werden.';
 $lang['AdminPackageOptions.!error.value_image.type'] = 'Das Bild mit dem Optionswert muss eine JPEG-, PNG-, GIF- oder WebP-Datei sein.';
 $lang['AdminPackageOptions.!error.value_image.upload'] = 'Das Bild des Optionswertes konnte nicht hochgeladen werden.';
@@ -86,15 +88,21 @@ $lang['AdminPackageOptions.addgroup.field_addgroupsubmit'] = 'Gruppe erstellen';
 $lang['AdminPackageOptions.addgroup.field_description'] = 'Beschreibung';
 $lang['AdminPackageOptions.addgroup.field_import_file'] = 'Datei importieren';
 $lang['AdminPackageOptions.addgroup.field_importgroupsubmit'] = 'Gruppe importieren';
+$lang['AdminPackageOptions.addgroup.field_importmodulesubmit'] = 'Aus Modul importieren';
+$lang['AdminPackageOptions.addgroup.field_module'] = 'Modul';
 $lang['AdminPackageOptions.addgroup.field_name'] = 'Name';
 $lang['AdminPackageOptions.addgroup.heading_basic'] = 'Grundlegend';
 $lang['AdminPackageOptions.addgroup.heading_import'] = 'Gruppe importieren';
+$lang['AdminPackageOptions.addgroup.heading_import_file'] = 'Aus Datei importieren';
+$lang['AdminPackageOptions.addgroup.heading_import_module'] = 'Aus Modul importieren';
 $lang['AdminPackageOptions.addgroup.heading_packages'] = 'Paket-Mitgliedschaft';
 $lang['AdminPackageOptions.addgroup.page_title'] = 'Neue Paketoptionsgruppe';
 $lang['AdminPackageOptions.addgroup.tab_add'] = 'Gruppe hinzufügen';
 $lang['AdminPackageOptions.addgroup.tab_import'] = 'Gruppe importieren';
 $lang['AdminPackageOptions.addgroup.text_availablepackages'] = 'Verfügbare Pakete';
+$lang['AdminPackageOptions.addgroup.text_import_module_info'] = 'Wählen Sie ein Modul aus, um dessen konfigurierbare Optionen automatisch als neue Gruppe zu importieren.';
 $lang['AdminPackageOptions.addgroup.text_memberpackages'] = 'Pakete für Mitglieder';
+$lang['AdminPackageOptions.addgroup.text_no_modules'] = 'Es sind keine Module mit konfigurierbaren Optionen verfügbar.';
 $lang['AdminPackageOptions.edit.boxtitle_editoption'] = 'Option Paket aktualisieren';
 $lang['AdminPackageOptions.edit.categorylink_editoption'] = 'Zusätzliche Option hinzufügen';
 $lang['AdminPackageOptions.edit.field_addable'] = 'Kunde kann hinzufügen';

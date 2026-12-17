@@ -10,6 +10,8 @@
  */
 
 $lang['AdminPackageOptions.!error.import_file.missing'] = '请上传要导入的软件包选项。';
+$lang['AdminPackageOptions.!error.import_module.missing'] = '请选择要从中导入的模块。';
+$lang['AdminPackageOptions.!error.import_module.not_found'] = '所选模块不包含可导入的选项。';
 $lang['AdminPackageOptions.!error.option_delete_in_use'] = '不能删除软件包选项，因为其一个或多个值正在被服务使用。';
 $lang['AdminPackageOptions.!error.value_image.type'] = '选项值图像必须是 JPEG、PNG、GIF 或 WebP 文件。';
 $lang['AdminPackageOptions.!error.value_image.upload'] = '无法上传选项值图像。';
@@ -86,15 +88,21 @@ $lang['AdminPackageOptions.addgroup.field_addgroupsubmit'] = '创建组';
 $lang['AdminPackageOptions.addgroup.field_description'] = '说明';
 $lang['AdminPackageOptions.addgroup.field_import_file'] = '导入文件';
 $lang['AdminPackageOptions.addgroup.field_importgroupsubmit'] = '进口组';
+$lang['AdminPackageOptions.addgroup.field_importmodulesubmit'] = '从模块导入';
+$lang['AdminPackageOptions.addgroup.field_module'] = '模块';
 $lang['AdminPackageOptions.addgroup.field_name'] = '名称';
 $lang['AdminPackageOptions.addgroup.heading_basic'] = '基本';
 $lang['AdminPackageOptions.addgroup.heading_import'] = '进口组';
+$lang['AdminPackageOptions.addgroup.heading_import_file'] = '从文件导入';
+$lang['AdminPackageOptions.addgroup.heading_import_module'] = '从模块导入';
 $lang['AdminPackageOptions.addgroup.heading_packages'] = '套餐会员资格';
 $lang['AdminPackageOptions.addgroup.page_title'] = '新套餐选项组';
 $lang['AdminPackageOptions.addgroup.tab_add'] = '添加组';
 $lang['AdminPackageOptions.addgroup.tab_import'] = '进口组';
 $lang['AdminPackageOptions.addgroup.text_availablepackages'] = '可用套餐';
+$lang['AdminPackageOptions.addgroup.text_import_module_info'] = '选择一个模块，即可将其可配置选项自动导入为一个新组。';
 $lang['AdminPackageOptions.addgroup.text_memberpackages'] = '会员套餐';
+$lang['AdminPackageOptions.addgroup.text_no_modules'] = '没有可配置选项的模块。';
 $lang['AdminPackageOptions.edit.boxtitle_editoption'] = '更新软件包选项';
 $lang['AdminPackageOptions.edit.categorylink_editoption'] = '添加附加选项';
 $lang['AdminPackageOptions.edit.field_addable'] = '客户可添加';

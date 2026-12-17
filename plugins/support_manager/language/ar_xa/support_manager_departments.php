@@ -11,6 +11,7 @@
 
 $lang['SupportManagerDepartments.!error.attachment_types.length'] = 'لا يجوز أن يتجاوز طول قائمة نوع المرفقات 255 حرفاً.';
 $lang['SupportManagerDepartments.!error.auto_delete.format'] = 'يجب تعيين ما إذا كان يجب حذف بيانات الحقل تلقائياً بعد إغلاق التذكرة إلى 0 أو 1.';
+$lang['SupportManagerDepartments.!error.box_name.exists'] = 'مجلد البريد «%1$s » غير موجود.';
 $lang['SupportManagerDepartments.!error.client_add.format'] = 'يجب تعيين ما إذا كان يجب السماح للعميل بالإضافة إلى 0 أو 1.';
 $lang['SupportManagerDepartments.!error.clients_only.format'] = 'يجب تعيين إمكانية السماح للعملاء بفتح التذاكر أو الرد عليها إلى 0 أو 1.';
 $lang['SupportManagerDepartments.!error.close_ticket_interval.format'] = 'يرجى تحديد فترة زمنية صالحة لإغلاق التذكرة.';

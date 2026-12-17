@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['Cart.!error.cart_stale'] = 'Ostoskorisi sisältö on muuttunut tämän sivun lataamisen jälkeen. Tarkista ostoskorisi sisältö ja yritä uudelleen.';
 $lang['Cart.!error.coupon_applied'] = 'Alennuskuponkia ei voitu käyttää.';
 $lang['Cart.!success.all_items_removed'] = 'Kaikki tuotteet on poistettu ostoskoristasi.';
 $lang['Cart.!success.coupon_applied'] = 'Alennuskoodi on otettu käyttöön onnistuneesti.';

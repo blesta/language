@@ -12,10 +12,17 @@
 $lang['Coingate.!error.api_key.empty'] = 'Kunci API tidak boleh kosong';
 $lang['Coingate.!error.api_secret.empty'] = 'Rahasia API tidak boleh kosong';
 $lang['Coingate.!error.app_id.empty'] = 'ID APP tidak boleh kosong.';
+$lang['Coingate.!error.client.invalid'] = 'Perintah CoinGate tersebut tidak merujuk pada klien yang valid.';
 $lang['Coingate.!error.failed.response'] = 'Transaksi tidak dapat diproses.';
+$lang['Coingate.!error.invoices.invalid'] = 'Faktur yang dirujuk dalam pesanan CoinGate tidak dapat diverifikasi, sehingga pembayaran tersebut tidak diproses.';
+$lang['Coingate.!error.order.malformed'] = 'Pesanan CoinGate yang diambil untuk verifikasi tidak lengkap.';
+$lang['Coingate.!error.order.missing'] = 'Pemberitahuan tersebut tidak menyebutkan adanya pesanan CoinGate.';
+$lang['Coingate.!error.order.not_found'] = 'CoinGate melaporkan bahwa tidak ada pesanan dengan ID yang tercantum dalam pemberitahuan tersebut.';
+$lang['Coingate.!error.order.unavailable'] = 'Perintah CoinGate tidak dapat diambil untuk diverifikasi. Pemberitahuan tersebut harus dicoba kembali.';
 $lang['Coingate.!error.payment.canceled'] = 'Transaksi dibatalkan dan tidak dapat diproses.';
 $lang['Coingate.!error.payment.expired'] = 'Transaksi telah kedaluwarsa dan tidak dapat diproses.';
 $lang['Coingate.!error.payment.invalid'] = 'Transaksi tidak valid dan tidak dapat diproses.';
+$lang['Coingate.!error.token.invalid'] = 'Token callback tersebut tidak valid untuk pesanan CoinGate.';
 $lang['Coingate.api_key'] = 'Kunci API';
 $lang['Coingate.api_secret'] = 'Rahasia API';
 $lang['Coingate.app_id'] = 'ID APLIKASI';

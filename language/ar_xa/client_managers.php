@@ -46,6 +46,7 @@ $lang['ClientManagers.index.heading_status'] = 'الحالة';
 $lang['ClientManagers.index.no_results'] = 'لم تقم بدعوة أي مستخدمين لإدارة هذا الحساب.';
 $lang['ClientManagers.index.option_edit'] = 'تحرير';
 $lang['ClientManagers.index.option_revoke'] = 'الإلغاء';
+$lang['ClientManagers.index.page_title'] = 'المديرون';
 $lang['ClientManagers.index.text_status_accepted'] = 'مقبولة';
 $lang['ClientManagers.index.text_status_pending'] = 'قيد الانتظار';
 $lang['ClientManagers.invite.boxtitle_management_invitation'] = 'دعوة الإدارة';

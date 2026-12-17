@@ -9,9 +9,15 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['AdminCompanyGateways.!error.oauth_gateway_invalid'] = 'Шлюз для авторизації не існує.';
+$lang['AdminCompanyGateways.!error.oauth_not_supported'] = 'Шлюз не підтримує авторизацію таким способом.';
+$lang['AdminCompanyGateways.!error.oauth_request_invalid'] = 'Запит на авторизацію є недійсним.';
 $lang['AdminCompanyGateways.!success.default_gateways_updated'] = 'Шлюзи продавців за замовчуванням успішно оновлено.';
 $lang['AdminCompanyGateways.!success.installed'] = 'Шлюз було успішно встановлено.';
 $lang['AdminCompanyGateways.!success.manage_updated'] = 'Шлюз було успішно оновлено.';
+$lang['AdminCompanyGateways.!success.oauth_cancelled'] = 'Авторизація, що виконувалася, була скасована.';
+$lang['AdminCompanyGateways.!success.oauth_disconnected'] = 'Шлюз було успішно відключено.';
+$lang['AdminCompanyGateways.!success.oauth_revocations_retried'] = 'Раніше підключений обліковий запис було відключено.';
 $lang['AdminCompanyGateways.!success.uninstalled'] = 'Шлюз було успішно деінстальовано.';
 $lang['AdminCompanyGateways.!success.upgraded'] = 'Шлюз було успішно модернізовано.';
 $lang['AdminCompanyGateways.!tab.available'] = 'Доступно';
@@ -28,6 +34,8 @@ $lang['AdminCompanyGateways.available.text_merchant_none'] = 'Немає дос�
 $lang['AdminCompanyGateways.available.text_merchantach'] = 'ACH';
 $lang['AdminCompanyGateways.available.text_merchantachform'] = 'Користувацька форма ACH';
 $lang['AdminCompanyGateways.available.text_merchantachoffsite'] = 'ACH за межами майданчика';
+$lang['AdminCompanyGateways.available.text_merchantachstatus'] = 'Статус ACH';
+$lang['AdminCompanyGateways.available.text_merchantachverification'] = 'Перевірка ACH';
 $lang['AdminCompanyGateways.available.text_merchantcc'] = 'Кредитна картка';
 $lang['AdminCompanyGateways.available.text_merchantccform'] = 'Спеціальна форма для кредитної картки';
 $lang['AdminCompanyGateways.available.text_merchantccoffsite'] = 'Кредитна картка за межами сайту';
@@ -40,6 +48,9 @@ $lang['AdminCompanyGateways.installed.btn_save'] = 'Оновлення';
 $lang['AdminCompanyGateways.installed.btn_uninstall'] = 'Видалити';
 $lang['AdminCompanyGateways.installed.btn_upgrade'] = 'Оновлення';
 $lang['AdminCompanyGateways.installed.confirm_uninstall'] = 'Ви впевнені, що хочете видалити цей шлюз?';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite'] = 'Цей платіжний шлюз зберігає платіжні дані поза сервером, і до нього прив’язані платіжні рахунки, збережені на сайті %1$s. Під час повторної інсталяції шлюзу йому присвоюється новий ідентифікатор, тому ці платіжні рахунки більше не будуть пов’язані з ним, і платежі не будуть здійснюватися. Ви впевнені, що хочете видалити цей платіжний шлюз?';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite_button'] = 'Видалити все одно';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite_title'] = 'Платіжні рахунки перестануть діяти';
 $lang['AdminCompanyGateways.installed.heading_default_gateways'] = 'Мерчант-шлюзи за замовчуванням';
 $lang['AdminCompanyGateways.installed.heading_merchant'] = 'Купець';
 $lang['AdminCompanyGateways.installed.heading_nonmerchant'] = 'Некомерційний';
@@ -52,6 +63,8 @@ $lang['AdminCompanyGateways.installed.text_merchant_none'] = 'Немає вст�
 $lang['AdminCompanyGateways.installed.text_merchantach'] = 'ACH';
 $lang['AdminCompanyGateways.installed.text_merchantachform'] = 'Користувацька форма ACH';
 $lang['AdminCompanyGateways.installed.text_merchantachoffsite'] = 'ACH за межами майданчика';
+$lang['AdminCompanyGateways.installed.text_merchantachstatus'] = 'Статус ACH';
+$lang['AdminCompanyGateways.installed.text_merchantachverification'] = 'Перевірка ACH';
 $lang['AdminCompanyGateways.installed.text_merchantcc'] = 'Кредитна картка';
 $lang['AdminCompanyGateways.installed.text_merchantccform'] = 'Спеціальна форма для кредитної картки';
 $lang['AdminCompanyGateways.installed.text_merchantccoffsite'] = 'Кредитна картка за межами сайту';

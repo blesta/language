@@ -11,8 +11,13 @@
 
 $lang['AdminSystemGeneral.!error.cache_dir'] = 'Directorul cache trebuie să fie un director existent care poate fi scris.';
 $lang['AdminSystemGeneral.!error.cache_dir_marker'] = 'Modificarea directorului cache nu poate fi aplicată deoarece fișierul marker de la config/cache.dir.php nu poate fi scris sau eliminat. Acordați permisiunea de scriere în directorul config (și în fișierul marker, dacă există) și încercați din nou.';
+$lang['AdminSystemGeneral.!error.dir_not_canonical'] = 'Directoarele web „upload”, „temp”, „log”, „cache” și „root” trebuie să fie căi absolute și nu trebuie să conțină segmente de tipul „.” sau „..”.';
 $lang['AdminSystemGeneral.!error.geoip_mbstring_required'] = 'Extensia mbstring este necesară pentru această funcție.';
-$lang['AdminSystemGeneral.!error.upload_dir'] = 'Directorul de încărcare trebuie să existe și să fie în afara directorului web rădăcină.';
+$lang['AdminSystemGeneral.!error.log_dir'] = 'Directorul de jurnale trebuie să se afle în afara directorului rădăcină al serverului web și a directorului de instalare Blesta.';
+$lang['AdminSystemGeneral.!error.root_web_dir'] = 'Directorul rădăcină web trebuie să fie directorul rădăcină al serverului web care conține această instalare.';
+$lang['AdminSystemGeneral.!error.root_web_dir_contains_dirs'] = 'Directoarele „upload”, „temp” și „log” trebuie să se afle în afara directorului rădăcină al site-ului web.';
+$lang['AdminSystemGeneral.!error.temp_dir'] = 'Directorul temporar trebuie să se afle în afara directorului rădăcină al serverului web și a directorului de instalare Blesta.';
+$lang['AdminSystemGeneral.!error.upload_dir'] = 'Directorul de încărcare trebuie să existe și să se afle în afara rădăcinii de documente a serverului web și a directorului de instalare Blesta.';
 $lang['AdminSystemGeneral.!notice.text_open_basedir_description'] = 'PHP open_basedir este activat. Accesul la fișiere este restricționat la: %1$s. Directoarele din afara acestor căi nu pot fi accesate.';
 $lang['AdminSystemGeneral.!paymenttypes.is_lang'] = 'Bifați această casetă numai dacă ați adăugat o definiție a limbii pentru acest tip de plată în fișierul de limbă personalizat.';
 $lang['AdminSystemGeneral.!paymenttypes.type'] = 'Atunci când este setat la debit, tranzacțiile care utilizează acest tip de plată sunt considerate ca fiind bazate pe venit, în timp ce creditul este ne-bazat pe venit.';

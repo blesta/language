@@ -11,6 +11,7 @@
 
 $lang['SupportManagerDepartments.!error.attachment_types.length'] = 'Дължината на списъка с видовете прикачени файлове не може да надвишава 255 символа.';
 $lang['SupportManagerDepartments.!error.auto_delete.format'] = 'Дали данните от полето да се изтриват автоматично след затваряне на билета трябва да се зададе стойност 0 или 1.';
+$lang['SupportManagerDepartments.!error.box_name.exists'] = 'Папката „%1$s “ в пощенската кутия не съществува.';
 $lang['SupportManagerDepartments.!error.client_add.format'] = 'Дали да се позволи на клиента да добавя трябва да се зададе 0 или 1.';
 $lang['SupportManagerDepartments.!error.clients_only.format'] = 'Дали да се разреши на клиентите да отварят или отговарят на билети трябва да бъде зададено на 0 или 1.';
 $lang['SupportManagerDepartments.!error.close_ticket_interval.format'] = 'Моля, изберете валиден интервал за затваряне на билета.';

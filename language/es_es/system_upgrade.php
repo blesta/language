@@ -10,6 +10,7 @@
  */
 
 $lang['SystemUpgrade.!error.backup_db_failed'] = 'Ha fallado la copia de seguridad de la base de datos. La actualización no puede continuar sin una copia de seguridad fiable.';
+$lang['SystemUpgrade.!error.backup_dir_unsafe'] = 'No es seguro utilizar el directorio de copias de seguridad %1$s: debe pertenecer al usuario del servidor web para que pueda configurarse como privado (modo 0700).';
 $lang['SystemUpgrade.!error.backup_files_failed'] = 'Ha fallado la copia de seguridad del archivo. La actualización no puede continuar sin una copia de seguridad fiable.';
 $lang['SystemUpgrade.!error.download_failed'] = 'No se ha podido descargar el archivo de lanzamiento.';
 $lang['SystemUpgrade.!error.environment_fail'] = 'Ha fallado una o más comprobaciones del entorno. Resuelva los problemas antes de actualizar.';
@@ -24,6 +25,7 @@ $lang['SystemUpgrade.!error.signature_missing'] = 'La versión no incluye una fi
 $lang['SystemUpgrade.!error.upgrade_locked'] = 'Ya se está llevando a cabo una actualización (iniciada por el empleado %1$s en %2$s).';
 $lang['SystemUpgrade.!error.upgrader_crashed'] = 'El proceso de actualización parece haberse detenido inesperadamente. Compruebe las rutas de copia de seguridad a continuación para la recuperación.';
 $lang['SystemUpgrade.!error.upgrader_failed'] = 'No se ha podido preparar o iniciar el proceso de actualización.';
+$lang['SystemUpgrade.!error.workdir_failed'] = 'No se ha podido crear un directorio de trabajo privado para la actualización. Comprueba que la configuración del directorio temporal apunte a una ubicación en la que se pueda escribir y que no se haya iniciado ninguna otra actualización al mismo tiempo.';
 $lang['SystemUpgrade.environment.config_fail'] = 'Configuración: blesta.php no es escribible.';
 $lang['SystemUpgrade.environment.config_pass'] = 'Configuración: blesta.php es escribible.';
 $lang['SystemUpgrade.environment.disk_pass'] = 'Espacio en disco: %1$s disponible.';
@@ -32,10 +34,12 @@ $lang['SystemUpgrade.environment.exec_fail'] = 'Acceso al shell: la función exe
 $lang['SystemUpgrade.environment.exec_pass'] = 'Acceso Shell: la función exec() está disponible.';
 $lang['SystemUpgrade.environment.mysqldump_fail'] = 'Copia de seguridad de la base de datos: el comando mysqldump no está disponible. Por favor, instale las herramientas mysql-client.';
 $lang['SystemUpgrade.environment.mysqldump_pass'] = 'Copia de seguridad de la base de datos: el comando mysqldump está disponible.';
-$lang['SystemUpgrade.environment.os_fail'] = 'La autoactualización sólo es posible en entornos Linux.';
-$lang['SystemUpgrade.environment.os_pass'] = 'Sistema operativo: Linux detectado.';
+$lang['SystemUpgrade.environment.os_fail'] = 'La actualización automática solo es compatible con entornos Linux y macOS.';
+$lang['SystemUpgrade.environment.os_pass'] = 'Sistema operativo: se ha detectado un entorno compatible.';
 $lang['SystemUpgrade.environment.ownership_fail'] = 'Propiedad de archivos: %1$s los directorios de claves no son propiedad del usuario del servidor web.';
 $lang['SystemUpgrade.environment.ownership_pass'] = 'Propiedad de los archivos: Todos los directorios clave son propiedad del usuario del servidor web.';
+$lang['SystemUpgrade.environment.posix_fail'] = 'Comprobaciones de propiedad de archivos: la extensión POSIX de PHP no está disponible. Es necesaria para verificar la propiedad de los archivos de actualización.';
+$lang['SystemUpgrade.environment.posix_pass'] = 'Comprobaciones de propiedad de archivos: la extensión POSIX de PHP está disponible.';
 $lang['SystemUpgrade.environment.rsync_fail'] = 'Sincronización de archivos: el comando rsync no está disponible. Por favor, instale rsync.';
 $lang['SystemUpgrade.environment.rsync_pass'] = 'Sincronización de archivos: el comando rsync está disponible.';
 $lang['SystemUpgrade.environment.setsid_pass'] = 'Desvinculación del proceso: el comando setsid está disponible.';

@@ -10,7 +10,9 @@
  */
 
 $lang['Ispconfig.!error.account_limit_valid'] = 'Hesap Sınırı boş bırakılmalı (sınırsız hesaplar için) veya bir tamsayı değerine ayarlanmalıdır.';
+$lang['Ispconfig.!error.api.client_not_found'] = '"%1$s" adlı ISPConfig istemcisi bulunamadı.';
 $lang['Ispconfig.!error.api.internal'] = 'Dahili bir hata oluştu veya sunucu isteğe yanıt vermedi.';
+$lang['Ispconfig.!error.api.shared_client'] = '"%1$s" adlı ISPConfig istemcisi başka bir hizmet tarafından kullanıldığından, sınır şablonunda yapılacak bir değişiklik her ikisini de etkileyecektir. Bunun yerine sınırları ISPConfig\'te değiştirin ya da modülü kullanmadan paketi değiştirin.';
 $lang['Ispconfig.!error.host_name_valid'] = 'Ana Bilgisayar Adı geçersiz görünüyor.';
 $lang['Ispconfig.!error.ispconfig_domain.format'] = 'Lütfen geçerli bir alan adı girin, örn. domain.com.';
 $lang['Ispconfig.!error.ispconfig_domain.test'] = 'Alan adı \'test\' ile başlayamaz.';

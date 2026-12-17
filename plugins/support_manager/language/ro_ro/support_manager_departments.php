@@ -11,6 +11,7 @@
 
 $lang['SupportManagerDepartments.!error.attachment_types.length'] = 'Lista tipurilor de atașamente nu poate depăși 255 de caractere.';
 $lang['SupportManagerDepartments.!error.auto_delete.format'] = 'Dacă se dorește ștergerea automată a datelor din câmp după închiderea unui bilet trebuie să fie setată la 0 sau 1.';
+$lang['SupportManagerDepartments.!error.box_name.exists'] = 'Dosarul de e-mail „%1$s ” nu există.';
 $lang['SupportManagerDepartments.!error.client_add.format'] = 'Dacă se permite clientului să adauge trebuie să fie setat la 0 sau 1.';
 $lang['SupportManagerDepartments.!error.clients_only.format'] = 'Dacă se permite clienților să deschidă sau să răspundă la bilete trebuie să fie setat la 0 sau 1.';
 $lang['SupportManagerDepartments.!error.close_ticket_interval.format'] = 'Vă rugăm să selectați un interval de închidere valabil.';

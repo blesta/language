@@ -9,9 +9,15 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['AdminCompanyGateways.!error.oauth_gateway_invalid'] = 'Il gateway per l\'autorizzazione non esiste.';
+$lang['AdminCompanyGateways.!error.oauth_not_supported'] = 'Il gateway non supporta questo metodo di autorizzazione.';
+$lang['AdminCompanyGateways.!error.oauth_request_invalid'] = 'La richiesta di autorizzazione non è valida.';
 $lang['AdminCompanyGateways.!success.default_gateways_updated'] = 'I gateway commerciali predefiniti sono stati aggiornati con successo.';
 $lang['AdminCompanyGateways.!success.installed'] = 'Il gateway è stato installato con successo.';
 $lang['AdminCompanyGateways.!success.manage_updated'] = 'Il gateway è stato aggiornato con successo.';
+$lang['AdminCompanyGateways.!success.oauth_cancelled'] = 'L\'autorizzazione in corso è stata annullata.';
+$lang['AdminCompanyGateways.!success.oauth_disconnected'] = 'La connessione al gateway è stata interrotta con successo.';
+$lang['AdminCompanyGateways.!success.oauth_revocations_retried'] = 'L\'account precedentemente collegato è stato scollegato.';
 $lang['AdminCompanyGateways.!success.uninstalled'] = 'Il gateway è stato disinstallato con successo.';
 $lang['AdminCompanyGateways.!success.upgraded'] = 'Il gateway è stato aggiornato con successo.';
 $lang['AdminCompanyGateways.!tab.available'] = 'Disponibile';
@@ -28,6 +34,8 @@ $lang['AdminCompanyGateways.available.text_merchant_none'] = 'Non ci sono gatewa
 $lang['AdminCompanyGateways.available.text_merchantach'] = 'ACH';
 $lang['AdminCompanyGateways.available.text_merchantachform'] = 'Modulo personalizzato ACH';
 $lang['AdminCompanyGateways.available.text_merchantachoffsite'] = 'ACH fuori sede';
+$lang['AdminCompanyGateways.available.text_merchantachstatus'] = 'Stato ACH';
+$lang['AdminCompanyGateways.available.text_merchantachverification'] = 'Verifica ACH';
 $lang['AdminCompanyGateways.available.text_merchantcc'] = 'Carta di credito';
 $lang['AdminCompanyGateways.available.text_merchantccform'] = 'Modulo personalizzato per carta di credito';
 $lang['AdminCompanyGateways.available.text_merchantccoffsite'] = 'Carta di credito fuori sede';
@@ -40,6 +48,9 @@ $lang['AdminCompanyGateways.installed.btn_save'] = 'Aggiornamento';
 $lang['AdminCompanyGateways.installed.btn_uninstall'] = 'Disinstallare';
 $lang['AdminCompanyGateways.installed.btn_upgrade'] = 'Aggiornamento';
 $lang['AdminCompanyGateways.installed.confirm_uninstall'] = 'Siete sicuri di voler disinstallare questo gateway?';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite'] = 'Questo gateway memorizza i dati di pagamento in un luogo esterno, e ad esso sono collegati uno o più conti di pagamen %1$s i. La reinstallazione del gateway gli assegna un nuovo ID, pertanto questi conti di pagamento non saranno più associati ad esso e i pagamenti non andranno a buon fine. Sei sicuro di voler disinstallare questo gateway?';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite_button'] = 'Disinstalla comunque';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite_title'] = 'I conti di pagamento smetteranno di funzionare';
 $lang['AdminCompanyGateways.installed.heading_default_gateways'] = 'Gateway commerciali predefiniti';
 $lang['AdminCompanyGateways.installed.heading_merchant'] = 'Commerciante';
 $lang['AdminCompanyGateways.installed.heading_nonmerchant'] = 'Non commerciante';
@@ -52,6 +63,8 @@ $lang['AdminCompanyGateways.installed.text_merchant_none'] = 'Non ci sono gatewa
 $lang['AdminCompanyGateways.installed.text_merchantach'] = 'ACH';
 $lang['AdminCompanyGateways.installed.text_merchantachform'] = 'Modulo personalizzato ACH';
 $lang['AdminCompanyGateways.installed.text_merchantachoffsite'] = 'ACH fuori sede';
+$lang['AdminCompanyGateways.installed.text_merchantachstatus'] = 'Stato ACH';
+$lang['AdminCompanyGateways.installed.text_merchantachverification'] = 'Verifica ACH';
 $lang['AdminCompanyGateways.installed.text_merchantcc'] = 'Carta di credito';
 $lang['AdminCompanyGateways.installed.text_merchantccform'] = 'Modulo personalizzato per carta di credito';
 $lang['AdminCompanyGateways.installed.text_merchantccoffsite'] = 'Carta di credito fuori sede';

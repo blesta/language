@@ -10,6 +10,7 @@
  */
 
 $lang['ClientMain.index.any'] = 'Любой';
+$lang['ClientMain.index.boxtitle_recent_tickets'] = 'Последние заявки в службу поддержки';
 $lang['ClientMain.index.boxtitle_tickets'] = 'Билеты';
 $lang['ClientMain.index.category_closed'] = 'Закрытый';
 $lang['ClientMain.index.category_open'] = 'Открыть';
@@ -32,5 +33,6 @@ $lang['ClientMain.index.minutes'] = '%1$s минут';
 $lang['ClientMain.index.no_results'] = 'В настоящее время нет билетов с таким статусом.';
 $lang['ClientMain.index.option_close'] = 'Закрыть';
 $lang['ClientMain.index.option_reply'] = 'Ответить';
+$lang['ClientMain.index.option_view'] = 'Просмотр';
 $lang['ClientMain.index.page_title'] = 'Поддержка > Билеты';
 

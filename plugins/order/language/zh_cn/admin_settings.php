@@ -11,6 +11,7 @@
 
 $lang['AdminSettings.!success.settings_updated'] = '联属会员设置已更新。';
 $lang['AdminSettings.settings.boxtitle_settings'] = '常规设置';
+$lang['AdminSettings.settings.field_allow_currency_selection'] = '允许选择支付货币';
 $lang['AdminSettings.settings.field_commission_amount'] = '佣金金额';
 $lang['AdminSettings.settings.field_commission_type'] = '委员会类型';
 $lang['AdminSettings.settings.field_cookie_tld'] = 'Cookie 持续时间（天数）';
@@ -24,6 +25,7 @@ $lang['AdminSettings.settings.field_withdrawal_currency'] = '提款货币';
 $lang['AdminSettings.settings.submit_cancel'] = '取消';
 $lang['AdminSettings.settings.submit_settings'] = '保存设置';
 $lang['AdminSettings.settings.text_inheritance'] = '新创建的联属会员会继承公司联属会员设置，但之后会被个人联属会员设置覆盖';
+$lang['AdminSettings.settings.tooltip_allow_currency_selection'] = '联盟成员是否可以要求以除提现货币以外的其他货币进行结算。只有当该货币已针对该公司进行配置，且其汇率与提现货币的汇率不同时，才可选择该货币；因为汇率相同的货币将按1:1的比例进行结算。';
 $lang['AdminSettings.settings.tooltip_commission_type'] = '用于确定推荐佣金的计算方法。  可以是每个订单的固定值，也可以是订单总额的百分比。';
 $lang['AdminSettings.settings.tooltip_cookie_tld'] = '跟踪推荐链接后，联盟 cookie 的有效天数。';
 $lang['AdminSettings.settings.tooltip_maturity_days'] = '推荐人付款后到期并可用于支付的天数。';

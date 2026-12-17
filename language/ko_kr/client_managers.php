@@ -46,6 +46,7 @@ $lang['ClientManagers.index.heading_status'] = '상태';
 $lang['ClientManagers.index.no_results'] = '이 계정을 관리할 사용자를 초대하지 않았습니다.';
 $lang['ClientManagers.index.option_edit'] = '편집';
 $lang['ClientManagers.index.option_revoke'] = '취소';
+$lang['ClientManagers.index.page_title'] = '관리자';
 $lang['ClientManagers.index.text_status_accepted'] = '수락됨';
 $lang['ClientManagers.index.text_status_pending'] = '보류 중';
 $lang['ClientManagers.invite.boxtitle_management_invitation'] = '경영진 초대';

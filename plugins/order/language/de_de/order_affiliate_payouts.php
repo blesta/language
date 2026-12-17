@@ -18,6 +18,7 @@ $lang['OrderAffiliatePayouts.!error.payout_id.exists'] = 'Ungültige Auszahlungs
 $lang['OrderAffiliatePayouts.!error.requested_amount.format'] = 'Der beantragte Betrag muss eine Zahl sein.';
 $lang['OrderAffiliatePayouts.!error.requested_amount.valid'] = 'Der beantragte Betrag liegt außerhalb der Auszahlungsgrenzen.';
 $lang['OrderAffiliatePayouts.!error.requested_currency.length'] = 'Der gewünschte Währungscode muss 3 Zeichen lang sein.';
+$lang['OrderAffiliatePayouts.!error.requested_currency.valid'] = 'Die gewünschte Währung steht für Auszahlungen nicht zur Verfügung.';
 $lang['OrderAffiliatePayouts.!error.status.valid'] = 'Bitte wählen Sie einen gültigen Auszahlungsstatus.';
 $lang['OrderAffiliatePayouts.bell.payout_requested.message'] = '%1$s beantragte eine Auszahlung von %2$s';
 $lang['OrderAffiliatePayouts.bell.payout_requested.title'] = 'Gewünschte Auszahlung';

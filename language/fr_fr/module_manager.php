@@ -21,5 +21,6 @@ $lang['ModuleManager.!error.module_rows[].valid'] = 'Une ou plusieurs des lignes
 $lang['ModuleManager.!error.name.empty'] = 'Vous devez spécifier un nom pour le groupe.';
 $lang['ModuleManager.!error.name.valid'] = 'Le nom n\'est pas valide.';
 $lang['ModuleManager.!error.type_id.valid'] = 'L\'ID du type n\'est pas valide.';
+$lang['ModuleManager.!error.upgrade.exception'] = 'La mise à jour du module « %1$s » n\'a pas pu être effectuée pour la société n°%2$s: %3$s';
 $lang['ModuleManager.!error.version.valid'] = 'La version n\'est pas valide.';
 

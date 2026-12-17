@@ -47,6 +47,7 @@ $lang['Services.!error.prorate.format'] = 'Of er geproportioneerd moet worden, m
 $lang['Services.!error.qty.available'] = 'Kwantiteitslimiet bereikt. Selecteer indien mogelijk een kleinere hoeveelheid.';
 $lang['Services.!error.qty.format'] = 'Hoeveelheid moet een getal zijn.';
 $lang['Services.!error.qty.length'] = 'De hoeveelheid mag niet langer zijn dan 10 tekens.';
+$lang['Services.!error.qty.min'] = 'De hoeveelheid moet minimaal 1 zijn.';
 $lang['Services.!error.service_id.exists'] = 'Ongeldig service-ID.';
 $lang['Services.!error.service_id.has_children'] = 'Deze service kan niet worden verwijderd omdat deze services voor kinderen heeft. Annuleer of verwijder deze services en probeer het opnieuw.';
 $lang['Services.!error.status.format'] = 'Ongeldige status.';

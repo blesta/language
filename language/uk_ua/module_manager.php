@@ -21,5 +21,6 @@ $lang['ModuleManager.!error.module_rows[].valid'] = 'Один або декіл�
 $lang['ModuleManager.!error.name.empty'] = 'Ви повинні вказати назву для групи.';
 $lang['ModuleManager.!error.name.valid'] = 'Ім\'я невірне.';
 $lang['ModuleManager.!error.type_id.valid'] = 'Ідентифікатор типу невірний.';
+$lang['ModuleManager.!error.upgrade.exception'] = 'Не вдалося оновити модуль « %1$s » для компанії №%2$s: %3$s';
 $lang['ModuleManager.!error.version.valid'] = 'Версія є недійсною.';
 

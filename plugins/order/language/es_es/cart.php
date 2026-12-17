@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['Cart.!error.cart_stale'] = 'Tu carrito ha cambiado desde que se cargó esta página. Revísalo e inténtalo de nuevo.';
 $lang['Cart.!error.coupon_applied'] = 'No se ha podido aplicar el cupón.';
 $lang['Cart.!success.all_items_removed'] = 'Todos los artículos han sido eliminados de su cesta.';
 $lang['Cart.!success.coupon_applied'] = 'El cupón se ha aplicado correctamente.';

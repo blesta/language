@@ -1,0 +1,19 @@
+<?php
+/**
+ * Signup
+ *
+ * @package blesta
+ * @subpackage blesta.language.nl_nl
+ * @copyright Copyright (c) 2026, Phillips Data, Inc.
+ * @license http://www.blesta.com/license/ The Blesta License Agreement
+ * @link http://www.blesta.com/ Blesta
+ */
+
+$lang['Signup.index.header_login'] = 'Inloggen';
+$lang['Signup.index.header_login_or_signup'] = 'Registreer of log in';
+$lang['Signup.index.heading_authentication'] = 'Authenticatie';
+$lang['Signup.index.heading_billing'] = 'Factuurgegevens';
+$lang['Signup.index.heading_contact'] = 'Contactgegevens';
+$lang['Signup.index.heading_settings'] = 'Extra instellingen';
+$lang['Signup.index.link_resetpassword'] = 'Mijn wachtwoord opnieuw instellen';
+

@@ -30,6 +30,7 @@ $lang['Transactions.!error.name.length'] = 'Nimen pituus ei saa ylittää 32 mer
 $lang['Transactions.!error.parent_transaction_id.length'] = 'Ylätason tapahtuman tunnisteen pituus ei saa ylittää 128 merkkiä.';
 $lang['Transactions.!error.reference_id.length'] = 'Viitetunnuksen pituus ei saa ylittää 128 merkkiä.';
 $lang['Transactions.!error.status.format'] = 'Virheellinen tapahtuman tila.';
+$lang['Transactions.!error.transaction_id.client_matches'] = 'Laskujen summia ei voitu kohdistaa, koska yksi tai useampi lasku ei kuulu kyseisen tapahtuman asiakkaalle.';
 $lang['Transactions.!error.transaction_id.currency_matches'] = 'Laskun summia ei voitu kirjata, koska ne eivät vastaa tapahtuman valuuttaa.';
 $lang['Transactions.!error.transaction_id.exists'] = 'Virheellinen tapahtumatunnus.';
 $lang['Transactions.!error.transaction_id.length'] = 'Transaktiotunnuksen pituus ei saa ylittää 128 merkkiä.';

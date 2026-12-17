@@ -10,4 +10,5 @@
  */
 
 $lang['OrderFormController.!notice.items_removed'] = 'Joitakin tuotteita on poistettu ostoskoristasi pakkausrajoitusten vuoksi';
+$lang['OrderFormController.domain_group.name'] = 'Verkkotunnukset';
 

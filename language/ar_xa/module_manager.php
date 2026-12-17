@@ -21,5 +21,6 @@ $lang['ModuleManager.!error.module_rows[].valid'] = 'لا ينتمي صف أو �
 $lang['ModuleManager.!error.name.empty'] = 'يجب تحديد اسم للمجموعة.';
 $lang['ModuleManager.!error.name.valid'] = 'الاسم غير صالح.';
 $lang['ModuleManager.!error.type_id.valid'] = 'معرّف النوع غير صالح.';
+$lang['ModuleManager.!error.upgrade.exception'] = 'تعذر ترقية الوحدة النمطية « %1$s » للشركة رقم%2$s: %3$s';
 $lang['ModuleManager.!error.version.valid'] = 'الإصدار غير صالح.';
 

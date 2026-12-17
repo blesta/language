@@ -47,6 +47,7 @@ $lang['Services.!error.prorate.format'] = 'Suhteellisen jakamisen käyttö on m�
 $lang['Services.!error.qty.available'] = 'Määräraja on saavutettu. Valitse mahdollisuuksien mukaan pienempi määrä.';
 $lang['Services.!error.qty.format'] = 'Määrän on oltava luku.';
 $lang['Services.!error.qty.length'] = 'Määrän pituus ei saa ylittää 10 merkkiä.';
+$lang['Services.!error.qty.min'] = 'Määrän on oltava vähintään 1.';
 $lang['Services.!error.service_id.exists'] = 'Virheellinen palvelutunnus.';
 $lang['Services.!error.service_id.has_children'] = 'Tätä palvelua ei voi poistaa, koska sillä on alipalveluita. Peruuta tai poista nämä palvelut ja yritä uudelleen.';
 $lang['Services.!error.status.format'] = 'Virheellinen tila.';

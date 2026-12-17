@@ -12,6 +12,7 @@
 $lang['AdminCompanyThemes.!error.import_file.missing'] = 'Vänligen ladda upp ett tema att importera.';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_admin'] = 'Det importerade temat är inte ett admingränssnittstema.';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_client'] = 'Det importerade temat är inte ett kundgränssnittstema.';
+$lang['AdminCompanyThemes.!notice.theme_not_applied'] = 'Meridian-klientmallen tillämpar för närvarande inte temafärger eller anpassad CSS, så de färger och den anpassade CSS som anges här har ingen effekt i klientområdet. För att tillämpa dem aktiverar du ”Tillämpa temafärger och anpassad CSS” under <a href="%1$s">Utseende och känsla &gt; Mall</a>.';
 $lang['AdminCompanyThemes.!success.theme_added'] = 'Temat "%1$s" har lagts till framgångsrikt.';
 $lang['AdminCompanyThemes.!success.theme_deleted'] = 'Temat "%1$s" har raderats framgångsrikt.';
 $lang['AdminCompanyThemes.!success.theme_updated'] = 'Temat "%1$s" har uppdaterats framgångsrikt.';

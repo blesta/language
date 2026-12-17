@@ -10,7 +10,9 @@
  */
 
 $lang['Ispconfig.!error.account_limit_valid'] = 'Batas Akun harus dikosongkan (untuk akun tak terbatas) atau diatur ke nilai bilangan bulat.';
+$lang['Ispconfig.!error.api.client_not_found'] = 'Klien ISPConfig "%1$s" tidak dapat ditemukan.';
 $lang['Ispconfig.!error.api.internal'] = 'Terjadi kesalahan internal, atau server tidak merespons permintaan.';
+$lang['Ispconfig.!error.api.shared_client'] = 'Klien ISPConfig "%1$s" sedang digunakan oleh layanan lain, sehingga mengubah templat batasannya akan memengaruhi keduanya. Sebaiknya ubah batasannya di ISPConfig, atau ubah paketnya tanpa menggunakan modul tersebut.';
 $lang['Ispconfig.!error.host_name_valid'] = 'Nama Host tampaknya tidak valid.';
 $lang['Ispconfig.!error.ispconfig_domain.format'] = 'Masukkan nama domain yang valid, misalnya domain.com.';
 $lang['Ispconfig.!error.ispconfig_domain.test'] = 'Nama domain tidak boleh dimulai dengan \'test\'.';

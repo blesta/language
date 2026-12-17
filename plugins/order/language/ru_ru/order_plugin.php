@@ -14,6 +14,7 @@ $lang['AdminCompanyPlugins.settings.event.domains.disable'] = 'Это событ
 $lang['AdminCompanyPlugins.settings.event.domains.enable'] = 'Это событие запускается, когда TLD включается из Domain Manager.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatedomainscompanysettingsafter'] = 'Это событие запускается после обновления настроек компании Domain Manager.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatepricingafter'] = 'Это событие запускается после обновления цен на ДВУ.';
+$lang['OrderPlugin.!error.templates_move_failed'] = 'Переместите эти наборы шаблонов форм заказов вручную в папку « %2$s », иначе все формы заказов, использующие эти шаблоны, будут отображаться по умолчанию: %1$s.';
 $lang['OrderPlugin.action_staff_client.affiliates'] = 'Управление партнером';
 $lang['OrderPlugin.admin_affiliates.name'] = 'Аффилированные лица';
 $lang['OrderPlugin.admin_affiliates.payment_methods'] = 'Способы оплаты партнерских услуг';

@@ -87,6 +87,7 @@ $lang['Invoices.!line_item.service_setup_fee_description'] = '%1$s - %2$s Biaya 
 $lang['Invoices.!note_private.line_item'] = '- %1$s @ %2$s: %3$s';
 $lang['Invoices.!note_private.removed_lines'] = 'Item baris yang dihapus:';
 $lang['Invoices.!note_private.service_cancel_date'] = 'Layanan #%1$s dibatalkan %2$s.';
+$lang['Invoices.!note_private.service_cancel_renewal'] = 'Perpanjangan layanan #%1$s telah dihapus karena layanan tersebut akan dibatalkan %2$s.';
 $lang['Invoices.cache_methods.json'] = 'JSON';
 $lang['Invoices.cache_methods.json_pdf'] = 'JSON + PDF';
 $lang['Invoices.cache_methods.none'] = 'Tidak ada';

@@ -21,5 +21,6 @@ $lang['ModuleManager.!error.module_rows[].valid'] = 'Един или повеч�
 $lang['ModuleManager.!error.name.empty'] = 'Трябва да посочите име на групата.';
 $lang['ModuleManager.!error.name.valid'] = 'Името е невалидно.';
 $lang['ModuleManager.!error.type_id.valid'] = 'Типът ID е невалиден.';
+$lang['ModuleManager.!error.upgrade.exception'] = 'Не беше възможно актуализирането на модула „ %1$s “ за компания №%2$s: %3$s';
 $lang['ModuleManager.!error.version.valid'] = 'Версията е невалидна.';
 

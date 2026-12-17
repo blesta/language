@@ -87,6 +87,7 @@ $lang['Invoices.!line_item.service_setup_fee_description'] = '%1$s - %2$s Instä
 $lang['Invoices.!note_private.line_item'] = '- %1$s @ %2$s: %3$s';
 $lang['Invoices.!note_private.removed_lines'] = 'Borttagna radposter:';
 $lang['Invoices.!note_private.service_cancel_date'] = 'Tjänst #%1$s avbruten %2$s.';
+$lang['Invoices.!note_private.service_cancel_renewal'] = 'Förnyelse av tjänst nr%1$s har tagits bort eftersom tjänsten ska avslutas %2$s.';
 $lang['Invoices.cache_methods.json'] = 'JSON';
 $lang['Invoices.cache_methods.json_pdf'] = 'JSON + PDF';
 $lang['Invoices.cache_methods.none'] = 'Ingen';

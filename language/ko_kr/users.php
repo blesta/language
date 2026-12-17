@@ -19,7 +19,9 @@ $lang['Users.!error.new_password.format_any_no_space'] = '비밀번호는 %1$s �
 $lang['Users.!error.new_password.format_custom'] = '비밀번호가 요구 사항을 충족하지 않습니다: %2$s';
 $lang['Users.!error.new_password.format_num'] = '비밀번호는 %1$s 자 이상이어야 하며 숫자만 포함해야 합니다.';
 $lang['Users.!error.new_password.matches'] = '비밀번호가 일치하지 않습니다.';
+$lang['Users.!error.otp.attempts'] = '일회용 비밀번호 입력 실패 횟수가 너무 많이 감지되었습니다.';
 $lang['Users.!error.otp.auth'] = '입력한 일회용 비밀번호가 유효하지 않습니다. 최대 길이는 16자입니다.';
+$lang['Users.!error.otp.resend'] = '현재 새로운 인증 코드를 보내드릴 수 없습니다. 잠시 기다린 후 다시 시도해 주세요.';
 $lang['Users.!error.password_requirement.digit'] = '숫자';
 $lang['Users.!error.password_requirement.length_between'] = '%1$s 와 %2$s 문자 사이';
 $lang['Users.!error.password_requirement.length_exact'] = '정확히 %1$s 문자';
@@ -38,4 +40,6 @@ $lang['Users.!error.username.auth'] = '해당 사용자/비밀번호 조합과 �
 $lang['Users.!error.username.company'] = '이 위치에서는 로그인할 수 있는 권한이 없습니다.';
 $lang['Users.!error.username.empty'] = '사용자 아이디를 입력하세요.';
 $lang['Users.!error.username.unique'] = '해당 사용자 아이디는 이미 도용되었습니다.';
+$lang['Users.account_security.device'] = '%1$s ~에 %2$s';
+$lang['Users.account_security.unknown'] = '알 수 없음';
 

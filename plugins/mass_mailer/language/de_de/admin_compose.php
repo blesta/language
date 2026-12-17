@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['AdminCompose.!error.draft_changed'] = 'Die E-Mail-Nachricht hat sich seit dem Laden dieser Vorschau geändert. Bitte überprüfen Sie die aktualisierte Vorschau, bevor Sie die E-Mail versenden.';
 $lang['AdminCompose.!error.parse_error'] = 'Fehler beim Parsen der Vorlage: %1$s';
 $lang['AdminCompose.!tooltip.log'] = 'Wenn diese Option aktiviert ist, werden alle gesendeten E-Mails in Blesta protokolliert.';
 $lang['AdminCompose.index.boxtitle'] = 'Mail verfassen';
@@ -23,6 +24,9 @@ $lang['AdminCompose.index.heading_client_tags'] = 'Kunden-Tags';
 $lang['AdminCompose.index.heading_service_tags'] = 'Service-Tags';
 $lang['AdminCompose.index.link_back'] = 'Zurück';
 $lang['AdminCompose.index.page_title'] = 'Massenmailer > Verfassen';
+$lang['AdminCompose.index.text_copied'] = 'Kopiert';
+$lang['AdminCompose.index.text_copy_tag'] = 'Tag in die Zwischenablage kopieren';
+$lang['AdminCompose.index.text_tags'] = 'Verfügbare Tags';
 $lang['AdminCompose.index.text.note'] = 'Wenn keine Textversion eingestellt ist, wird sie automatisch aus der HTML-Version generiert.';
 $lang['AdminCompose.preview.boxtitle'] = 'Vorschau Mailing';
 $lang['AdminCompose.preview.email_total'] = 'Gesamtzahl der per E-Mail zu versendenden Kontakte: %1$s';

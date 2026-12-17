@@ -19,7 +19,9 @@ $lang['Users.!error.new_password.format_any_no_space'] = 'הסיסמה חייב�
 $lang['Users.!error.new_password.format_custom'] = 'הסיסמה אינה עומדת בדרישות: %2$s';
 $lang['Users.!error.new_password.format_num'] = 'הסיסמה חייבת להכיל לפחות %1$s תווים ולהכיל מספרים בלבד.';
 $lang['Users.!error.new_password.matches'] = 'הסיסמאות אינן תואמות.';
+$lang['Users.!error.otp.attempts'] = 'זוהו יותר מדי ניסיונות כושלים להזנת סיסמה חד-פעמית.';
 $lang['Users.!error.otp.auth'] = 'הסיסמה החד-פעמית שהוזנה אינה חוקית. האורך המרבי הוא 16 תווים';
+$lang['Users.!error.otp.resend'] = 'לא ניתן לשלוח קוד אימות חדש כרגע. אנא המתן דקה לפני שתנסה שוב.';
 $lang['Users.!error.password_requirement.digit'] = 'ספרה';
 $lang['Users.!error.password_requirement.length_between'] = 'בין התווים %1$s ו- %2$s ';
 $lang['Users.!error.password_requirement.length_exact'] = 'בדיוק %1$s תווים';
@@ -38,4 +40,6 @@ $lang['Users.!error.username.auth'] = 'לא נמצאו תוצאות עבור ש�
 $lang['Users.!error.username.company'] = 'אין לך הרשאה להתחבר במיקום זה.';
 $lang['Users.!error.username.empty'] = 'אנא הזן שם משתמש.';
 $lang['Users.!error.username.unique'] = 'שם המשתמש הזה כבר תפוס.';
+$lang['Users.account_security.device'] = '%1$s על %2$s';
+$lang['Users.account_security.unknown'] = 'לא ידוע';
 

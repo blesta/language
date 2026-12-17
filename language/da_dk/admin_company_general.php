@@ -71,11 +71,14 @@ $lang['AdminCompanyGeneral.humanverification.field_captcha_enabled_forms_client_
 $lang['AdminCompanyGeneral.humanverification.field_captcha_internalcaptcha'] = 'Intern Captcha';
 $lang['AdminCompanyGeneral.humanverification.field_captcha_none'] = 'Ingen';
 $lang['AdminCompanyGeneral.humanverification.field_captcha_recaptcha'] = 'reCaptcha';
+$lang['AdminCompanyGeneral.humanverification.field_login_ip_verification'] = 'Kræv en e-mail-bekræftelseskode ved login fra nye IP-adresser';
 $lang['AdminCompanyGeneral.humanverification.field_recaptcha_pub_key'] = 'reCaptcha-webstedsnøgle';
 $lang['AdminCompanyGeneral.humanverification.field_recaptcha_shared_key'] = 'reCaptcha delt nøgle';
 $lang['AdminCompanyGeneral.humanverification.field_submit'] = 'Opdater indstillinger';
 $lang['AdminCompanyGeneral.humanverification.heading_captcha_provider'] = 'Captcha-udbyder';
 $lang['AdminCompanyGeneral.humanverification.heading_enabled_forms'] = 'Aktiverede formularer';
+$lang['AdminCompanyGeneral.humanverification.heading_login_verification'] = 'Login-bekræftelse';
+$lang['AdminCompanyGeneral.humanverification.note_login_ip_verification'] = 'Gælder for medarbejdere, kunder og kontakter, der ikke har tofaktorautentificering. Der sendes en kode sammen med e-mailen om kontosikkerhed, og denne skal indtastes for at fuldføre login.';
 $lang['AdminCompanyGeneral.international.boxtitle_international'] = 'Internationalisering';
 $lang['AdminCompanyGeneral.international.confirm_install'] = 'Er du sikker på, at du vil installere sproget %1$s?';
 $lang['AdminCompanyGeneral.international.confirm_uninstall'] = 'Er du sikker på, at du vil afinstallere sproget %1$s? Dette sprog vil blive afinstalleret, og alle e-mailskabeloner på dette sprog vil blive slettet permanent.';

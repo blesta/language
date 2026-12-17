@@ -14,6 +14,7 @@ $lang['AdminCompanyPlugins.settings.event.domains.disable'] = 'אירוע זה �
 $lang['AdminCompanyPlugins.settings.event.domains.enable'] = 'אירוע זה מופעל כאשר סיומת TLD מופעלת ממנהל הדומיינים.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatedomainscompanysettingsafter'] = 'אירוע זה מופעל לאחר עדכון הגדרות החברה במנהל הדומיינים.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatepricingafter'] = 'אירוע זה מופעל לאחר עדכון מחירו של TLD.';
+$lang['OrderPlugin.!error.templates_move_failed'] = 'העבר את חבילות התבניות של טפסי ההזמנה הללו באופן ידני לכתובת %2$s, אחרת כל טופס הזמנה המשתמש בהן ישתמש בתבנית ברירת המחדל: %1$s.';
 $lang['OrderPlugin.action_staff_client.affiliates'] = 'ניהול תוכנית השותפים';
 $lang['OrderPlugin.admin_affiliates.name'] = 'שותפים';
 $lang['OrderPlugin.admin_affiliates.payment_methods'] = 'אמצעי תשלום לשותפים';

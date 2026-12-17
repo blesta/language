@@ -12,6 +12,7 @@
 $lang['AdminCompanyThemes.!error.import_file.missing'] = 'Upload venligst et tema til import.';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_admin'] = 'Det importerede tema er ikke et admin interface-tema.';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_client'] = 'Det importerede tema er ikke et klientgrænsefladetema.';
+$lang['AdminCompanyThemes.!notice.theme_not_applied'] = 'Meridian-klientskabelonen anvender i øjeblikket ikke temafarver eller brugerdefineret CSS, så de farver og den brugerdefinerede CSS, der er angivet her, har ingen effekt i klientområdet. For at anvende dem skal du aktivere »Anvend temafarver og brugerdefineret CSS« under <a href="%1$s">Udseende &gt; Skabelon</a>.';
 $lang['AdminCompanyThemes.!success.theme_added'] = 'Temaet "%1$s" er blevet tilføjet.';
 $lang['AdminCompanyThemes.!success.theme_deleted'] = 'Temaet "%1$s" er blevet slettet.';
 $lang['AdminCompanyThemes.!success.theme_updated'] = 'Temaet "%1$s" er blevet opdateret.';

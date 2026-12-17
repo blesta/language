@@ -10,4 +10,5 @@
  */
 
 $lang['OrderFormController.!notice.items_removed'] = 'Unele articole au fost scoase din coșul dvs. din cauza restricțiilor de ambalare';
+$lang['OrderFormController.domain_group.name'] = 'Domenii';
 

@@ -16,6 +16,7 @@ $lang['Affiliates.index.boxtitle_affiliates'] = 'Affiliate-Übersicht';
 $lang['Affiliates.index.commission_type'] = 'Auszahlungsstufe';
 $lang['Affiliates.index.conversion_fraction'] = '%1$s/%2$s im Durchschnitt';
 $lang['Affiliates.index.conversion_rate'] = 'Umrechnungskurs';
+$lang['Affiliates.index.copy_referral_link'] = 'In die Zwischenablage kopieren';
 $lang['Affiliates.index.field.commission_fixed'] = '%1$s einmalig für jede fällige Empfehlung';
 $lang['Affiliates.index.field.commission_percentage'] = '%1$s von jeder fälligen Überweisung';
 $lang['Affiliates.index.inactive'] = 'Dieser Partner wurde als inaktiv markiert.';

@@ -12,6 +12,7 @@
 $lang['AdminCompanyThemes.!error.import_file.missing'] = 'אנא העלה ערכת נושא לייבוא.';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_admin'] = 'הערכת העיצוב שיובאה אינה ערכת עיצוב לממשק הניהול.';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_client'] = 'הערכת העיצוב המיובאת אינה ערכת עיצוב לממשק המשתמש.';
+$lang['AdminCompanyThemes.!notice.theme_not_applied'] = 'תבנית הלקוח של Meridian אינה מיישמת כרגע את צבעי העיצוב או את ה-CSS המותאם אישית, ולכן לצבעים ול-CSS המותאם אישית שהוגדרו כאן אין כל השפעה באזור הלקוח. כדי ליישם אותם, הפעל את האפשרות "החל צבעי עיצוב ו-CSS מותאם אישית" תחת <a href="%1$s">"מראה ותחושה" &gt; "תבנית</a>".';
 $lang['AdminCompanyThemes.!success.theme_added'] = 'הערכת העיצוב "%1$s" נוספה בהצלחה.';
 $lang['AdminCompanyThemes.!success.theme_deleted'] = 'הערכת העיצוב "%1$s" נמחקה בהצלחה.';
 $lang['AdminCompanyThemes.!success.theme_updated'] = 'הערכת העיצוב "%1$s" עודכנה בהצלחה.';

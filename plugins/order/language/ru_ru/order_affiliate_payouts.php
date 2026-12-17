@@ -18,6 +18,7 @@ $lang['OrderAffiliatePayouts.!error.payout_id.exists'] = 'Неверный ид�
 $lang['OrderAffiliatePayouts.!error.requested_amount.format'] = 'Запрашиваемая сумма должна быть числом.';
 $lang['OrderAffiliatePayouts.!error.requested_amount.valid'] = 'Запрашиваемая сумма выходит за пределы лимитов выплат.';
 $lang['OrderAffiliatePayouts.!error.requested_currency.length'] = 'Запрашиваемый код валюты должен состоять из 3 символов.';
+$lang['OrderAffiliatePayouts.!error.requested_currency.valid'] = 'Запрошенная валюта недоступна для вывода средств.';
 $lang['OrderAffiliatePayouts.!error.status.valid'] = 'Пожалуйста, выберите действительный статус выплаты.';
 $lang['OrderAffiliatePayouts.bell.payout_requested.message'] = '%1$s запросил выплату в размере %2$s';
 $lang['OrderAffiliatePayouts.bell.payout_requested.title'] = 'Запрашиваемая выплата';

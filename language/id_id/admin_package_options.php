@@ -10,6 +10,8 @@
  */
 
 $lang['AdminPackageOptions.!error.import_file.missing'] = 'Silakan unggah Opsi Paket untuk mengimpor.';
+$lang['AdminPackageOptions.!error.import_module.missing'] = 'Silakan pilih modul yang akan diimpor.';
+$lang['AdminPackageOptions.!error.import_module.not_found'] = 'Modul yang dipilih tidak memiliki opsi yang dapat diimpor.';
 $lang['AdminPackageOptions.!error.option_delete_in_use'] = 'Opsi paket tidak dapat dihapus karena satu atau beberapa nilainya sedang digunakan oleh layanan.';
 $lang['AdminPackageOptions.!error.value_image.type'] = 'Gambar nilai opsi harus berupa file JPEG, PNG, GIF, atau WebP.';
 $lang['AdminPackageOptions.!error.value_image.upload'] = 'Gambar nilai opsi tidak dapat diunggah.';
@@ -86,15 +88,21 @@ $lang['AdminPackageOptions.addgroup.field_addgroupsubmit'] = 'Membuat Grup';
 $lang['AdminPackageOptions.addgroup.field_description'] = 'Deskripsi';
 $lang['AdminPackageOptions.addgroup.field_import_file'] = 'Impor File';
 $lang['AdminPackageOptions.addgroup.field_importgroupsubmit'] = 'Grup Impor';
+$lang['AdminPackageOptions.addgroup.field_importmodulesubmit'] = 'Impor dari Modul';
+$lang['AdminPackageOptions.addgroup.field_module'] = 'Modul';
 $lang['AdminPackageOptions.addgroup.field_name'] = 'Nama';
 $lang['AdminPackageOptions.addgroup.heading_basic'] = 'Dasar';
 $lang['AdminPackageOptions.addgroup.heading_import'] = 'Grup Impor';
+$lang['AdminPackageOptions.addgroup.heading_import_file'] = 'Impor dari Berkas';
+$lang['AdminPackageOptions.addgroup.heading_import_module'] = 'Impor dari Modul';
 $lang['AdminPackageOptions.addgroup.heading_packages'] = 'Paket Keanggotaan';
 $lang['AdminPackageOptions.addgroup.page_title'] = 'Grup Opsi Paket Baru';
 $lang['AdminPackageOptions.addgroup.tab_add'] = 'Tambah Grup';
 $lang['AdminPackageOptions.addgroup.tab_import'] = 'Grup Impor';
 $lang['AdminPackageOptions.addgroup.text_availablepackages'] = 'Paket yang Tersedia';
+$lang['AdminPackageOptions.addgroup.text_import_module_info'] = 'Pilih sebuah modul untuk mengimpor opsi-opsi yang dapat dikonfigurasi secara otomatis sebagai grup baru.';
 $lang['AdminPackageOptions.addgroup.text_memberpackages'] = 'Paket Anggota';
+$lang['AdminPackageOptions.addgroup.text_no_modules'] = 'Tidak ada modul dengan opsi yang dapat dikonfigurasi yang tersedia.';
 $lang['AdminPackageOptions.edit.boxtitle_editoption'] = 'Opsi Paket Pembaruan';
 $lang['AdminPackageOptions.edit.categorylink_editoption'] = 'Tambahkan Opsi Tambahan';
 $lang['AdminPackageOptions.edit.field_addable'] = 'Klien dapat Menambahkan';

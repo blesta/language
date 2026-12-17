@@ -30,6 +30,7 @@ $lang['Transactions.!error.name.length'] = 'Дължината на името �
 $lang['Transactions.!error.parent_transaction_id.length'] = 'Дължината на идентификатора на родителската транзакция не може да надвишава 128 символа.';
 $lang['Transactions.!error.reference_id.length'] = 'Дължината на референтния идентификатор не може да надвишава 128 символа.';
 $lang['Transactions.!error.status.format'] = 'Невалиден статус на транзакцията.';
+$lang['Transactions.!error.transaction_id.client_matches'] = 'Сумите по фактурите не можаха да бъдат приложени, тъй като една или повече фактури не се отнасят към клиента на транзакцията.';
 $lang['Transactions.!error.transaction_id.currency_matches'] = 'Сумите по фактурата не могат да бъдат приложени, тъй като не съответстват на валутата на транзакцията.';
 $lang['Transactions.!error.transaction_id.exists'] = 'Невалиден идентификатор на транзакцията.';
 $lang['Transactions.!error.transaction_id.length'] = 'Дължината на идентификатора на транзакцията не може да надвишава 128 символа.';

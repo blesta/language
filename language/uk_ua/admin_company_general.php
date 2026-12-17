@@ -71,11 +71,14 @@ $lang['AdminCompanyGeneral.humanverification.field_captcha_enabled_forms_client_
 $lang['AdminCompanyGeneral.humanverification.field_captcha_internalcaptcha'] = 'Внутрішнє введення капчі';
 $lang['AdminCompanyGeneral.humanverification.field_captcha_none'] = 'Ні.';
 $lang['AdminCompanyGeneral.humanverification.field_captcha_recaptcha'] = 'reCaptcha';
+$lang['AdminCompanyGeneral.humanverification.field_login_ip_verification'] = 'Вимагати код підтвердження електронної пошти для входу з нових IP-адрес';
 $lang['AdminCompanyGeneral.humanverification.field_recaptcha_pub_key'] = 'reCaptcha Site Key';
 $lang['AdminCompanyGeneral.humanverification.field_recaptcha_shared_key'] = 'reCaptcha Shared Key';
 $lang['AdminCompanyGeneral.humanverification.field_submit'] = 'Оновлення налаштувань';
 $lang['AdminCompanyGeneral.humanverification.heading_captcha_provider'] = 'Постачальник капчі';
 $lang['AdminCompanyGeneral.humanverification.heading_enabled_forms'] = 'Увімкнені форми';
+$lang['AdminCompanyGeneral.humanverification.heading_login_verification'] = 'Перевірка облікового запису';
+$lang['AdminCompanyGeneral.humanverification.note_login_ip_verification'] = 'Це стосується співробітників, клієнтів та контактів, які не використовують двофакторну автентифікацію. Код надсилається у листі «Безпека облікового запису» і його необхідно ввести для завершення входу в систему.';
 $lang['AdminCompanyGeneral.international.boxtitle_international'] = 'Інтернаціоналізація';
 $lang['AdminCompanyGeneral.international.confirm_install'] = 'Ви впевнені, що хочете встановити мову %1$s?';
 $lang['AdminCompanyGeneral.international.confirm_uninstall'] = 'Ви впевнені, що хочете видалити мову %1$s? Цю мову буде деінстальовано, а всі шаблони цією мовою буде видалено назавжди.';

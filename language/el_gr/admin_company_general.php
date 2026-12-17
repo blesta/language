@@ -71,11 +71,14 @@ $lang['AdminCompanyGeneral.humanverification.field_captcha_enabled_forms_client_
 $lang['AdminCompanyGeneral.humanverification.field_captcha_internalcaptcha'] = 'Εσωτερικό Captcha';
 $lang['AdminCompanyGeneral.humanverification.field_captcha_none'] = 'Κανένα';
 $lang['AdminCompanyGeneral.humanverification.field_captcha_recaptcha'] = 'reCaptcha';
+$lang['AdminCompanyGeneral.humanverification.field_login_ip_verification'] = 'Απαιτείται κωδικός επαλήθευσης μέσω email για συνδέσεις από νέες διευθύνσεις IP';
 $lang['AdminCompanyGeneral.humanverification.field_recaptcha_pub_key'] = 'Κλειδί ιστότοπου reCaptcha';
 $lang['AdminCompanyGeneral.humanverification.field_recaptcha_shared_key'] = 'reCaptcha Κοινόχρηστο κλειδί';
 $lang['AdminCompanyGeneral.humanverification.field_submit'] = 'Ενημέρωση ρυθμίσεων';
 $lang['AdminCompanyGeneral.humanverification.heading_captcha_provider'] = 'Πάροχος Captcha';
 $lang['AdminCompanyGeneral.humanverification.heading_enabled_forms'] = 'Ενεργοποιημένες φόρμες';
+$lang['AdminCompanyGeneral.humanverification.heading_login_verification'] = 'Επαλήθευση σύνδεσης';
+$lang['AdminCompanyGeneral.humanverification.note_login_ip_verification'] = 'Ισχύει για το προσωπικό, τους πελάτες και τους επαφές που δεν διαθέτουν έλεγχο ταυτότητας δύο παραγόντων. Μαζί με το email «Ασφάλεια λογαριασμού» αποστέλλεται ένας κωδικός, ο οποίος πρέπει να εισαχθεί για να ολοκληρωθεί η σύνδεση.';
 $lang['AdminCompanyGeneral.international.boxtitle_international'] = 'Διεθνοποίηση';
 $lang['AdminCompanyGeneral.international.confirm_install'] = 'Είστε σίγουροι ότι θέλετε να εγκαταστήσετε τη γλώσσα %1$s;';
 $lang['AdminCompanyGeneral.international.confirm_uninstall'] = 'Σίγουρα θέλετε να απεγκαταστήσετε τη γλώσσα %1$s; Αυτή η γλώσσα θα απεγκατασταθεί και όλα τα πρότυπα email σε αυτή τη γλώσσα θα διαγραφούν οριστικά.';

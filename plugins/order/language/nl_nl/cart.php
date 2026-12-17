@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['Cart.!error.cart_stale'] = 'Je winkelmandje is gewijzigd sinds deze pagina is geladen. Controleer de inhoud ervan en probeer het nog eens.';
 $lang['Cart.!error.coupon_applied'] = 'De coupon kon niet worden toegepast.';
 $lang['Cart.!success.all_items_removed'] = 'Alle artikelen zijn uit je winkelwagentje verwijderd.';
 $lang['Cart.!success.coupon_applied'] = 'De coupon is succesvol toegepast.';

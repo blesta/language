@@ -18,6 +18,7 @@ $lang['OrderAffiliatePayouts.!error.payout_id.exists'] = 'Невірний ід�
 $lang['OrderAffiliatePayouts.!error.requested_amount.format'] = 'Запитувана сума повинна бути числом.';
 $lang['OrderAffiliatePayouts.!error.requested_amount.valid'] = 'Запитувана сума перевищує ліміт виплат.';
 $lang['OrderAffiliatePayouts.!error.requested_currency.length'] = 'Код валюти, що запитується, повинен складатися з 3 символів.';
+$lang['OrderAffiliatePayouts.!error.requested_currency.valid'] = 'Зазначена валюта недоступна для виплат.';
 $lang['OrderAffiliatePayouts.!error.status.valid'] = 'Будь ласка, оберіть дійсний статус виплати.';
 $lang['OrderAffiliatePayouts.bell.payout_requested.message'] = '%1$s запросив виплату в розмірі %2$s';
 $lang['OrderAffiliatePayouts.bell.payout_requested.title'] = 'Запит на виплату';

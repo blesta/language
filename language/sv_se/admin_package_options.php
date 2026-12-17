@@ -10,6 +10,8 @@
  */
 
 $lang['AdminPackageOptions.!error.import_file.missing'] = 'Vänligen ladda upp ett paketalternativ för import.';
+$lang['AdminPackageOptions.!error.import_module.missing'] = 'Välj en modul att importera från.';
+$lang['AdminPackageOptions.!error.import_module.not_found'] = 'Den valda modulen innehåller inga alternativ som kan importeras.';
 $lang['AdminPackageOptions.!error.option_delete_in_use'] = 'Paketalternativet kan inte tas bort eftersom ett eller flera av dess värden används av en tjänst.';
 $lang['AdminPackageOptions.!error.value_image.type'] = 'Bilden med alternativvärdet måste vara en JPEG-, PNG-, GIF- eller WebP-fil.';
 $lang['AdminPackageOptions.!error.value_image.upload'] = 'Bilden av optionsvärdet kunde inte laddas upp.';
@@ -86,15 +88,21 @@ $lang['AdminPackageOptions.addgroup.field_addgroupsubmit'] = 'Skapa grupp';
 $lang['AdminPackageOptions.addgroup.field_description'] = 'Beskrivning';
 $lang['AdminPackageOptions.addgroup.field_import_file'] = 'Importera fil';
 $lang['AdminPackageOptions.addgroup.field_importgroupsubmit'] = 'Importgrupp';
+$lang['AdminPackageOptions.addgroup.field_importmodulesubmit'] = 'Importera från modul';
+$lang['AdminPackageOptions.addgroup.field_module'] = 'Modul';
 $lang['AdminPackageOptions.addgroup.field_name'] = 'Namn';
 $lang['AdminPackageOptions.addgroup.heading_basic'] = 'Grundläggande';
 $lang['AdminPackageOptions.addgroup.heading_import'] = 'Importgrupp';
+$lang['AdminPackageOptions.addgroup.heading_import_file'] = 'Importera från fil';
+$lang['AdminPackageOptions.addgroup.heading_import_module'] = 'Importera från modul';
 $lang['AdminPackageOptions.addgroup.heading_packages'] = 'Paketmedlemskap';
 $lang['AdminPackageOptions.addgroup.page_title'] = 'Tillvalsgrupp för nytt paket';
 $lang['AdminPackageOptions.addgroup.tab_add'] = 'Lägg till grupp';
 $lang['AdminPackageOptions.addgroup.tab_import'] = 'Importgrupp';
 $lang['AdminPackageOptions.addgroup.text_availablepackages'] = 'Tillgängliga paket';
+$lang['AdminPackageOptions.addgroup.text_import_module_info'] = 'Välj en modul för att automatiskt importera dess konfigurerbara alternativ som en ny grupp.';
 $lang['AdminPackageOptions.addgroup.text_memberpackages'] = 'Medlemspaket';
+$lang['AdminPackageOptions.addgroup.text_no_modules'] = 'Det finns inga moduler med konfigurerbara alternativ.';
 $lang['AdminPackageOptions.edit.boxtitle_editoption'] = 'Alternativ för uppdateringspaket';
 $lang['AdminPackageOptions.edit.categorylink_editoption'] = 'Lägg till ytterligare alternativ';
 $lang['AdminPackageOptions.edit.field_addable'] = 'Kunden kan lägga till';

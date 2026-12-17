@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['AdminCompose.!error.draft_changed'] = 'З моменту завантаження цього попереднього перегляду змістилися дані розсилки. Перед відправленням, будь ласка, перегляньте оновлений попередній перегляд.';
 $lang['AdminCompose.!error.parse_error'] = 'Помилка розбору шаблону: %1$s';
 $lang['AdminCompose.!tooltip.log'] = 'Якщо позначено, всі імейли, які ви надсилаєте, будуть реєструватися в Blesta.';
 $lang['AdminCompose.index.boxtitle'] = 'Створювати пошту';
@@ -23,6 +24,9 @@ $lang['AdminCompose.index.heading_client_tags'] = 'Теги клієнтів';
 $lang['AdminCompose.index.heading_service_tags'] = 'Теги послуг';
 $lang['AdminCompose.index.link_back'] = 'Назад';
 $lang['AdminCompose.index.page_title'] = 'Поштовик > Створити';
+$lang['AdminCompose.index.text_copied'] = 'Скопійовано';
+$lang['AdminCompose.index.text_copy_tag'] = 'Скопіювати тег у буфер обміну';
+$lang['AdminCompose.index.text_tags'] = 'Доступні теги';
 $lang['AdminCompose.index.text.note'] = 'Якщо текстова версія не задана, вона буде автоматично згенерована з HTML-версії.';
 $lang['AdminCompose.preview.boxtitle'] = 'Попередній перегляд розсилки';
 $lang['AdminCompose.preview.email_total'] = 'Всього контактів, які будуть надіслані: %1$s';

@@ -47,5 +47,6 @@ $lang['AdminFilter.index.form.service_statuses'] = 'Status Layanan';
 $lang['AdminFilter.index.heading.client_filters'] = 'Opsi Penyaringan Klien';
 $lang['AdminFilter.index.heading.service_filters'] = 'Opsi Penyaringan Layanan';
 $lang['AdminFilter.index.page_title'] = 'Pengirim Massal > Filter';
+$lang['AdminFilter.index.text.package_keyboard_hint'] = 'Klik atau gunakan tombol panah untuk memilih paket, tombol Spasi untuk memilih lebih dari satu, dan tombol Enter atau tombol panah untuk memindahkan paket-paket tersebut antar daftar.';
 $lang['AdminFilter.text.all'] = 'Semua';
 

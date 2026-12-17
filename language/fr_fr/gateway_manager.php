@@ -15,5 +15,6 @@ $lang['GatewayManager.!error.currencies.not_default'] = 'Cette passerelle est ut
 $lang['GatewayManager.!error.currencies[].exists'] = 'Au moins une devise n\'est pas acceptée par cette passerelle.';
 $lang['GatewayManager.!error.currencies[].in_use'] = 'Au moins une devise est actuellement utilisée par une autre passerelle.';
 $lang['GatewayManager.!error.name.valid'] = 'Le nom n\'est pas valide.';
+$lang['GatewayManager.!error.upgrade.exception'] = 'La mise à niveau de la passerelle %1$s n\'a pas pu être effectuée pour l\'entreprise n°%2$s: %3$s';
 $lang['GatewayManager.!error.version.valid'] = 'La version n\'est pas valide.';
 

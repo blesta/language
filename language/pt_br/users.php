@@ -19,7 +19,9 @@ $lang['Users.!error.new_password.format_any_no_space'] = 'A senha deve ter no m�
 $lang['Users.!error.new_password.format_custom'] = 'A senha não atende aos requisitos: %2$s';
 $lang['Users.!error.new_password.format_num'] = 'A senha deve ter no mínimo %1$s caracteres e conter apenas números.';
 $lang['Users.!error.new_password.matches'] = 'As senhas não correspondem.';
+$lang['Users.!error.otp.attempts'] = 'Foram detectadas muitas tentativas malsucedidas de senha de uso único.';
 $lang['Users.!error.otp.auth'] = 'A senha de uso único inserida é inválida. O comprimento máximo é de 16 caracteres';
+$lang['Users.!error.otp.resend'] = 'Não é possível enviar um novo código de verificação neste momento. Aguarde um minuto antes de tentar novamente.';
 $lang['Users.!error.password_requirement.digit'] = 'dígito';
 $lang['Users.!error.password_requirement.length_between'] = 'entre os caracteres %1$s e %2$s ';
 $lang['Users.!error.password_requirement.length_exact'] = 'exatamente %1$s caracteres';
@@ -38,4 +40,6 @@ $lang['Users.!error.username.auth'] = 'Não foram encontradas correspondências 
 $lang['Users.!error.username.company'] = 'Você não está autorizado a fazer login neste local.';
 $lang['Users.!error.username.empty'] = 'Digite um nome de usuário.';
 $lang['Users.!error.username.unique'] = 'Esse nome de usuário já foi usado.';
+$lang['Users.account_security.device'] = '%1$s em %2$s';
+$lang['Users.account_security.unknown'] = 'Desconhecido';
 

@@ -19,7 +19,9 @@ $lang['Users.!error.new_password.format_any_no_space'] = 'Het wachtwoord moet mi
 $lang['Users.!error.new_password.format_custom'] = 'Wachtwoord voldoet niet aan de vereisten: %2$s';
 $lang['Users.!error.new_password.format_num'] = 'Het wachtwoord moet uit minstens %1$s tekens bestaan en alleen getallen bevatten.';
 $lang['Users.!error.new_password.matches'] = 'De wachtwoorden komen niet overeen.';
+$lang['Users.!error.otp.attempts'] = 'Er zijn te veel mislukte pogingen met een eenmalig wachtwoord gedetecteerd.';
 $lang['Users.!error.otp.auth'] = 'Het ingevoerde eenmalige wachtwoord is ongeldig. De maximale lengte is 16 tekens.';
+$lang['Users.!error.otp.resend'] = 'Er kan op dit moment geen nieuwe verificatiecode worden verzonden. Wacht even en probeer het dan opnieuw.';
 $lang['Users.!error.password_requirement.digit'] = 'cijfer';
 $lang['Users.!error.password_requirement.length_between'] = 'tussen %1$s en %2$s tekens';
 $lang['Users.!error.password_requirement.length_exact'] = 'precies %1$s tekens';
@@ -38,4 +40,6 @@ $lang['Users.!error.username.auth'] = 'Geen overeenkomsten gevonden voor die geb
 $lang['Users.!error.username.company'] = 'U bent niet gemachtigd om in te loggen op deze locatie.';
 $lang['Users.!error.username.empty'] = 'Voer een gebruikersnaam in.';
 $lang['Users.!error.username.unique'] = 'Die gebruikersnaam is al bezet.';
+$lang['Users.account_security.device'] = '%1$s op %2$s';
+$lang['Users.account_security.unknown'] = 'Onbekend';
 

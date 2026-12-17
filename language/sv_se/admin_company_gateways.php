@@ -9,9 +9,15 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['AdminCompanyGateways.!error.oauth_gateway_invalid'] = 'Porten för auktorisering finns inte.';
+$lang['AdminCompanyGateways.!error.oauth_not_supported'] = 'Gatewayen stöder inte auktorisering på detta sätt.';
+$lang['AdminCompanyGateways.!error.oauth_request_invalid'] = 'Auktoriseringsbegäran är ogiltig.';
 $lang['AdminCompanyGateways.!success.default_gateways_updated'] = 'Standardgateways för handlare har uppdaterats framgångsrikt.';
 $lang['AdminCompanyGateways.!success.installed'] = 'Gatewayen installerades framgångsrikt.';
 $lang['AdminCompanyGateways.!success.manage_updated'] = 'Gatewayen uppdaterades framgångsrikt.';
+$lang['AdminCompanyGateways.!success.oauth_cancelled'] = 'Den pågående auktoriseringen avbröts.';
+$lang['AdminCompanyGateways.!success.oauth_disconnected'] = 'Gatewayen har kopplats bort.';
+$lang['AdminCompanyGateways.!success.oauth_revocations_retried'] = 'Det tidigare anslutna kontot har kopplats bort.';
 $lang['AdminCompanyGateways.!success.uninstalled'] = 'Gatewayen har avinstallerats framgångsrikt.';
 $lang['AdminCompanyGateways.!success.upgraded'] = 'Gatewayen har uppgraderats framgångsrikt.';
 $lang['AdminCompanyGateways.!tab.available'] = 'Tillgänglig';
@@ -28,6 +34,8 @@ $lang['AdminCompanyGateways.available.text_merchant_none'] = 'Det finns inga til
 $lang['AdminCompanyGateways.available.text_merchantach'] = 'ACH';
 $lang['AdminCompanyGateways.available.text_merchantachform'] = 'ACH anpassad blankett';
 $lang['AdminCompanyGateways.available.text_merchantachoffsite'] = 'ACH utanför anläggningen';
+$lang['AdminCompanyGateways.available.text_merchantachstatus'] = 'ACH-status';
+$lang['AdminCompanyGateways.available.text_merchantachverification'] = 'ACH-verifiering';
 $lang['AdminCompanyGateways.available.text_merchantcc'] = 'Kreditkort';
 $lang['AdminCompanyGateways.available.text_merchantccform'] = 'Kreditkort anpassad blankett';
 $lang['AdminCompanyGateways.available.text_merchantccoffsite'] = 'Kreditkort utanför anläggningen';
@@ -40,6 +48,9 @@ $lang['AdminCompanyGateways.installed.btn_save'] = 'Uppdatering';
 $lang['AdminCompanyGateways.installed.btn_uninstall'] = 'Avinstallera';
 $lang['AdminCompanyGateways.installed.btn_upgrade'] = 'Uppgradering';
 $lang['AdminCompanyGateways.installed.confirm_uninstall'] = 'Är du säker på att du vill avinstallera denna gateway?';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite'] = 'Denna betalningsgateway lagrar betalningsuppgifterna på en extern plats, och de betalningskonton som lagrats på %1$s är kopplade till den. Om du installerar om gatewayen tilldelas den ett nytt ID, vilket innebär att dessa betalningskonton inte längre kommer att vara kopplade till den och att betalningarna kommer att misslyckas. Är du säker på att du vill avinstallera denna betalningsgateway?';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite_button'] = 'Avinstallera ändå';
+$lang['AdminCompanyGateways.installed.confirm_uninstall_offsite_title'] = 'Betalningskonton kommer att sluta fungera';
 $lang['AdminCompanyGateways.installed.heading_default_gateways'] = 'Standardportaler för handlare';
 $lang['AdminCompanyGateways.installed.heading_merchant'] = 'Köpman';
 $lang['AdminCompanyGateways.installed.heading_nonmerchant'] = 'Icke-kommersiell';
@@ -52,6 +63,8 @@ $lang['AdminCompanyGateways.installed.text_merchant_none'] = 'Det finns inga ins
 $lang['AdminCompanyGateways.installed.text_merchantach'] = 'ACH';
 $lang['AdminCompanyGateways.installed.text_merchantachform'] = 'ACH anpassad blankett';
 $lang['AdminCompanyGateways.installed.text_merchantachoffsite'] = 'ACH utanför anläggningen';
+$lang['AdminCompanyGateways.installed.text_merchantachstatus'] = 'ACH-status';
+$lang['AdminCompanyGateways.installed.text_merchantachverification'] = 'ACH-verifiering';
 $lang['AdminCompanyGateways.installed.text_merchantcc'] = 'Kreditkort';
 $lang['AdminCompanyGateways.installed.text_merchantccform'] = 'Kreditkort anpassad blankett';
 $lang['AdminCompanyGateways.installed.text_merchantccoffsite'] = 'Kreditkort utanför anläggningen';

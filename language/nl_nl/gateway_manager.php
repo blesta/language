@@ -15,5 +15,6 @@ $lang['GatewayManager.!error.currencies.not_default'] = 'Deze gateway wordt gebr
 $lang['GatewayManager.!error.currencies[].exists'] = 'Ten minste één valuta wordt niet geaccepteerd door deze gateway.';
 $lang['GatewayManager.!error.currencies[].in_use'] = 'Ten minste één valuta wordt momenteel gebruikt door een andere gateway.';
 $lang['GatewayManager.!error.name.valid'] = 'Naam is ongeldig.';
+$lang['GatewayManager.!error.upgrade.exception'] = 'De gateway %1$s kon niet worden geüpgraded voor bedrijf #%2$s: %3$s';
 $lang['GatewayManager.!error.version.valid'] = 'Versie is ongeldig.';
 

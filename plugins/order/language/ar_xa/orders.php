@@ -11,6 +11,7 @@
 
 $lang['Orders.!success.order_canceled'] = 'تم إلغاء الطلب بنجاح.';
 $lang['Orders.index.boxtitle_orders'] = 'سجل الطلبات';
+$lang['Orders.index.confirm_cancel'] = 'هل أنت متأكد من رغبتك في إلغاء هذا الطلب؟';
 $lang['Orders.index.heading_date_ordered'] = 'تاريخ الطلب';
 $lang['Orders.index.heading_invoice_number'] = 'رقم الفاتورة';
 $lang['Orders.index.heading_options'] = 'الإجراءات';
@@ -21,7 +22,7 @@ $lang['Orders.index.heading_total'] = 'الإجمالي';
 $lang['Orders.index.no_results'] = 'ليس لديك أي أوامر.';
 $lang['Orders.index.option_cancel'] = 'إلغاء';
 $lang['Orders.index.option_view'] = 'عرض';
-$lang['Orders.view.boxtitle_view_order'] = 'عرض الطلب';
+$lang['Orders.view.boxtitle_view_order'] = 'رقم الطلب #%1$s';
 $lang['Orders.view.field_back_order_history'] = 'العودة إلى سجل الطلبات';
 $lang['Orders.view.heading_amount'] = 'المبلغ';
 $lang['Orders.view.heading_applied'] = 'تطبيقي';
@@ -46,5 +47,6 @@ $lang['Orders.view.no_services'] = 'لا توجد خدمات مرتبطة بهذ
 $lang['Orders.view.no_transactions'] = 'لا توجد معاملات مرتبطة بهذا الطلب.';
 $lang['Orders.view.option_manage'] = 'الإدارة';
 $lang['Orders.view.option_view'] = 'عرض';
+$lang['Orders.view.page_title'] = 'رقم الطلب #%1$s';
 $lang['Orders.view.recurring_term'] = '%1$s %2$s @ %3$s';
 

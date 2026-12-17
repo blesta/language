@@ -30,6 +30,7 @@ $lang['Transactions.!error.name.length'] = 'Die Länge des Namens darf 32 Zeiche
 $lang['Transactions.!error.parent_transaction_id.length'] = 'Die Länge der Parent Transaction ID darf 128 Zeichen nicht überschreiten.';
 $lang['Transactions.!error.reference_id.length'] = 'Die Länge der Referenz-ID darf 128 Zeichen nicht überschreiten.';
 $lang['Transactions.!error.status.format'] = 'Ungültiger Transaktionsstatus.';
+$lang['Transactions.!error.transaction_id.client_matches'] = 'Die Rechnungsbeträge konnten nicht verrechnet werden, da eine oder mehrere Rechnungen nicht zum Kunden der Transaktion gehören.';
 $lang['Transactions.!error.transaction_id.currency_matches'] = 'Die Rechnungsbeträge konnten nicht übernommen werden, weil sie nicht mit der Währung der Transaktion übereinstimmen.';
 $lang['Transactions.!error.transaction_id.exists'] = 'Ungültige Transaktions-ID.';
 $lang['Transactions.!error.transaction_id.length'] = 'Die Länge der Transaktions-ID darf 128 Zeichen nicht überschreiten.';

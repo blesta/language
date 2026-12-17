@@ -10,6 +10,8 @@
  */
 
 $lang['AdminPackageOptions.!error.import_file.missing'] = 'Upload een pakketoptie om te importeren.';
+$lang['AdminPackageOptions.!error.import_module.missing'] = 'Kies een module waaruit u gegevens wilt importeren.';
+$lang['AdminPackageOptions.!error.import_module.not_found'] = 'De geselecteerde module bevat geen opties die kunnen worden geïmporteerd.';
 $lang['AdminPackageOptions.!error.option_delete_in_use'] = 'De pakketoptie kan niet verwijderd worden omdat een of meer van zijn waarden in gebruik zijn door een service.';
 $lang['AdminPackageOptions.!error.value_image.type'] = 'De afbeelding met optiewaarde moet een JPEG-, PNG-, GIF- of WebP-bestand zijn.';
 $lang['AdminPackageOptions.!error.value_image.upload'] = 'De afbeelding met de optiewaarde kon niet worden geüpload.';
@@ -86,15 +88,21 @@ $lang['AdminPackageOptions.addgroup.field_addgroupsubmit'] = 'Groep maken';
 $lang['AdminPackageOptions.addgroup.field_description'] = 'Beschrijving';
 $lang['AdminPackageOptions.addgroup.field_import_file'] = 'Bestand importeren';
 $lang['AdminPackageOptions.addgroup.field_importgroupsubmit'] = 'Groep importeren';
+$lang['AdminPackageOptions.addgroup.field_importmodulesubmit'] = 'Importeren vanuit module';
+$lang['AdminPackageOptions.addgroup.field_module'] = 'Module';
 $lang['AdminPackageOptions.addgroup.field_name'] = 'Naam';
 $lang['AdminPackageOptions.addgroup.heading_basic'] = 'Basis';
 $lang['AdminPackageOptions.addgroup.heading_import'] = 'Groep importeren';
+$lang['AdminPackageOptions.addgroup.heading_import_file'] = 'Importeren vanuit bestand';
+$lang['AdminPackageOptions.addgroup.heading_import_module'] = 'Importeren vanuit module';
 $lang['AdminPackageOptions.addgroup.heading_packages'] = 'Pakket Lidmaatschap';
 $lang['AdminPackageOptions.addgroup.page_title'] = 'Nieuwe pakketoptiegroep';
 $lang['AdminPackageOptions.addgroup.tab_add'] = 'Groep toevoegen';
 $lang['AdminPackageOptions.addgroup.tab_import'] = 'Groep importeren';
 $lang['AdminPackageOptions.addgroup.text_availablepackages'] = 'Beschikbare pakketten';
+$lang['AdminPackageOptions.addgroup.text_import_module_info'] = 'Selecteer een module om de instelbare opties ervan automatisch als een nieuwe groep te importeren.';
 $lang['AdminPackageOptions.addgroup.text_memberpackages'] = 'Leden Pakketten';
+$lang['AdminPackageOptions.addgroup.text_no_modules'] = 'Er zijn geen modules met configureerbare opties beschikbaar.';
 $lang['AdminPackageOptions.edit.boxtitle_editoption'] = 'Pakket bijwerken';
 $lang['AdminPackageOptions.edit.categorylink_editoption'] = 'Extra optie toevoegen';
 $lang['AdminPackageOptions.edit.field_addable'] = 'Klant kan toevoegen';

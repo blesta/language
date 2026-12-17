@@ -13,5 +13,6 @@ $lang['MessengerManager.!error.company_id.valid'] = 'Şirket Kimliği geçersiz.
 $lang['MessengerManager.!error.dir.valid'] = 'Dizin geçersiz.';
 $lang['MessengerManager.!error.messenger.missing'] = 'Belirtilen tür için hiçbir mesajlaşma aracı yapılandırılmamıştır.';
 $lang['MessengerManager.!error.name.valid'] = 'İsim geçersiz.';
+$lang['MessengerManager.!error.upgrade.exception'] = '%1$s \'in Messenger uygulaması, #%2$s numaralı şirket için güncellenemedi: %3$s';
 $lang['MessengerManager.!error.version.valid'] = 'Sürüm geçersiz.';
 

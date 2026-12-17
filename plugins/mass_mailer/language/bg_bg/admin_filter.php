@@ -47,5 +47,6 @@ $lang['AdminFilter.index.form.service_statuses'] = 'Състояния на ус
 $lang['AdminFilter.index.heading.client_filters'] = 'Опции за филтриране на клиенти';
 $lang['AdminFilter.index.heading.service_filters'] = 'Опции за филтриране на услуги';
 $lang['AdminFilter.index.page_title'] = 'Масов пощенски оператор &gt; Филтър';
+$lang['AdminFilter.index.text.package_keyboard_hint'] = 'Кликнете или използвайте клавишите със стрелки, за да изберете пакети; натиснете клавиша „Пробел“, за да изберете повече от един, и клавиша „Enter“ или клавишите със стрелки, за да ги премествате между списъците.';
 $lang['AdminFilter.text.all'] = 'Всички';
 

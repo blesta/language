@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['AdminCompose.!error.draft_changed'] = 'لقد طرأت تغييرات على الرسالة البريدية منذ تحميل هذه النسخة المسبقة. يرجى مراجعة النسخة المسبقة المحدثة قبل الإرسال.';
 $lang['AdminCompose.!error.parse_error'] = 'خطأ في تحليل القالب: %1$s';
 $lang['AdminCompose.!tooltip.log'] = 'إذا تم التحقق، سيتم تسجيل جميع رسائل البريد الإلكتروني التي يتم إرسالها في Blesta.';
 $lang['AdminCompose.index.boxtitle'] = 'إنشاء البريد';
@@ -23,6 +24,9 @@ $lang['AdminCompose.index.heading_client_tags'] = 'علامات العميل';
 $lang['AdminCompose.index.heading_service_tags'] = 'علامات الخدمة';
 $lang['AdminCompose.index.link_back'] = 'رجوع';
 $lang['AdminCompose.index.page_title'] = 'برنامج البريد الجماعي &gt; التركيب';
+$lang['AdminCompose.index.text_copied'] = 'تم نسخه';
+$lang['AdminCompose.index.text_copy_tag'] = 'نسخ العلامة إلى الحافظة';
+$lang['AdminCompose.index.text_tags'] = 'العلامات المتاحة';
 $lang['AdminCompose.index.text.note'] = 'إذا لم يتم تعيين إصدار نصي، فسيتم إنشاؤه تلقائيًا من إصدار HTML.';
 $lang['AdminCompose.preview.boxtitle'] = 'معاينة المراسلات البريدية';
 $lang['AdminCompose.preview.email_total'] = 'إجمالي جهات الاتصال التي سيتم إرسالها عبر البريد الإلكتروني: %1$s';

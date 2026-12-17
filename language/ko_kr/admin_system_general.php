@@ -11,8 +11,13 @@
 
 $lang['AdminSystemGeneral.!error.cache_dir'] = '캐시 디렉터리는 쓰기 가능한 기존 디렉터리여야 합니다.';
 $lang['AdminSystemGeneral.!error.cache_dir_marker'] = 'config/cache.dir.php의 마커 파일을 쓰거나 제거할 수 없기 때문에 캐시 디렉터리 변경을 적용할 수 없습니다. config 디렉터리(및 마커 파일이 있는 경우)에 대한 쓰기 권한을 부여하고 다시 시도하세요.';
+$lang['AdminSystemGeneral.!error.dir_not_canonical'] = '업로드, 임시, 로그, 캐시 및 루트 웹 디렉터리는 반드시 절대 경로여야 하며, “.” 또는 “..”가 포함되어서는 안 됩니다.';
 $lang['AdminSystemGeneral.!error.geoip_mbstring_required'] = '이 기능을 사용하려면 엠비스트링 확장이 필요합니다.';
-$lang['AdminSystemGeneral.!error.upload_dir'] = '업로드 디렉토리는 존재해야 하며 루트 웹 디렉터리 외부에 있어야 합니다.';
+$lang['AdminSystemGeneral.!error.log_dir'] = '로그 디렉터리는 웹 서버의 문서 루트 및 Blesta 설치 디렉터리 외부에 위치해야 합니다.';
+$lang['AdminSystemGeneral.!error.root_web_dir'] = '웹 루트 디렉터리는 이 설치본이 포함된 웹 서버의 문서 루트여야 합니다.';
+$lang['AdminSystemGeneral.!error.root_web_dir_contains_dirs'] = '업로드, 임시 및 로그 디렉터리는 웹 루트 디렉터리 밖에 위치해야 합니다.';
+$lang['AdminSystemGeneral.!error.temp_dir'] = '임시 디렉터리는 웹 서버의 문서 루트 및 Blesta 설치 디렉터리 외부에 위치해야 합니다.';
+$lang['AdminSystemGeneral.!error.upload_dir'] = '업로드 디렉터리는 반드시 존재해야 하며, 웹 서버의 문서 루트 및 Blesta 설치 디렉터리 외부에 위치해야 합니다.';
 $lang['AdminSystemGeneral.!notice.text_open_basedir_description'] = 'PHP open_basedir이 활성화되었습니다. 파일 액세스는 %1$s. 이 경로를 벗어난 디렉터리에는 액세스할 수 없습니다.';
 $lang['AdminSystemGeneral.!paymenttypes.is_lang'] = '사용자 지정 언어 파일에서 이 결제 유형에 대한 언어 정의를 추가한 경우에만 이 확인란을 선택합니다.';
 $lang['AdminSystemGeneral.!paymenttypes.type'] = '직불로 설정하면 이 결제 유형을 사용하는 거래는 소득 기반 거래로 간주되고 신용은 비소득 기반 거래로 간주됩니다.';

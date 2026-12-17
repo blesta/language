@@ -47,5 +47,6 @@ $lang['AdminFilter.index.form.service_statuses'] = 'סטטוסים של שירו
 $lang['AdminFilter.index.heading.client_filters'] = 'אפשרויות סינון לקוחות';
 $lang['AdminFilter.index.heading.service_filters'] = 'אפשרויות סינון שירותים';
 $lang['AdminFilter.index.page_title'] = 'שליחת דואר המונית &gt; מסנן';
+$lang['AdminFilter.index.text.package_keyboard_hint'] = 'לחץ או השתמש במקשי החצים כדי לבחור חבילות, מקש הרווח כדי לבחור יותר מחבילה אחת, ומקש ה-Enter או מקשי החצים כדי להעביר אותן בין הרשימות.';
 $lang['AdminFilter.text.all'] = 'הכל';
 

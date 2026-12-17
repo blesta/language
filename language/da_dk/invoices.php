@@ -87,6 +87,7 @@ $lang['Invoices.!line_item.service_setup_fee_description'] = '%1$s - %2$s Opsæt
 $lang['Invoices.!note_private.line_item'] = '- %1$s @ %2$s: %3$s';
 $lang['Invoices.!note_private.removed_lines'] = 'Fjernede linjeposter:';
 $lang['Invoices.!note_private.service_cancel_date'] = 'Tjeneste #%1$s annulleret %2$s.';
+$lang['Invoices.!note_private.service_cancel_renewal'] = 'Fornyelse af tjeneste nr.%1$s er fjernet, da tjenesten skal opsiges %2$s.';
 $lang['Invoices.cache_methods.json'] = 'JSON';
 $lang['Invoices.cache_methods.json_pdf'] = 'JSON + PDF';
 $lang['Invoices.cache_methods.none'] = 'Ingen';

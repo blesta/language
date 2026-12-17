@@ -9,7 +9,15 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['ClientDialog.confirm.heading'] = 'Tem certeza?';
+$lang['ClientDialog.confirm.heading_cancel'] = 'Confirmar cancelamento';
+$lang['ClientDialog.confirm.heading_delete'] = 'Confirmar exclusão';
+$lang['ClientDialog.confirm.text_cancel'] = 'Cancelar';
+$lang['ClientDialog.confirm.text_confirm'] = 'Confirmar';
+$lang['ClientDialog.confirm.text_delete'] = 'Excluir';
+$lang['ClientDialog.confirm.text_keep'] = 'Manter';
 $lang['ClientDialog.confirm.text_no'] = 'Não';
+$lang['ClientDialog.confirm.text_warning'] = 'Aviso:';
 $lang['ClientDialog.confirm.text_yes'] = 'Sim';
 $lang['ClientDialog.password.btn_cancel'] = 'Cancelar';
 $lang['ClientDialog.password.btn_generate'] = 'Gerar';

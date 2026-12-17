@@ -14,6 +14,7 @@ $lang['AdminCompanyPlugins.settings.event.domains.disable'] = 'Tämä tapahtuma 
 $lang['AdminCompanyPlugins.settings.event.domains.enable'] = 'Tämä tapahtuma laukeaa, kun TLD otetaan käyttöön Domain Managerissa.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatedomainscompanysettingsafter'] = 'Tämä tapahtuma laukeaa, kun Domain Managerin yrityasetukset on päivitetty.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatepricingafter'] = 'Tämä tapahtuma laukeaa, kun TLD:n hinnoittelu on päivitetty.';
+$lang['OrderPlugin.!error.templates_move_failed'] = 'Siirrä nämä tilauslomakemallipaketit manuaalisesti osoitteeseen %2$s, tai kaikki niitä käyttävät tilauslomakkeet siirtyvät käyttämään oletusmallia: %1$s.';
 $lang['OrderPlugin.action_staff_client.affiliates'] = 'Hallinnoi kumppaniohjelmaa';
 $lang['OrderPlugin.admin_affiliates.name'] = 'Kumppanit';
 $lang['OrderPlugin.admin_affiliates.payment_methods'] = 'Kumppanien maksutavat';

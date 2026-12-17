@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['Cart.!error.cart_stale'] = 'Bu sayfa yüklendikten sonra sepetinizde değişiklik oldu. Lütfen sepetinizi kontrol edin ve tekrar deneyin.';
 $lang['Cart.!error.coupon_applied'] = 'Kupon uygulanamadı.';
 $lang['Cart.!success.all_items_removed'] = 'Tüm ürünler sepetinizden çıkarıldı.';
 $lang['Cart.!success.coupon_applied'] = 'Kupon başarıyla uygulandı.';

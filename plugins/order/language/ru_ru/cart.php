@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['Cart.!error.cart_stale'] = 'Содержимое вашей корзины изменилось с момента загрузки этой страницы. Пожалуйста, проверьте его и попробуйте ещё раз.';
 $lang['Cart.!error.coupon_applied'] = 'Купон не удалось применить.';
 $lang['Cart.!success.all_items_removed'] = 'Все товары были удалены из вашей корзины.';
 $lang['Cart.!success.coupon_applied'] = 'Купон был успешно применен.';

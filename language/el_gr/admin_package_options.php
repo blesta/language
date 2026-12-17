@@ -10,6 +10,8 @@
  */
 
 $lang['AdminPackageOptions.!error.import_file.missing'] = 'Παρακαλούμε ανεβάστε μια επιλογή πακέτου για εισαγωγή.';
+$lang['AdminPackageOptions.!error.import_module.missing'] = 'Παρακαλώ επιλέξτε ένα module από το οποίο θέλετε να πραγματοποιήσετε εισαγωγή.';
+$lang['AdminPackageOptions.!error.import_module.not_found'] = 'Η επιλεγμένη ενότητα δεν περιέχει επιλογές που μπορούν να εισαχθούν.';
 $lang['AdminPackageOptions.!error.option_delete_in_use'] = 'Η επιλογή package δεν μπορεί να διαγραφεί επειδή μία ή περισσότερες από τις τιμές της χρησιμοποιούνται από μια υπηρεσία.';
 $lang['AdminPackageOptions.!error.value_image.type'] = 'Η εικόνα της τιμής επιλογής πρέπει να είναι αρχείο JPEG, PNG, GIF ή WebP.';
 $lang['AdminPackageOptions.!error.value_image.upload'] = 'Η εικόνα της τιμής επιλογής δεν μπόρεσε να φορτωθεί.';
@@ -86,15 +88,21 @@ $lang['AdminPackageOptions.addgroup.field_addgroupsubmit'] = 'Δημιουργί
 $lang['AdminPackageOptions.addgroup.field_description'] = 'Περιγραφή';
 $lang['AdminPackageOptions.addgroup.field_import_file'] = 'Εισαγωγή αρχείου';
 $lang['AdminPackageOptions.addgroup.field_importgroupsubmit'] = 'Ομάδα εισαγωγής';
+$lang['AdminPackageOptions.addgroup.field_importmodulesubmit'] = 'Εισαγωγή από ενότητα';
+$lang['AdminPackageOptions.addgroup.field_module'] = 'Ενότητα';
 $lang['AdminPackageOptions.addgroup.field_name'] = 'Όνομα';
 $lang['AdminPackageOptions.addgroup.heading_basic'] = 'Βασικό';
 $lang['AdminPackageOptions.addgroup.heading_import'] = 'Ομάδα εισαγωγής';
+$lang['AdminPackageOptions.addgroup.heading_import_file'] = 'Εισαγωγή από αρχείο';
+$lang['AdminPackageOptions.addgroup.heading_import_module'] = 'Εισαγωγή από ενότητα';
 $lang['AdminPackageOptions.addgroup.heading_packages'] = 'Πακέτο μέλους';
 $lang['AdminPackageOptions.addgroup.page_title'] = 'Νέα ομάδα επιλογών πακέτου';
 $lang['AdminPackageOptions.addgroup.tab_add'] = 'Προσθήκη ομάδας';
 $lang['AdminPackageOptions.addgroup.tab_import'] = 'Ομάδα εισαγωγής';
 $lang['AdminPackageOptions.addgroup.text_availablepackages'] = 'Διαθέσιμα πακέτα';
+$lang['AdminPackageOptions.addgroup.text_import_module_info'] = 'Επιλέξτε μια ενότητα για να εισαγάγετε αυτόματα τις ρυθμιζόμενες επιλογές της ως νέα ομάδα.';
 $lang['AdminPackageOptions.addgroup.text_memberpackages'] = 'Πακέτα μελών';
+$lang['AdminPackageOptions.addgroup.text_no_modules'] = 'Δεν υπάρχουν διαθέσιμα modules με ρυθμιζόμενες επιλογές.';
 $lang['AdminPackageOptions.edit.boxtitle_editoption'] = 'Επιλογή πακέτου ενημέρωσης';
 $lang['AdminPackageOptions.edit.categorylink_editoption'] = 'Προσθήκη πρόσθετης επιλογής';
 $lang['AdminPackageOptions.edit.field_addable'] = 'Ο πελάτης μπορεί να προσθέσει';

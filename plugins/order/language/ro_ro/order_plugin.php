@@ -14,6 +14,7 @@ $lang['AdminCompanyPlugins.settings.event.domains.disable'] = 'Acest eveniment e
 $lang['AdminCompanyPlugins.settings.event.domains.enable'] = 'Acest eveniment este declanșat atunci când un TLD este activat din Domain Manager.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatedomainscompanysettingsafter'] = 'Acest eveniment este declanșat după ce se actualizează setările companiei Domain Manager.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatepricingafter'] = 'Acest eveniment este declanșat după ce se actualizează prețul unui TLD.';
+$lang['OrderPlugin.!error.templates_move_failed'] = 'Mutați manual aceste pachete de șabloane pentru formulare de comandă la %2$s; în caz contrar, orice formular de comandă care le utilizează va reveni la șablonul implicit: %1$s.';
 $lang['OrderPlugin.action_staff_client.affiliates'] = 'Gestionați afiliatul';
 $lang['OrderPlugin.admin_affiliates.name'] = 'Afiliați';
 $lang['OrderPlugin.admin_affiliates.payment_methods'] = 'Metode de plată pentru afiliați';

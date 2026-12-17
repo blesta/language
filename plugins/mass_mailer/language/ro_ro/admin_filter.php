@@ -47,5 +47,6 @@ $lang['AdminFilter.index.form.service_statuses'] = 'Starea serviciilor';
 $lang['AdminFilter.index.heading.client_filters'] = 'Opțiuni de filtrare a clienților';
 $lang['AdminFilter.index.heading.service_filters'] = 'Opțiuni de filtrare a serviciilor';
 $lang['AdminFilter.index.page_title'] = 'Mass Mailer > Filtru';
+$lang['AdminFilter.index.text.package_keyboard_hint'] = 'Faceți clic sau folosiți tastele săgeată pentru a alege pachetele, tasta Spațiu pentru a selecta mai multe, iar tasta Enter sau tastele săgeată pentru a le muta între liste.';
 $lang['AdminFilter.text.all'] = 'Toate';
 

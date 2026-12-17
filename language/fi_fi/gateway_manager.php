@@ -15,5 +15,6 @@ $lang['GatewayManager.!error.currencies.not_default'] = 'Tätä maksuväylää k
 $lang['GatewayManager.!error.currencies[].exists'] = 'Tämä maksuväylä ei hyväksy ainakaan yhtä valuuttaa.';
 $lang['GatewayManager.!error.currencies[].in_use'] = 'Ainakin yksi valuutta on tällä hetkellä toisen yhdyskäytävän käytössä.';
 $lang['GatewayManager.!error.name.valid'] = 'Nimi on virheellinen.';
+$lang['GatewayManager.!error.upgrade.exception'] = '%1$s -yhdyskäytävää ei voitu päivittää yritykselle nro%2$s: %3$s';
 $lang['GatewayManager.!error.version.valid'] = 'Versio on virheellinen.';
 

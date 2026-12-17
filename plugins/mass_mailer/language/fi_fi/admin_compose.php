@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['AdminCompose.!error.draft_changed'] = 'Viestin sisältö on muuttunut tämän esikatselun lataamisen jälkeen. Tarkista päivitetty esikatselu ennen lähettämistä.';
 $lang['AdminCompose.!error.parse_error'] = 'Mallin jäsentämisvirhe: %1$s';
 $lang['AdminCompose.!tooltip.log'] = 'Jos tämä valinta on valittuna, kaikki lähetetyt sähköpostit kirjataan Blestaan.';
 $lang['AdminCompose.index.boxtitle'] = 'Kirjoita sähköpostiviesti';
@@ -23,6 +24,9 @@ $lang['AdminCompose.index.heading_client_tags'] = 'Asiakastunnisteet';
 $lang['AdminCompose.index.heading_service_tags'] = 'Palvelutunnisteet';
 $lang['AdminCompose.index.link_back'] = 'Takaisin';
 $lang['AdminCompose.index.page_title'] = 'Massapostitus &gt; Kirjoita viesti';
+$lang['AdminCompose.index.text_copied'] = 'Kopioitu';
+$lang['AdminCompose.index.text_copy_tag'] = 'Kopioi tunniste leikepöydälle';
+$lang['AdminCompose.index.text_tags'] = 'Käytettävissä olevat tunnisteet';
 $lang['AdminCompose.index.text.note'] = 'Jos tekstiversiota ei ole määritetty, se luodaan automaattisesti HTML-version perusteella.';
 $lang['AdminCompose.preview.boxtitle'] = 'Postituksen esikatselu';
 $lang['AdminCompose.preview.email_total'] = 'Sähköpostitse lähetettävien yhteystietojen kokonaismäärä: %1$s';

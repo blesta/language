@@ -18,6 +18,7 @@ $lang['OrderAffiliatePayouts.!error.payout_id.exists'] = 'Μη έγκυρο αν
 $lang['OrderAffiliatePayouts.!error.requested_amount.format'] = 'Το αιτούμενο ποσό πρέπει να είναι αριθμός.';
 $lang['OrderAffiliatePayouts.!error.requested_amount.valid'] = 'Το αιτούμενο ποσό είναι εκτός των ορίων πληρωμής.';
 $lang['OrderAffiliatePayouts.!error.requested_currency.length'] = 'Ο ζητούμενος κωδικός νομίσματος πρέπει να έχει μήκος 3 χαρακτήρων.';
+$lang['OrderAffiliatePayouts.!error.requested_currency.valid'] = 'Το ζητούμενο νόμισμα δεν είναι διαθέσιμο για πληρωμές.';
 $lang['OrderAffiliatePayouts.!error.status.valid'] = 'Παρακαλούμε επιλέξτε μια έγκυρη κατάσταση πληρωμής.';
 $lang['OrderAffiliatePayouts.bell.payout_requested.message'] = '%1$s ζήτησε πληρωμή ύψους %2$s';
 $lang['OrderAffiliatePayouts.bell.payout_requested.title'] = 'Αιτούμενη πληρωμή';

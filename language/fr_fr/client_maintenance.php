@@ -11,4 +11,5 @@
 
 $lang['ClientMaintenance.index.maintenance_heading'] = 'Mode maintenance';
 $lang['ClientMaintenance.index.page_title'] = 'Maintenance';
+$lang['ClientMaintenance.index.refresh'] = 'Actualiser la page';
 

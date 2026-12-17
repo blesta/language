@@ -10,7 +10,9 @@
  */
 
 $lang['Ispconfig.!error.account_limit_valid'] = 'Tiliraja on jätettävä tyhjäksi (rajoittamattomille tileille) tai asetettava joksikin kokonaislukuarvoksi.';
+$lang['Ispconfig.!error.api.client_not_found'] = 'ISPConfig-asiakasohjelmaa ”%1$s ” ei löytynyt.';
 $lang['Ispconfig.!error.api.internal'] = 'Tapahtui sisäinen virhe tai palvelin ei vastannut pyyntöön.';
+$lang['Ispconfig.!error.api.shared_client'] = 'ISPConfig-asiakasohjelmaa ”%1$s ” käyttää myös toinen palvelu, joten sen rajoitusmallin muuttaminen vaikuttaisi molempiin. Muuta rajoituksia sen sijaan ISPConfigissä tai muokkaa pakettia ilman moduulia.';
 $lang['Ispconfig.!error.host_name_valid'] = 'Isäntänimi näyttää olevan virheellinen.';
 $lang['Ispconfig.!error.ispconfig_domain.format'] = 'Syötä kelvollinen verkkotunnus, esim. domain.com.';
 $lang['Ispconfig.!error.ispconfig_domain.test'] = 'Verkkotunnus ei saa alkaa sanalla ”test”.';

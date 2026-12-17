@@ -10,7 +10,9 @@
  */
 
 $lang['Ispconfig.!error.account_limit_valid'] = 'Limit konta musi pozostać pusty (dla nieograniczonej liczby kont) lub ustawiony na wartość całkowitą.';
+$lang['Ispconfig.!error.api.client_not_found'] = 'Nie znaleziono klienta ISPConfig „%1$s ”.';
 $lang['Ispconfig.!error.api.internal'] = 'Wystąpił błąd wewnętrzny lub serwer nie odpowiedział na żądanie.';
+$lang['Ispconfig.!error.api.shared_client'] = 'Klient ISPConfig „%1$s ” jest wykorzystywany przez inną usługę, więc zmiana szablonu limitów wpłynęłaby na obie usługi. Zamiast tego należy zmienić limity w ISPConfig lub zmodyfikować pakiet bez korzystania z tego modułu.';
 $lang['Ispconfig.!error.host_name_valid'] = 'Nazwa hosta wydaje się być nieprawidłowa.';
 $lang['Ispconfig.!error.ispconfig_domain.format'] = 'Wprowadź prawidłową nazwę domeny, np. domena.com.';
 $lang['Ispconfig.!error.ispconfig_domain.test'] = 'Nazwa domeny nie może zaczynać się od "test".';

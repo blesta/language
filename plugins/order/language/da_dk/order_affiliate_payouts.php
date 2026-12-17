@@ -18,6 +18,7 @@ $lang['OrderAffiliatePayouts.!error.payout_id.exists'] = 'Ugyldigt udbetalings-I
 $lang['OrderAffiliatePayouts.!error.requested_amount.format'] = 'Det ønskede beløb skal være et tal.';
 $lang['OrderAffiliatePayouts.!error.requested_amount.valid'] = 'Det ønskede beløb ligger uden for udbetalingsgrænserne.';
 $lang['OrderAffiliatePayouts.!error.requested_currency.length'] = 'Den ønskede valutakode skal være på 3 tegn.';
+$lang['OrderAffiliatePayouts.!error.requested_currency.valid'] = 'Den valgte valuta kan ikke anvendes til udbetalinger.';
 $lang['OrderAffiliatePayouts.!error.status.valid'] = 'Vælg venligst en gyldig udbetalingsstatus.';
 $lang['OrderAffiliatePayouts.bell.payout_requested.message'] = '%1$s anmodede om en udbetaling på %2$s';
 $lang['OrderAffiliatePayouts.bell.payout_requested.title'] = 'Anmodning om udbetaling';

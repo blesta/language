@@ -14,6 +14,7 @@ $lang['AdminCompanyPlugins.settings.event.domains.disable'] = 'Ця подія �
 $lang['AdminCompanyPlugins.settings.event.domains.enable'] = 'Ця подія спрацьовує, коли доменний ім\'я ввімкнено в Диспетчері доменів.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatedomainscompanysettingsafter'] = 'Ця подія спрацьовує після оновлення налаштувань компанії в Диспетчері доменів.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatepricingafter'] = 'Ця подія спрацьовує після оновлення ціни на доменний ім\'я верхнього рівня.';
+$lang['OrderPlugin.!error.templates_move_failed'] = 'Перемістіть ці набори шаблонів форм замовлення вручну на сторінку %2$s, інакше для будь-якої форми замовлення, що використовує їх, буде застосовано шаблон за замовчуванням: %1$s.';
 $lang['OrderPlugin.action_staff_client.affiliates'] = 'Керування афіліатом';
 $lang['OrderPlugin.admin_affiliates.name'] = 'Партнери';
 $lang['OrderPlugin.admin_affiliates.payment_methods'] = 'Способи оплати для афіліатів';

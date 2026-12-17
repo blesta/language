@@ -12,6 +12,7 @@
 $lang['AdminCompanyThemes.!error.import_file.missing'] = 'Prześlij motyw do zaimportowania.';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_admin'] = 'Zaimportowany motyw nie jest motywem interfejsu administratora.';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_client'] = 'Zaimportowany motyw nie jest motywem interfejsu klienta.';
+$lang['AdminCompanyThemes.!notice.theme_not_applied'] = 'Szablon klienta Meridian nie stosuje obecnie kolorów motywu ani niestandardowego kodu CSS, więc ustawione tutaj kolory i niestandardowy kod CSS nie mają wpływu na wygląd obszaru klienta. Aby je zastosować, włącz opcję „Zastosuj kolory motywu i niestandardowy kod CSS” w <a href="%1$s">sekcji Wygląd i styl &gt; Szablon</a>.';
 $lang['AdminCompanyThemes.!success.theme_added'] = 'Motyw "%1$s" został pomyślnie dodany.';
 $lang['AdminCompanyThemes.!success.theme_deleted'] = 'Motyw "%1$s" został pomyślnie usunięty.';
 $lang['AdminCompanyThemes.!success.theme_updated'] = 'Motyw "%1$s" został pomyślnie zaktualizowany.';

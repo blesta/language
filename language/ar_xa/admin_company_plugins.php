@@ -62,6 +62,7 @@ $lang['AdminCompanyPlugins.settings.event.clients.delete'] = 'يتم تشغيل 
 $lang['AdminCompanyPlugins.settings.event.clients.deletenote'] = 'يتم تشغيل هذا الحدث عند حذف ملاحظة العميل.';
 $lang['AdminCompanyPlugins.settings.event.clients.edit'] = 'يتم تشغيل هذا الحدث عند تحديث العميل.';
 $lang['AdminCompanyPlugins.settings.event.clients.editnote'] = 'يتم تشغيل هذا الحدث عند تحديث ملاحظة العميل.';
+$lang['AdminCompanyPlugins.settings.event.clientsearch.getresults'] = 'يتم تشغيل هذا الحدث عندما يقوم أحد العملاء بإجراء عملية بحث في بوابة العملاء.';
 $lang['AdminCompanyPlugins.settings.event.companies.add'] = 'يتم تشغيل هذا الحدث عند إنشاء شركة.';
 $lang['AdminCompanyPlugins.settings.event.companies.delete'] = 'يتم تشغيل هذا الحدث عند حذف الشركة.';
 $lang['AdminCompanyPlugins.settings.event.companies.edit'] = 'يتم تشغيل هذا الحدث عند تحديث الشركة.';

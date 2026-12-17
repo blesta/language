@@ -12,10 +12,17 @@
 $lang['Coingate.!error.api_key.empty'] = 'Το κλειδί API δεν μπορεί να είναι κενό';
 $lang['Coingate.!error.api_secret.empty'] = 'Το μυστικό API δεν μπορεί να είναι κενό';
 $lang['Coingate.!error.app_id.empty'] = 'Το APP ID δεν μπορεί να είναι κενό.';
+$lang['Coingate.!error.client.invalid'] = 'Η εντολή CoinGate δεν αναφέρεται σε έγκυρο πελάτη.';
 $lang['Coingate.!error.failed.response'] = 'Η συναλλαγή δεν μπόρεσε να διεκπεραιωθεί.';
+$lang['Coingate.!error.invoices.invalid'] = 'Τα τιμολόγια στα οποία αναφέρεται η παραγγελία της CoinGate δεν ήταν δυνατό να επαληθευτούν, οπότε η πληρωμή δεν καταχωρήθηκε.';
+$lang['Coingate.!error.order.malformed'] = 'Η παραγγελία της CoinGate που ανακτήθηκε για επαλήθευση είναι ελλιπής.';
+$lang['Coingate.!error.order.missing'] = 'Στην κοινοποίηση δεν αναφερόταν συγκεκριμένη παραγγελία της CoinGate.';
+$lang['Coingate.!error.order.not_found'] = 'Η CoinGate αναφέρει ότι δεν υπάρχει παραγγελία με τον αριθμό αναγνωριστικού που αναφέρεται στην ειδοποίηση.';
+$lang['Coingate.!error.order.unavailable'] = 'Δεν ήταν δυνατή η ανάκτηση της παραγγελίας από το CoinGate για επαλήθευση. Θα πρέπει να γίνει νέα προσπάθεια για την ειδοποίηση.';
 $lang['Coingate.!error.payment.canceled'] = 'Η συναλλαγή ακυρώθηκε και δεν κατέστη δυνατή η επεξεργασία της.';
 $lang['Coingate.!error.payment.expired'] = 'Η συναλλαγή έχει λήξει και δεν μπόρεσε να διεκπεραιωθεί.';
 $lang['Coingate.!error.payment.invalid'] = 'Η συναλλαγή είναι άκυρη και δεν μπόρεσε να διεκπεραιωθεί.';
+$lang['Coingate.!error.token.invalid'] = 'Το διακριτικό επανακλήσης δεν είναι έγκυρο για την παραγγελία μέσω CoinGate.';
 $lang['Coingate.api_key'] = 'Κλειδί API';
 $lang['Coingate.api_secret'] = 'Μυστικό API';
 $lang['Coingate.app_id'] = 'APP ID';

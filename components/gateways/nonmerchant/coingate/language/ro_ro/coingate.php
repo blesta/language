@@ -12,10 +12,17 @@
 $lang['Coingate.!error.api_key.empty'] = 'Cheia API nu poate fi goală';
 $lang['Coingate.!error.api_secret.empty'] = 'API Secret nu poate fi gol';
 $lang['Coingate.!error.app_id.empty'] = 'ID-ul APP nu poate fi gol.';
+$lang['Coingate.!error.client.invalid'] = 'Comanda CoinGate nu face referire la un client valid.';
 $lang['Coingate.!error.failed.response'] = 'Tranzacția nu a putut fi procesată.';
+$lang['Coingate.!error.invoices.invalid'] = 'Facturile menționate în comanda CoinGate nu au putut fi verificate, astfel încât plata nu a fost înregistrată.';
+$lang['Coingate.!error.order.malformed'] = 'Comanda CoinGate preluată în vederea verificării este incompletă.';
+$lang['Coingate.!error.order.missing'] = 'Notificarea nu a identificat nicio comandă CoinGate.';
+$lang['Coingate.!error.order.not_found'] = 'CoinGate nu înregistrează nicio comandă cu ID-ul menționat în notificare.';
+$lang['Coingate.!error.order.unavailable'] = 'Comanda CoinGate nu a putut fi preluată în vederea verificării. Se recomandă repetarea încercării de notificare.';
 $lang['Coingate.!error.payment.canceled'] = 'Tranzacția este anulată și nu a putut fi procesată.';
 $lang['Coingate.!error.payment.expired'] = 'Tranzacția a expirat și nu a putut fi procesată.';
 $lang['Coingate.!error.payment.invalid'] = 'Tranzacția nu este valabilă și nu a putut fi procesată.';
+$lang['Coingate.!error.token.invalid'] = 'Tokenul de callback nu este valabil pentru comanda CoinGate.';
 $lang['Coingate.api_key'] = 'Cheie API';
 $lang['Coingate.api_secret'] = 'API Secret';
 $lang['Coingate.app_id'] = 'ID APP';

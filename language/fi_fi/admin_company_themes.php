@@ -12,6 +12,7 @@
 $lang['AdminCompanyThemes.!error.import_file.missing'] = 'Lataa teema, jonka haluat tuoda.';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_admin'] = 'Tuotu teema ei ole hallintakäyttöliittymän teema.';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_client'] = 'Tuotu teema ei ole asiakaskäyttöliittymän teema.';
+$lang['AdminCompanyThemes.!notice.theme_not_applied'] = 'Meridian-asiakasmallissa ei tällä hetkellä käytetä teemavärejä tai mukautettua CSS:ää, joten tässä määritetyt värit ja mukautettu CSS eivät näy asiakasalueella. Jos haluat ottaa ne käyttöön, aktivoi asetus ”Käytä teemavärejä ja mukautettua CSS:ää” kohdassa <a href="%1$s">Ulkoasu &gt; Malli</a>.';
 $lang['AdminCompanyThemes.!success.theme_added'] = 'Teema ”%1$s ” on lisätty onnistuneesti.';
 $lang['AdminCompanyThemes.!success.theme_deleted'] = 'Teema ”%1$s ” on poistettu onnistuneesti.';
 $lang['AdminCompanyThemes.!success.theme_updated'] = 'Teema ”%1$s ” on päivitetty onnistuneesti.';

@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['Cart.!error.cart_stale'] = 'Coșul dvs. s-a modificat de când a fost încărcată această pagină. Vă rugăm să verificați conținutul acestuia și să încercați din nou.';
 $lang['Cart.!error.coupon_applied'] = 'Cuponul nu a putut fi aplicat.';
 $lang['Cart.!success.all_items_removed'] = 'Toate articolele au fost scoase din coș.';
 $lang['Cart.!success.coupon_applied'] = 'Cuponul a fost aplicat cu succes.';

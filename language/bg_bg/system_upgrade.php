@@ -10,6 +10,7 @@
  */
 
 $lang['SystemUpgrade.!error.backup_db_failed'] = 'Резервното копие на базата данни е неуспешно. Надстройката не може да продължи без надеждно резервно копие.';
+$lang['SystemUpgrade.!error.backup_dir_unsafe'] = 'Не е безопасно да се използва директорията за архивиране „ %1$s “: тя трябва да принадлежи на потребителя на уеб сървъра, за да може да бъде настроена като частна (режим 0700).';
 $lang['SystemUpgrade.!error.backup_files_failed'] = 'Резервното копие на файла се е провалило. Надстройката не може да продължи без надеждно резервно копие.';
 $lang['SystemUpgrade.!error.download_failed'] = 'Не успя да изтегли файла за издаване.';
 $lang['SystemUpgrade.!error.environment_fail'] = 'Една или повече проверки на средата не са успешни. Моля, разрешете проблемите, преди да надстроите.';
@@ -24,6 +25,7 @@ $lang['SystemUpgrade.!error.signature_missing'] = 'Изданието не вк�
 $lang['SystemUpgrade.!error.upgrade_locked'] = 'Вече е в ход обновяване (започнато от служител с идентификационен номер %1$s на адрес %2$s).';
 $lang['SystemUpgrade.!error.upgrader_crashed'] = 'Процесът на обновяване изглежда е спрял неочаквано. Проверете пътищата за архивиране по-долу за възстановяване.';
 $lang['SystemUpgrade.!error.upgrader_failed'] = 'Не успя да подготви или стартира процеса на надграждане.';
+$lang['SystemUpgrade.!error.workdir_failed'] = 'Не успяхме да създадем частна работна директория за актуализацията. Проверете дали настройката за временната директория сочи към място, в което има права за запис, и дали не е стартирана друга актуализация по същото време.';
 $lang['SystemUpgrade.environment.config_fail'] = 'Конфигурация: blesta.php не може да се записва.';
 $lang['SystemUpgrade.environment.config_pass'] = 'Конфигурация: blesta.php може да се записва.';
 $lang['SystemUpgrade.environment.disk_pass'] = 'Дисково пространство: %1$s на разположение.';
@@ -32,10 +34,12 @@ $lang['SystemUpgrade.environment.exec_fail'] = 'Достъп до шел: фун
 $lang['SystemUpgrade.environment.exec_pass'] = 'Достъп до шел: налична е функцията exec().';
 $lang['SystemUpgrade.environment.mysqldump_fail'] = 'Архивиране на базата данни: командата mysqldump не е налична. Моля, инсталирайте инструментите mysql-client.';
 $lang['SystemUpgrade.environment.mysqldump_pass'] = 'Архивиране на базата данни: налична е командата mysqldump.';
-$lang['SystemUpgrade.environment.os_fail'] = 'Самостоятелното обновяване се поддържа само в средите на Linux.';
-$lang['SystemUpgrade.environment.os_pass'] = 'Операционна система: Линукс открити.';
+$lang['SystemUpgrade.environment.os_fail'] = 'Самостоятелното обновяване се поддържа само в средите Linux и macOS.';
+$lang['SystemUpgrade.environment.os_pass'] = 'Операционна система: открита е поддържана среда.';
 $lang['SystemUpgrade.environment.ownership_fail'] = 'Собственост на файловете: ключовите директории на %1$s не са собственост на потребителя на уеб сървъра.';
 $lang['SystemUpgrade.environment.ownership_pass'] = 'Собственост на файла: Всички ключови директории са собственост на потребителя на уеб сървъра.';
+$lang['SystemUpgrade.environment.posix_fail'] = 'Проверка на собствеността върху файловете: Разширението PHP posix не е налично. То е необходимо за проверка на собствеността върху файловете за актуализация.';
+$lang['SystemUpgrade.environment.posix_pass'] = 'Проверки за собственост върху файлове: Разширението PHP posix е налично.';
 $lang['SystemUpgrade.environment.rsync_fail'] = 'Синхронизиране на файлове: командата rsync не е налична. Моля, инсталирайте rsync.';
 $lang['SystemUpgrade.environment.rsync_pass'] = 'Синхронизиране на файлове: налична е командата rsync.';
 $lang['SystemUpgrade.environment.setsid_pass'] = 'Отделяне на процеса: налична е командата setsid.';

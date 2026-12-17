@@ -14,6 +14,7 @@ $lang['AdminCompanyPlugins.settings.event.domains.disable'] = 'Bu olay, bir TLD 
 $lang['AdminCompanyPlugins.settings.event.domains.enable'] = 'Bu olay, bir TLD Alan Adı Yöneticisi\'nden etkinleştirildiğinde tetiklenir.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatedomainscompanysettingsafter'] = 'Bu olay, Etki Alanı Yöneticisi şirket ayarları güncellendikten sonra tetiklenir.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatepricingafter'] = 'Bu olay, bir TLD\'nin fiyatlandırması güncellendikten sonra tetiklenir.';
+$lang['OrderPlugin.!error.templates_move_failed'] = 'Bu sipariş formu şablon paketlerini %2$s adresine manuel olarak taşıyın; aksi takdirde, bu şablonları kullanan tüm sipariş formları varsayılan şablona geri döner: %1$s.';
 $lang['OrderPlugin.action_staff_client.affiliates'] = 'Satış Ortaklığını Yönet';
 $lang['OrderPlugin.admin_affiliates.name'] = 'İştirakler';
 $lang['OrderPlugin.admin_affiliates.payment_methods'] = 'Ortaklık Ödeme Yöntemleri';

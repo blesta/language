@@ -12,10 +12,17 @@
 $lang['Coingate.!error.api_key.empty'] = 'Klucz API nie może być pusty';
 $lang['Coingate.!error.api_secret.empty'] = 'API Secret nie może być pusty';
 $lang['Coingate.!error.app_id.empty'] = 'APP ID nie może być pusty.';
+$lang['Coingate.!error.client.invalid'] = 'Zlecenie CoinGate nie odnosi się do żadnego ważnego klienta.';
 $lang['Coingate.!error.failed.response'] = 'Transakcja nie mogła zostać przetworzona.';
+$lang['Coingate.!error.invoices.invalid'] = 'Nie udało się zweryfikować faktur, do których odnosi się zamówienie CoinGate, dlatego płatność nie została zaksięgowana.';
+$lang['Coingate.!error.order.malformed'] = 'Zlecenie CoinGate pobrane w celu weryfikacji jest niekompletne.';
+$lang['Coingate.!error.order.missing'] = 'W zgłoszeniu nie wskazano zlecenia CoinGate.';
+$lang['Coingate.!error.order.not_found'] = 'CoinGate informuje, że nie ma żadnego zlecenia o identyfikatorze podanym w powiadomieniu.';
+$lang['Coingate.!error.order.unavailable'] = 'Nie udało się pobrać zlecenia z CoinGate w celu weryfikacji. Należy ponowić próbę wysłania powiadomienia.';
 $lang['Coingate.!error.payment.canceled'] = 'Transakcja została anulowana i nie mogła zostać przetworzona.';
 $lang['Coingate.!error.payment.expired'] = 'Transakcja wygasła i nie mogła zostać przetworzona.';
 $lang['Coingate.!error.payment.invalid'] = 'Transakcja jest nieprawidłowa i nie mogła zostać przetworzona.';
+$lang['Coingate.!error.token.invalid'] = 'Token wywołania zwrotnego nie jest ważny dla zamówienia w serwisie CoinGate.';
 $lang['Coingate.api_key'] = 'Klucz API';
 $lang['Coingate.api_secret'] = 'API Secret';
 $lang['Coingate.app_id'] = 'APP ID';

@@ -11,6 +11,7 @@
 
 $lang['SupportManagerDepartments.!error.attachment_types.length'] = 'La liste des types de pièces jointes ne doit pas dépasser 255 caractères.';
 $lang['SupportManagerDepartments.!error.auto_delete.format'] = 'La valeur 0 ou 1 doit être attribuée à l\'option de suppression automatique des données du champ après la fermeture d\'un ticket.';
+$lang['SupportManagerDepartments.!error.box_name.exists'] = 'Le dossier de la boîte aux lettres «%1$s » n\'existe pas.';
 $lang['SupportManagerDepartments.!error.client_add.format'] = 'L\'autorisation pour le client d\'ajouter doit être fixée à 0 ou 1.';
 $lang['SupportManagerDepartments.!error.clients_only.format'] = 'L\'autorisation donnée aux clients d\'ouvrir des tickets ou d\'y répondre doit être fixée à 0 ou 1.';
 $lang['SupportManagerDepartments.!error.close_ticket_interval.format'] = 'Veuillez sélectionner un intervalle de billets de fermeture valide.';

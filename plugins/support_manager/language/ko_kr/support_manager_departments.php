@@ -11,6 +11,7 @@
 
 $lang['SupportManagerDepartments.!error.attachment_types.length'] = '첨부 파일 유형 목록의 길이는 255자를 초과할 수 없습니다.';
 $lang['SupportManagerDepartments.!error.auto_delete.format'] = '티켓 종료 후 필드 데이터를 자동으로 삭제할지 여부는 0 또는 1로 설정해야 합니다.';
+$lang['SupportManagerDepartments.!error.box_name.exists'] = '"%1$s" 메일함 폴더가 존재하지 않습니다.';
 $lang['SupportManagerDepartments.!error.client_add.format'] = '클라이언트 추가 허용 여부는 0 또는 1로 설정해야 합니다.';
 $lang['SupportManagerDepartments.!error.clients_only.format'] = '고객이 티켓을 열거나 답장할 수 있도록 허용할지 여부는 0 또는 1로 설정해야 합니다.';
 $lang['SupportManagerDepartments.!error.close_ticket_interval.format'] = '유효한 마감 티켓 간격을 선택해 주세요.';

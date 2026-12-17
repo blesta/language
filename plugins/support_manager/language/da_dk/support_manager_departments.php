@@ -11,6 +11,7 @@
 
 $lang['SupportManagerDepartments.!error.attachment_types.length'] = 'Listen over vedhæftningstyper må ikke overstige 255 tegn i længden.';
 $lang['SupportManagerDepartments.!error.auto_delete.format'] = 'Om feltdata skal slettes automatisk, når en billet lukkes, skal indstilles til 0 eller 1.';
+$lang['SupportManagerDepartments.!error.box_name.exists'] = 'Postkasse-mappen »%1$s « findes ikke.';
 $lang['SupportManagerDepartments.!error.client_add.format'] = 'Om klienten skal have lov til at tilføje, skal sættes til 0 eller 1.';
 $lang['SupportManagerDepartments.!error.clients_only.format'] = 'Om klienter skal have lov til at åbne eller svare på tickets, skal sættes til 0 eller 1.';
 $lang['SupportManagerDepartments.!error.close_ticket_interval.format'] = 'Vælg venligst et gyldigt lukket billetinterval.';

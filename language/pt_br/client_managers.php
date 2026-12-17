@@ -46,6 +46,7 @@ $lang['ClientManagers.index.heading_status'] = 'Status';
 $lang['ClientManagers.index.no_results'] = 'Você não convidou nenhum usuário para gerenciar essa conta.';
 $lang['ClientManagers.index.option_edit'] = 'Editar';
 $lang['ClientManagers.index.option_revoke'] = 'Revogar';
+$lang['ClientManagers.index.page_title'] = 'Gerentes';
 $lang['ClientManagers.index.text_status_accepted'] = 'Aceito';
 $lang['ClientManagers.index.text_status_pending'] = 'Pendente';
 $lang['ClientManagers.invite.boxtitle_management_invitation'] = 'Convite para gerenciamento';

@@ -11,6 +11,7 @@
 
 $lang['AdminSettings.!success.settings_updated'] = 'Se han actualizado los ajustes de afiliación.';
 $lang['AdminSettings.settings.boxtitle_settings'] = 'Ajustes generales';
+$lang['AdminSettings.settings.field_allow_currency_selection'] = 'Permitir la selección de la moneda de pago';
 $lang['AdminSettings.settings.field_commission_amount'] = 'Comisión Importe';
 $lang['AdminSettings.settings.field_commission_type'] = 'Tipo de Comisión';
 $lang['AdminSettings.settings.field_cookie_tld'] = 'Cookie Duración (en días)';
@@ -24,6 +25,7 @@ $lang['AdminSettings.settings.field_withdrawal_currency'] = 'Moneda de retirada'
 $lang['AdminSettings.settings.submit_cancel'] = 'Cancelar';
 $lang['AdminSettings.settings.submit_settings'] = 'Guardar configuración';
 $lang['AdminSettings.settings.text_inheritance'] = 'Los afiliados recién creados heredan la configuración de los afiliados de la empresa, pero ésta queda anulada por la configuración de cada afiliado.';
+$lang['AdminSettings.settings.tooltip_allow_currency_selection'] = 'Si los afiliados pueden solicitar un pago en una divisa distinta a la de su retirada. Solo se puede seleccionar una divisa si está configurada para esta empresa y su tipo de cambio difiere del de la divisa de retirada, ya que las divisas que comparten un mismo tipo de cambio se pagan a una relación de 1:1.';
 $lang['AdminSettings.settings.tooltip_commission_type'] = 'El método de cálculo utilizado para determinar la comisión por recomendación.  Puede ser un valor fijo por pedido o un porcentaje del total del pedido.';
 $lang['AdminSettings.settings.tooltip_cookie_tld'] = 'Los días que una cookie de afiliado sigue siendo válida después de seguir un enlace de referencia.';
 $lang['AdminSettings.settings.tooltip_maturity_days'] = 'El número de días tras el pago en que una recomendación vence y está disponible para el pago.';

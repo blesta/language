@@ -62,6 +62,7 @@ $lang['AdminCompanyPlugins.settings.event.clients.delete'] = 'Това съби�
 $lang['AdminCompanyPlugins.settings.event.clients.deletenote'] = 'Това събитие се задейства, когато бележка на клиент бъде изтрита.';
 $lang['AdminCompanyPlugins.settings.event.clients.edit'] = 'Това събитие се задейства, когато клиентът бъде актуализиран.';
 $lang['AdminCompanyPlugins.settings.event.clients.editnote'] = 'Това събитие се задейства, когато се актуализира бележка на клиент.';
+$lang['AdminCompanyPlugins.settings.event.clientsearch.getresults'] = 'Това събитие се задейства, когато клиент извърши търсене в клиентския портал.';
 $lang['AdminCompanyPlugins.settings.event.companies.add'] = 'Това събитие се задейства, когато се създаде компания.';
 $lang['AdminCompanyPlugins.settings.event.companies.delete'] = 'Това събитие се задейства при изтриване на компания.';
 $lang['AdminCompanyPlugins.settings.event.companies.edit'] = 'Това събитие се задейства, когато се актуализира дадена компания.';

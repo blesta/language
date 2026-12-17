@@ -11,8 +11,13 @@
 
 $lang['AdminSystemGeneral.!error.cache_dir'] = 'Önbellek dizini mevcut yazılabilir bir dizin olmalıdır.';
 $lang['AdminSystemGeneral.!error.cache_dir_marker'] = 'config/cache.dir.php adresindeki işaretleyici dosyası yazılamadığı veya kaldırılamadığı için önbellek dizini değişikliği uygulanamıyor. Config dizinine (ve varsa işaretleyici dosyasına) yazma izni verin ve tekrar deneyin.';
+$lang['AdminSystemGeneral.!error.dir_not_canonical'] = 'Upload, temp, log, cache ve root web dizinleri mutlak yollar olmalıdır ve "." veya ".." bölümlerini içermemelidir.';
 $lang['AdminSystemGeneral.!error.geoip_mbstring_required'] = 'Bu özellik için mbstring uzantısı gereklidir.';
-$lang['AdminSystemGeneral.!error.upload_dir'] = 'Yükleme dizini mevcut olmalı ve kök web dizininin dışında olmalıdır.';
+$lang['AdminSystemGeneral.!error.log_dir'] = 'Günlük dizini, web sunucusunun belge kök dizininden ve Blesta kurulum dizininden dışında olmalıdır.';
+$lang['AdminSystemGeneral.!error.root_web_dir'] = 'Kök web dizini, bu kurulumu barındıran web sunucusunun belge kökü olmalıdır.';
+$lang['AdminSystemGeneral.!error.root_web_dir_contains_dirs'] = 'Yükleme, geçici ve günlük dizinleri, web kök dizininin dışında bulunmalıdır.';
+$lang['AdminSystemGeneral.!error.temp_dir'] = 'Geçici dizin, web sunucusunun belge kök dizininden ve Blesta kurulum dizininden dışında olmalıdır.';
+$lang['AdminSystemGeneral.!error.upload_dir'] = 'Yükleme dizini mevcut olmalı ve web sunucusunun belge kök dizini ile Blesta kurulum dizininin dışında bulunmalıdır.';
 $lang['AdminSystemGeneral.!notice.text_open_basedir_description'] = 'PHP open_basedir etkinleştirildi. Dosya erişimi şu şekilde sınırlandırılmıştır: %1$s. Bu yolların dışındaki dizinlere erişilemez.';
 $lang['AdminSystemGeneral.!paymenttypes.is_lang'] = 'Bu kutuyu yalnızca özel dil dosyasına bu ödeme türü için bir dil tanımı eklediyseniz işaretleyin.';
 $lang['AdminSystemGeneral.!paymenttypes.type'] = 'Borç olarak ayarlandığında, bu ödeme türünü kullanan işlemler gelire dayalı olarak kabul edilirken, kredi gelire dayalı değildir.';

@@ -12,6 +12,7 @@
 $lang['AdminCompanyThemes.!error.import_file.missing'] = 'Silakan unggah tema yang akan diimpor.';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_admin'] = 'Tema yang diimpor bukanlah tema antarmuka admin.';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_client'] = 'Tema yang diimpor bukan tema antarmuka klien.';
+$lang['AdminCompanyThemes.!notice.theme_not_applied'] = 'Template klien Meridian saat ini tidak menerapkan warna tema atau CSS khusus, sehingga warna dan CSS khusus yang ditetapkan di sini tidak berpengaruh di area klien. Untuk menerapkannya, aktifkan opsi "Terapkan Warna Tema dan CSS Khusus" di bawah <a href="%1$s">Tampilan dan Nuansa &gt; Template</a>.';
 $lang['AdminCompanyThemes.!success.theme_added'] = 'Tema "%1$s" telah berhasil ditambahkan.';
 $lang['AdminCompanyThemes.!success.theme_deleted'] = 'Tema "%1$s" telah berhasil dihapus.';
 $lang['AdminCompanyThemes.!success.theme_updated'] = 'Tema "%1$s" telah berhasil diperbarui.';

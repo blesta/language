@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['Alipay.!error.failed.response'] = '해당 거래를 확인할 수 없습니다.';
 $lang['Alipay.!error.merchant_email.valid'] = '유효한 이메일 주소를 입력해야 합니다.';
 $lang['Alipay.!error.merchant_uid.valid'] = '유효한 판매자 UID/PID를 입력해야 합니다.';
 $lang['Alipay.!error.signature_key.valid'] = '유효한 서명 키를 입력해야 합니다.';

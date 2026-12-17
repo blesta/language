@@ -46,6 +46,7 @@ $lang['ClientManagers.index.heading_status'] = 'Статус';
 $lang['ClientManagers.index.no_results'] = 'Не сте поканили потребители да управляват този акаунт.';
 $lang['ClientManagers.index.option_edit'] = 'Редактиране на';
 $lang['ClientManagers.index.option_revoke'] = 'Отмяна на';
+$lang['ClientManagers.index.page_title'] = 'Мениджъри';
 $lang['ClientManagers.index.text_status_accepted'] = 'Приема се';
 $lang['ClientManagers.index.text_status_pending'] = 'В очакване';
 $lang['ClientManagers.invite.boxtitle_management_invitation'] = 'Покана за управление';

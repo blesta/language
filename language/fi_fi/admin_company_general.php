@@ -71,11 +71,14 @@ $lang['AdminCompanyGeneral.humanverification.field_captcha_enabled_forms_client_
 $lang['AdminCompanyGeneral.humanverification.field_captcha_internalcaptcha'] = 'Sisäinen Captcha';
 $lang['AdminCompanyGeneral.humanverification.field_captcha_none'] = 'Ei mitään';
 $lang['AdminCompanyGeneral.humanverification.field_captcha_recaptcha'] = 'reCaptcha';
+$lang['AdminCompanyGeneral.humanverification.field_login_ip_verification'] = 'Vaadi sähköpostivahvistuskoodi, kun kirjautuminen tapahtuu uudelta IP-osoitteelta';
 $lang['AdminCompanyGeneral.humanverification.field_recaptcha_pub_key'] = 'reCaptcha-sivuston avain';
 $lang['AdminCompanyGeneral.humanverification.field_recaptcha_shared_key'] = 'reCaptcha-yhteinen avain';
 $lang['AdminCompanyGeneral.humanverification.field_submit'] = 'Päivitä asetukset';
 $lang['AdminCompanyGeneral.humanverification.heading_captcha_provider'] = 'Captcha-palveluntarjoaja';
 $lang['AdminCompanyGeneral.humanverification.heading_enabled_forms'] = 'Käytössä olevat lomakkeet';
+$lang['AdminCompanyGeneral.humanverification.heading_login_verification'] = 'Kirjautumisen vahvistus';
+$lang['AdminCompanyGeneral.humanverification.note_login_ip_verification'] = 'Koskee henkilöstöä, asiakkaita ja yhteyshenkilöitä, joilla ei ole kaksivaiheista todennusta. Tilin turvallisuutta koskevan sähköpostiviestin mukana lähetetään koodi, joka on syötettävä kirjautumisen loppuun saattamiseksi.';
 $lang['AdminCompanyGeneral.international.boxtitle_international'] = 'Kansainvälistyminen';
 $lang['AdminCompanyGeneral.international.confirm_install'] = 'Haluatko varmasti asentaa kielen %1$s?';
 $lang['AdminCompanyGeneral.international.confirm_uninstall'] = 'Haluatko varmasti poistaa kielen %1$s? Tämä kieli poistetaan, ja kaikki tällä kielellä olevat sähköpostimallit poistetaan pysyvästi.';

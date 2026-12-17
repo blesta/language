@@ -30,6 +30,7 @@ $lang['Transactions.!error.name.length'] = 'Panjang nama tidak boleh melebihi 32
 $lang['Transactions.!error.parent_transaction_id.length'] = 'Panjang ID Transaksi Induk tidak boleh lebih dari 128 karakter.';
 $lang['Transactions.!error.reference_id.length'] = 'Panjang ID Referensi tidak boleh lebih dari 128 karakter.';
 $lang['Transactions.!error.status.format'] = 'Status transaksi tidak valid.';
+$lang['Transactions.!error.transaction_id.client_matches'] = 'Jumlah tagihan tidak dapat diterapkan karena satu atau lebih tagihan tersebut bukan milik klien transaksi tersebut.';
 $lang['Transactions.!error.transaction_id.currency_matches'] = 'Jumlah faktur tidak dapat diterapkan karena tidak sesuai dengan mata uang transaksi.';
 $lang['Transactions.!error.transaction_id.exists'] = 'ID transaksi tidak valid.';
 $lang['Transactions.!error.transaction_id.length'] = 'Panjang ID Transaksi tidak boleh lebih dari 128 karakter.';

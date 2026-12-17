@@ -10,6 +10,7 @@
  */
 
 $lang['ClientMain.index.any'] = '모든';
+$lang['ClientMain.index.boxtitle_recent_tickets'] = '최근 지원 티켓';
 $lang['ClientMain.index.boxtitle_tickets'] = '티켓';
 $lang['ClientMain.index.category_closed'] = '닫힘';
 $lang['ClientMain.index.category_open'] = '열기';
@@ -32,5 +33,6 @@ $lang['ClientMain.index.minutes'] = '%1$s 분';
 $lang['ClientMain.index.no_results'] = '현재 이 상태의 티켓이 없습니다.';
 $lang['ClientMain.index.option_close'] = '닫기';
 $lang['ClientMain.index.option_reply'] = '답글';
+$lang['ClientMain.index.option_view'] = '보기';
 $lang['ClientMain.index.page_title'] = '지원 > 티켓';
 

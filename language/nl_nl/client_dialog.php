@@ -9,7 +9,15 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['ClientDialog.confirm.heading'] = 'Weet je het zeker?';
+$lang['ClientDialog.confirm.heading_cancel'] = 'Annulering bevestigen';
+$lang['ClientDialog.confirm.heading_delete'] = 'Bevestig verwijderen';
+$lang['ClientDialog.confirm.text_cancel'] = 'Annuleren';
+$lang['ClientDialog.confirm.text_confirm'] = 'Bevestigen';
+$lang['ClientDialog.confirm.text_delete'] = 'Verwijderen';
+$lang['ClientDialog.confirm.text_keep'] = 'Bewaren';
 $lang['ClientDialog.confirm.text_no'] = 'Geen';
+$lang['ClientDialog.confirm.text_warning'] = 'Waarschuwing:';
 $lang['ClientDialog.confirm.text_yes'] = 'Ja';
 $lang['ClientDialog.password.btn_cancel'] = 'Annuleren';
 $lang['ClientDialog.password.btn_generate'] = 'genereren';

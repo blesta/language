@@ -15,5 +15,6 @@ $lang['GatewayManager.!error.currencies.not_default'] = '이 게이트웨이가 
 $lang['GatewayManager.!error.currencies[].exists'] = '이 게이트웨이에서 허용되지 않는 통화가 하나 이상 있습니다.';
 $lang['GatewayManager.!error.currencies[].in_use'] = '현재 다른 게이트웨이에서 하나 이상의 통화를 사용 중입니다.';
 $lang['GatewayManager.!error.name.valid'] = '이름이 잘못되었습니다.';
+$lang['GatewayManager.!error.upgrade.exception'] = '회사 #%2$s 에 대한 %1$s 게이트웨이를 업그레이드할 수 없습니다: %3$s';
 $lang['GatewayManager.!error.version.valid'] = '버전이 잘못되었습니다.';
 

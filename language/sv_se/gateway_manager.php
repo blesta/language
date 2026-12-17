@@ -15,5 +15,6 @@ $lang['GatewayManager.!error.currencies.not_default'] = 'Den här gatewayen anv�
 $lang['GatewayManager.!error.currencies[].exists'] = 'Minst en valuta accepteras inte av denna gateway.';
 $lang['GatewayManager.!error.currencies[].in_use'] = 'Minst en valuta används för närvarande av en annan gateway.';
 $lang['GatewayManager.!error.name.valid'] = 'Namnet är ogiltigt.';
+$lang['GatewayManager.!error.upgrade.exception'] = '%1$s -gatewayen kunde inte uppgraderas för företag nr%2$s: %3$s';
 $lang['GatewayManager.!error.version.valid'] = 'Versionen är ogiltig.';
 

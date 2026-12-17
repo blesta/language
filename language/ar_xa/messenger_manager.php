@@ -13,5 +13,6 @@ $lang['MessengerManager.!error.company_id.valid'] = 'معرّف الشركة غ�
 $lang['MessengerManager.!error.dir.valid'] = 'الدليل غير صالح.';
 $lang['MessengerManager.!error.messenger.missing'] = 'لم يتم تكوين أي رسول للنوع المحدد.';
 $lang['MessengerManager.!error.name.valid'] = 'الاسم غير صالح.';
+$lang['MessengerManager.!error.upgrade.exception'] = 'تعذر ترقية جهاز « %1$s » الخاص بالشركة رقم%2$s: %3$s';
 $lang['MessengerManager.!error.version.valid'] = 'الإصدار غير صالح.';
 

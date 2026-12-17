@@ -12,10 +12,17 @@
 $lang['Coingate.!error.api_key.empty'] = 'API Anahtarı boş olamaz';
 $lang['Coingate.!error.api_secret.empty'] = 'API Secret boş olamaz';
 $lang['Coingate.!error.app_id.empty'] = 'APP ID boş olamaz.';
+$lang['Coingate.!error.client.invalid'] = 'CoinGate emrinde geçerli bir müşteriye atıfta bulunulmamıştır.';
 $lang['Coingate.!error.failed.response'] = 'İşlem gerçekleştirilemedi.';
+$lang['Coingate.!error.invoices.invalid'] = 'CoinGate siparişinde belirtilen faturalar doğrulanamadığı için ödeme işleme alınmadı.';
+$lang['Coingate.!error.order.malformed'] = 'Doğrulama amacıyla alınan CoinGate siparişi eksik.';
+$lang['Coingate.!error.order.missing'] = 'Bildirimde CoinGate siparişine ilişkin herhangi bir bilgi yer almıyordu.';
+$lang['Coingate.!error.order.not_found'] = 'CoinGate, bildirimde belirtilen kimlik numarasına ait herhangi bir sipariş bulunmadığını bildiriyor.';
+$lang['Coingate.!error.order.unavailable'] = 'CoinGate siparişi, doğrulama amacıyla alınamadı. Bildirim için yeniden deneme yapılmalıdır.';
 $lang['Coingate.!error.payment.canceled'] = 'İşlem iptal edildi ve işleme alınamadı.';
 $lang['Coingate.!error.payment.expired'] = 'İşlemin süresi doldu ve işleme alınamadı.';
 $lang['Coingate.!error.payment.invalid'] = 'İşlem geçersiz ve işleme alınamadı.';
+$lang['Coingate.!error.token.invalid'] = 'Geri arama jetonu, CoinGate siparişi için geçerli değil.';
 $lang['Coingate.api_key'] = 'API Anahtarı';
 $lang['Coingate.api_secret'] = 'API Gizli';
 $lang['Coingate.app_id'] = 'APP KIMLIĞI';

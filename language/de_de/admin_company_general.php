@@ -71,11 +71,14 @@ $lang['AdminCompanyGeneral.humanverification.field_captcha_enabled_forms_client_
 $lang['AdminCompanyGeneral.humanverification.field_captcha_internalcaptcha'] = 'Internes Captcha';
 $lang['AdminCompanyGeneral.humanverification.field_captcha_none'] = 'Keine';
 $lang['AdminCompanyGeneral.humanverification.field_captcha_recaptcha'] = 'reCaptcha';
+$lang['AdminCompanyGeneral.humanverification.field_login_ip_verification'] = 'Bei Anmeldungen von neuen IP-Adressen einen E-Mail-Bestätigungscode verlangen';
 $lang['AdminCompanyGeneral.humanverification.field_recaptcha_pub_key'] = 'reCaptcha-Website-Schlüssel';
 $lang['AdminCompanyGeneral.humanverification.field_recaptcha_shared_key'] = 'reCaptcha Freigegebener Schlüssel';
 $lang['AdminCompanyGeneral.humanverification.field_submit'] = 'Einstellungen aktualisieren';
 $lang['AdminCompanyGeneral.humanverification.heading_captcha_provider'] = 'Captcha-Anbieter';
 $lang['AdminCompanyGeneral.humanverification.heading_enabled_forms'] = 'Aktivierte Formulare';
+$lang['AdminCompanyGeneral.humanverification.heading_login_verification'] = 'Anmeldeüberprüfung';
+$lang['AdminCompanyGeneral.humanverification.note_login_ip_verification'] = 'Gilt für Mitarbeiter, Kunden und Kontakte ohne Zwei-Faktor-Authentifizierung. Zusammen mit der E-Mail zur Kontosicherheit wird ein Code gesendet, der eingegeben werden muss, um die Anmeldung abzuschließen.';
 $lang['AdminCompanyGeneral.international.boxtitle_international'] = 'Internationalisierung';
 $lang['AdminCompanyGeneral.international.confirm_install'] = 'Sind Sie sicher, dass Sie die Sprache %1$s installieren wollen?';
 $lang['AdminCompanyGeneral.international.confirm_uninstall'] = 'Sind Sie sicher, dass Sie die Sprache %1$s deinstallieren möchten? Diese Sprache wird deinstalliert und alle E-Mail-Vorlagen in dieser Sprache werden dauerhaft gelöscht.';

@@ -11,8 +11,13 @@
 
 $lang['AdminSystemGeneral.!error.cache_dir'] = 'De cache directory moet een bestaande schrijfbare directory zijn.';
 $lang['AdminSystemGeneral.!error.cache_dir_marker'] = 'De cache directory verandering kan niet worden toegepast omdat het marker bestand in config/cache.dir.php niet kan worden geschreven of verwijderd. Geef schrijfrechten op de config directory (en op het marker bestand, als het bestaat) en probeer het opnieuw.';
+$lang['AdminSystemGeneral.!error.dir_not_canonical'] = 'De webmappen ‘upload’, ‘temp’, ‘log’, ‘cache’ en ‘root’ moeten absolute paden zijn en mogen geen segmenten ‘.’ of ‘..’ bevatten.';
 $lang['AdminSystemGeneral.!error.geoip_mbstring_required'] = 'De uitbreiding mbstring is vereist voor deze functie.';
-$lang['AdminSystemGeneral.!error.upload_dir'] = 'De uploaddirectory moet bestaan en buiten de root webdirectory liggen.';
+$lang['AdminSystemGeneral.!error.log_dir'] = 'De logmap moet zich buiten de documentroot van de webserver en de installatiemap van Blesta bevinden.';
+$lang['AdminSystemGeneral.!error.root_web_dir'] = 'De hoofdmap van de webserver moet de documentroot van de webserver zijn waarin deze installatie is opgenomen.';
+$lang['AdminSystemGeneral.!error.root_web_dir_contains_dirs'] = 'De mappen ‘upload’, ‘temp’ en ‘log’ moeten buiten de hoofdmap van de website staan.';
+$lang['AdminSystemGeneral.!error.temp_dir'] = 'De tijdelijke map moet zich buiten de documentroot van de webserver en de installatiemap van Blesta bevinden.';
+$lang['AdminSystemGeneral.!error.upload_dir'] = 'De uploadmap moet bestaan en zich buiten de documentroot van de webserver en de Blesta-installatiemap bevinden.';
 $lang['AdminSystemGeneral.!notice.text_open_basedir_description'] = 'PHP open_basedir is ingeschakeld. Bestandstoegang is beperkt tot: %1$s. Directories buiten deze paden zijn niet toegankelijk.';
 $lang['AdminSystemGeneral.!paymenttypes.is_lang'] = 'Vink dit vakje alleen aan als je een taaldefinitie voor dit betalingstype hebt toegevoegd in het aangepaste taalbestand.';
 $lang['AdminSystemGeneral.!paymenttypes.type'] = 'Indien ingesteld op debit, worden transacties met deze betaalsoort beschouwd als inkomengerelateerd, terwijl credit niet inkomengerelateerd is.';

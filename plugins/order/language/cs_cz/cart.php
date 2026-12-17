@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['Cart.!error.cart_stale'] = 'Od načtení této stránky došlo ke změně obsahu vašeho košíku. Zkontrolujte prosím jeho obsah a zkuste to znovu.';
 $lang['Cart.!error.coupon_applied'] = 'Kupón nebylo možné uplatnit.';
 $lang['Cart.!success.all_items_removed'] = 'Všechny položky byly odstraněny z vašeho košíku.';
 $lang['Cart.!success.coupon_applied'] = 'Kupón byl úspěšně uplatněn.';

@@ -12,10 +12,17 @@
 $lang['Coingate.!error.api_key.empty'] = 'Klíč API nemůže být prázdný';
 $lang['Coingate.!error.api_secret.empty'] = 'API Secret nemůže být prázdné';
 $lang['Coingate.!error.app_id.empty'] = 'ID APP nesmí být prázdné.';
+$lang['Coingate.!error.client.invalid'] = 'Objednávka CoinGate neodkazuje na platného klienta.';
 $lang['Coingate.!error.failed.response'] = 'Transakci nebylo možné zpracovat.';
+$lang['Coingate.!error.invoices.invalid'] = 'Faktury, na které odkazuje objednávka CoinGate, nebylo možné ověřit, a proto nebyla platba zaúčtována.';
+$lang['Coingate.!error.order.malformed'] = 'Objednávka CoinGate načtená za účelem ověření je neúplná.';
+$lang['Coingate.!error.order.missing'] = 'V oznámení nebyla uvedena žádná objednávka přes CoinGate.';
+$lang['Coingate.!error.order.not_found'] = 'CoinGate uvádí, že neexistuje žádná objednávka s ID uvedeným v oznámení.';
+$lang['Coingate.!error.order.unavailable'] = 'Objednávku CoinGate se nepodařilo načíst za účelem ověření. Zkuste odeslat oznámení znovu.';
 $lang['Coingate.!error.payment.canceled'] = 'Transakce je zrušena a nemohla být zpracována.';
 $lang['Coingate.!error.payment.expired'] = 'Platnost transakce vypršela a nemohla být zpracována.';
 $lang['Coingate.!error.payment.invalid'] = 'Transakce je neplatná a nemohla být zpracována.';
+$lang['Coingate.!error.token.invalid'] = 'Token pro zpětné volání není pro objednávku CoinGate platný.';
 $lang['Coingate.api_key'] = 'Klíč API';
 $lang['Coingate.api_secret'] = 'Tajemství API';
 $lang['Coingate.app_id'] = 'ID APLIKACE APP';

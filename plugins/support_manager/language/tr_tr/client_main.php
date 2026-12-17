@@ -10,6 +10,7 @@
  */
 
 $lang['ClientMain.index.any'] = 'Herhangi bir';
+$lang['ClientMain.index.boxtitle_recent_tickets'] = 'Son Dönemdeki Destek Talepleri';
 $lang['ClientMain.index.boxtitle_tickets'] = 'Biletler';
 $lang['ClientMain.index.category_closed'] = 'Kapalı';
 $lang['ClientMain.index.category_open'] = 'Açık';
@@ -32,5 +33,6 @@ $lang['ClientMain.index.minutes'] = '%1$s dakika';
 $lang['ClientMain.index.no_results'] = 'Şu anda bu statüde bilet bulunmamaktadır.';
 $lang['ClientMain.index.option_close'] = 'Kapat';
 $lang['ClientMain.index.option_reply'] = 'Yanıtla';
+$lang['ClientMain.index.option_view'] = 'Görüntüle';
 $lang['ClientMain.index.page_title'] = 'Destek > Biletler';
 

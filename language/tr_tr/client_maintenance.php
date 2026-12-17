@@ -11,4 +11,5 @@
 
 $lang['ClientMaintenance.index.maintenance_heading'] = 'Bakım Modu';
 $lang['ClientMaintenance.index.page_title'] = 'Bakım';
+$lang['ClientMaintenance.index.refresh'] = 'Sayfayı Yenile';
 

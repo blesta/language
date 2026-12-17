@@ -15,5 +15,6 @@ $lang['GatewayManager.!error.currencies.not_default'] = '该网关被用作一�
 $lang['GatewayManager.!error.currencies[].exists'] = '该网关不接受至少一种货币。';
 $lang['GatewayManager.!error.currencies[].in_use'] = '至少有一种货币目前正被另一个网关使用。';
 $lang['GatewayManager.!error.name.valid'] = '名称无效。';
+$lang['GatewayManager.!error.upgrade.exception'] = '无法为公司编号 #%2$s 升级%1$s 网关：%3$s';
 $lang['GatewayManager.!error.version.valid'] = '版本无效。';
 

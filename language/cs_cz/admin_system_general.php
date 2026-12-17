@@ -11,8 +11,13 @@
 
 $lang['AdminSystemGeneral.!error.cache_dir'] = 'Adresář mezipaměti musí být existující adresář, do kterého lze zapisovat.';
 $lang['AdminSystemGeneral.!error.cache_dir_marker'] = 'Změnu adresáře mezipaměti nelze použít, protože soubor se značkami na adrese config/cache.dir.php nelze zapsat ani odstranit. Udělte právo zápisu do adresáře config (a do souboru marker, pokud existuje) a zkuste to znovu.';
+$lang['AdminSystemGeneral.!error.dir_not_canonical'] = 'Webové adresáře „upload“, „temp“, „log“, „cache“ a „root“ musí být uvedeny jako absolutní cesty a nesmí obsahovat úseky „.“ ani „..“.';
 $lang['AdminSystemGeneral.!error.geoip_mbstring_required'] = 'Pro tuto funkci je vyžadováno rozšíření mbstring.';
-$lang['AdminSystemGeneral.!error.upload_dir'] = 'Adresář pro nahrávání musí existovat a musí být mimo kořenový adresář webu.';
+$lang['AdminSystemGeneral.!error.log_dir'] = 'Adresář s protokoly musí být mimo kořenový adresář webového serveru a mimo instalační adresář Blesty.';
+$lang['AdminSystemGeneral.!error.root_web_dir'] = 'Kořenový webový adresář musí být kořenovým adresářem webového serveru, v němž je tato instalace umístěna.';
+$lang['AdminSystemGeneral.!error.root_web_dir_contains_dirs'] = 'Adresáře „upload“, „temp“ a „log“ musí být umístěny mimo kořenový adresář webu.';
+$lang['AdminSystemGeneral.!error.temp_dir'] = 'Dočasný adresář musí být mimo kořenový adresář webového serveru i mimo instalační adresář Blesty.';
+$lang['AdminSystemGeneral.!error.upload_dir'] = 'Adresář pro nahrávání souborů musí existovat a musí se nacházet mimo kořenový adresář webového serveru i mimo instalační adresář Blesty.';
 $lang['AdminSystemGeneral.!notice.text_open_basedir_description'] = 'PHP open_basedir je povolen. Přístup k souborům je omezen na: %1$s. K adresářům mimo tyto cesty nelze přistupovat.';
 $lang['AdminSystemGeneral.!paymenttypes.is_lang'] = 'Toto políčko zaškrtněte pouze v případě, že jste přidali definici jazyka pro tento typ platby do vlastního jazykového souboru.';
 $lang['AdminSystemGeneral.!paymenttypes.type'] = 'Pokud je nastavena hodnota debetní, jsou transakce využívající tento typ platby považovány za příjmové, zatímco kreditní jsou nepříjmové.';

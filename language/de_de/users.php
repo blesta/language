@@ -19,7 +19,9 @@ $lang['Users.!error.new_password.format_any_no_space'] = 'Das Passwort muss mind
 $lang['Users.!error.new_password.format_custom'] = 'Das Passwort entspricht nicht den Anforderungen: %2$s';
 $lang['Users.!error.new_password.format_num'] = 'Das Passwort muss aus mindestens %1$s Zeichen bestehen und darf nur Zahlen enthalten.';
 $lang['Users.!error.new_password.matches'] = 'Die Kennwörter stimmen nicht überein.';
+$lang['Users.!error.otp.attempts'] = 'Es wurden zu viele fehlgeschlagene Versuche zur Eingabe des Einmalpassworts festgestellt.';
 $lang['Users.!error.otp.auth'] = 'Das eingegebene Einmalpasswort ist ungültig. Die maximale Länge beträgt 16 Zeichen';
+$lang['Users.!error.otp.resend'] = 'Derzeit kann kein neuer Bestätigungscode gesendet werden. Bitte warten Sie eine Minute, bevor Sie es erneut versuchen.';
 $lang['Users.!error.password_requirement.digit'] = 'Ziffer';
 $lang['Users.!error.password_requirement.length_between'] = 'zwischen %1$s und %2$s Zeichen';
 $lang['Users.!error.password_requirement.length_exact'] = 'genau %1$s Zeichen';
@@ -38,4 +40,6 @@ $lang['Users.!error.username.auth'] = 'Für diese Benutzer/Kennwort-Kombination 
 $lang['Users.!error.username.company'] = 'Sie sind nicht berechtigt, sich an dieser Stelle anzumelden.';
 $lang['Users.!error.username.empty'] = 'Bitte geben Sie einen Benutzernamen ein.';
 $lang['Users.!error.username.unique'] = 'Dieser Benutzername ist bereits vergeben.';
+$lang['Users.account_security.device'] = '%1$s auf %2$s';
+$lang['Users.account_security.unknown'] = 'Unbekannt';
 

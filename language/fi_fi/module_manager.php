@@ -21,5 +21,6 @@ $lang['ModuleManager.!error.module_rows[].valid'] = 'Yksi tai useampi määritet
 $lang['ModuleManager.!error.name.empty'] = 'Sinun on määritettävä ryhmälle nimi.';
 $lang['ModuleManager.!error.name.valid'] = 'Nimi on virheellinen.';
 $lang['ModuleManager.!error.type_id.valid'] = 'Tyyppitunnus on virheellinen.';
+$lang['ModuleManager.!error.upgrade.exception'] = '%1$s -moduulia ei voitu päivittää yritykselle nro%2$s: %3$s';
 $lang['ModuleManager.!error.version.valid'] = 'Versio ei ole kelvollinen.';
 

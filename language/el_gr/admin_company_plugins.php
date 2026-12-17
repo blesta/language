@@ -62,6 +62,7 @@ $lang['AdminCompanyPlugins.settings.event.clients.delete'] = 'Αυτό το συ
 $lang['AdminCompanyPlugins.settings.event.clients.deletenote'] = 'Αυτό το συμβάν ενεργοποιείται όταν διαγράφεται μια σημείωση πελάτη.';
 $lang['AdminCompanyPlugins.settings.event.clients.edit'] = 'Αυτό το συμβάν ενεργοποιείται όταν ενημερώνεται ένας πελάτης.';
 $lang['AdminCompanyPlugins.settings.event.clients.editnote'] = 'Αυτό το συμβάν ενεργοποιείται όταν ενημερώνεται μια σημείωση πελάτη.';
+$lang['AdminCompanyPlugins.settings.event.clientsearch.getresults'] = 'Αυτό το συμβάν ενεργοποιείται όταν ένας πελάτης πραγματοποιεί αναζήτηση στην πύλη πελατών.';
 $lang['AdminCompanyPlugins.settings.event.companies.add'] = 'Αυτό το συμβάν ενεργοποιείται όταν δημιουργείται μια εταιρεία.';
 $lang['AdminCompanyPlugins.settings.event.companies.delete'] = 'Αυτό το συμβάν ενεργοποιείται όταν μια εταιρεία διαγράφεται.';
 $lang['AdminCompanyPlugins.settings.event.companies.edit'] = 'Αυτό το συμβάν ενεργοποιείται όταν ενημερώνεται μια εταιρεία.';

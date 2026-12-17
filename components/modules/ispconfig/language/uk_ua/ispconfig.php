@@ -10,7 +10,9 @@
  */
 
 $lang['Ispconfig.!error.account_limit_valid'] = 'Ліміт рахунку має бути залишено порожнім (для необмежених рахунків) або задано цілим числом.';
+$lang['Ispconfig.!error.api.client_not_found'] = 'Не вдалося знайти клієнт ISPConfig «%1$s ».';
 $lang['Ispconfig.!error.api.internal'] = 'Сталася внутрішня помилка або сервер не відповів на запит.';
+$lang['Ispconfig.!error.api.shared_client'] = 'Клієнт ISPConfig «%1$s » використовується іншою службою, тому зміна шаблону обмежень для нього вплине на обидві служби. Замість цього змініть обмеження в ISPConfig або змініть пакет без використання цього модуля.';
 $lang['Ispconfig.!error.host_name_valid'] = 'Ім\'я хоста видається недійсним.';
 $lang['Ispconfig.!error.ispconfig_domain.format'] = 'Будь ласка, введіть дійсне доменне ім\'я, наприклад, domain.com.';
 $lang['Ispconfig.!error.ispconfig_domain.test'] = 'Доменне ім\'я не може починатися з \'test\'.';

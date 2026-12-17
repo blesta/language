@@ -1,0 +1,24 @@
+<?php
+/**
+ * Summary
+ *
+ * @package blesta
+ * @subpackage blesta.language.ar_xa
+ * @copyright Copyright (c) 2026, Phillips Data, Inc.
+ * @license http://www.blesta.com/license/ The Blesta License Agreement
+ * @link http://www.blesta.com/ Blesta
+ */
+
+$lang['Summary.index.box_heading'] = 'سلة التسوق الخاصة بك';
+$lang['Summary.index.cart_empty'] = 'لا توجد أي منتجات في سلة التسوق الخاصة بك.';
+$lang['Summary.index.checkout_btn'] = 'الخروج';
+$lang['Summary.index.coupon'] = 'قسيمة';
+$lang['Summary.index.coupon_btn'] = 'استرداد';
+$lang['Summary.index.field_password'] = 'كلمة المرور';
+$lang['Summary.index.field_username'] = 'اسم المستخدم';
+$lang['Summary.index.have_coupon'] = 'هل لديك قسيمة؟';
+$lang['Summary.index.link_resetpassword'] = 'إعادة تعيين كلمة المرور الخاصة بي';
+$lang['Summary.index.login_btn'] = 'تسجيل الدخول';
+$lang['Summary.index.login_customer'] = 'هل أنت عميل حالي؟';
+$lang['Summary.index.login_link'] = 'تسجيل الدخول';
+

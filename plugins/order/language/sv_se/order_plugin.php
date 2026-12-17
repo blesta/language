@@ -14,6 +14,7 @@ $lang['AdminCompanyPlugins.settings.event.domains.disable'] = 'Denna händelse u
 $lang['AdminCompanyPlugins.settings.event.domains.enable'] = 'Denna händelse utlöses när en TLD aktiveras från Domain Manager.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatedomainscompanysettingsafter'] = 'Denna händelse utlöses efter att företagsinställningarna för Domain Manager har uppdaterats.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatepricingafter'] = 'Denna händelse utlöses när prissättningen av en toppdomän uppdateras.';
+$lang['OrderPlugin.!error.templates_move_failed'] = 'Flytta dessa mallpaket för beställningsformulär manuellt till %2$s, annars kommer alla beställningsformulär som använder dem att använda standardmallen: %1$s.';
 $lang['OrderPlugin.action_staff_client.affiliates'] = 'Hantera affiliate';
 $lang['OrderPlugin.admin_affiliates.name'] = 'Anslutna företag';
 $lang['OrderPlugin.admin_affiliates.payment_methods'] = 'Betalningsmetoder för affiliates';

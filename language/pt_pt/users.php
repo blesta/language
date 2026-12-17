@@ -19,7 +19,9 @@ $lang['Users.!error.new_password.format_any_no_space'] = 'A palavra-passe deve t
 $lang['Users.!error.new_password.format_custom'] = 'A palavra-passe não cumpre os requisitos: %2$s';
 $lang['Users.!error.new_password.format_num'] = 'A palavra-passe deve ter pelo menos %1$s caracteres e conter apenas números.';
 $lang['Users.!error.new_password.matches'] = 'As palavras-passe não coincidem.';
+$lang['Users.!error.otp.attempts'] = 'Foram detetadas demasiadas tentativas falhadas de introduzir a palavra-passe única.';
 $lang['Users.!error.otp.auth'] = 'A palavra-passe de uso único introduzida é inválida. O comprimento máximo é de 16 caracteres';
+$lang['Users.!error.otp.resend'] = 'De momento, não é possível enviar um novo código de verificação. Por favor, aguarde um minuto antes de tentar novamente.';
 $lang['Users.!error.password_requirement.digit'] = 'dígito';
 $lang['Users.!error.password_requirement.length_between'] = 'entre %1$s e %2$s caracteres';
 $lang['Users.!error.password_requirement.length_exact'] = 'exatamente %1$s caracteres';
@@ -38,4 +40,6 @@ $lang['Users.!error.username.auth'] = 'Não foram encontradas correspondências 
 $lang['Users.!error.username.company'] = 'Não está autorizado a iniciar sessão neste local.';
 $lang['Users.!error.username.empty'] = 'Introduza um nome de utilizador.';
 $lang['Users.!error.username.unique'] = 'Esse nome de utilizador já foi utilizado.';
+$lang['Users.account_security.device'] = '%1$s em %2$s';
+$lang['Users.account_security.unknown'] = 'Desconhecido';
 

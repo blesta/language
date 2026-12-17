@@ -251,6 +251,7 @@ $lang['Internetbs.tab_whois.section_Admin'] = 'Administrator';
 $lang['Internetbs.tab_whois.section_Billing'] = 'Fakturowanie';
 $lang['Internetbs.tab_whois.section_Registrant'] = 'Rejestrujący';
 $lang['Internetbs.tab_whois.section_Technical'] = 'Techniczne';
+$lang['Internetbs.transfer.Domain'] = 'Domena';
 $lang['Internetbs.transfer.transferAuthInfo'] = 'Kod PPE';
 $lang['Internetbs.whois.Admin_City'] = 'Miasto';
 $lang['Internetbs.whois.Admin_CountryCode'] = 'Kod kraju';

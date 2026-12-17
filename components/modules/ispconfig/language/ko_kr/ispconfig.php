@@ -10,7 +10,9 @@
  */
 
 $lang['Ispconfig.!error.account_limit_valid'] = '계정 제한은 비워 두거나(무제한 계정의 경우) 정수 값으로 설정해야 합니다.';
+$lang['Ispconfig.!error.api.client_not_found'] = 'ISPConfig 클라이언트 “%1$s ”을 찾을 수 없습니다.';
 $lang['Ispconfig.!error.api.internal'] = '내부 오류가 발생했거나 서버가 요청에 응답하지 않았습니다.';
+$lang['Ispconfig.!error.api.shared_client'] = 'ISPConfig 클라이언트 “%1$s ”는 다른 서비스에서도 사용되고 있으므로, 해당 클라이언트의 제한 설정 템플릿을 변경하면 두 서비스 모두에 영향을 미치게 됩니다. 대신 ISPConfig에서 제한 설정을 변경하거나, 해당 모듈을 사용하지 않고 패키지를 변경하십시오.';
 $lang['Ispconfig.!error.host_name_valid'] = '호스트 이름이 유효하지 않은 것 같습니다.';
 $lang['Ispconfig.!error.ispconfig_domain.format'] = '유효한 도메인 이름(예: domain.com)을 입력하세요.';
 $lang['Ispconfig.!error.ispconfig_domain.test'] = '도메인 이름은 \'test\'로 시작할 수 없습니다.';

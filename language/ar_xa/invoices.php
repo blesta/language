@@ -87,6 +87,7 @@ $lang['Invoices.!line_item.service_setup_fee_description'] = '%1$s - %2$s رسو
 $lang['Invoices.!note_private.line_item'] = '- %1$s @ %2$s: %3$s';
 $lang['Invoices.!note_private.removed_lines'] = 'البنود التي تمت إزالتها:';
 $lang['Invoices.!note_private.service_cancel_date'] = 'تم إلغاء الخدمة رقم%1$s %2$s .';
+$lang['Invoices.!note_private.service_cancel_renewal'] = 'تم حذف تجديد الخدمة رقم%1$s نظرًا لإلغاء الخدمة %2$s.';
 $lang['Invoices.cache_methods.json'] = 'JSON';
 $lang['Invoices.cache_methods.json_pdf'] = 'JSON + PDF';
 $lang['Invoices.cache_methods.none'] = 'لا يوجد';

@@ -10,6 +10,7 @@
  */
 
 $lang['SystemUpgrade.!error.backup_db_failed'] = 'Database back-up mislukt. De upgrade kan niet doorgaan zonder een betrouwbare back-up.';
+$lang['SystemUpgrade.!error.backup_dir_unsafe'] = 'De back-upmap %1$s is niet veilig om te gebruiken: deze moet eigendom zijn van de webservergebruiker, zodat deze als privé kan worden ingesteld (modus 0700).';
 $lang['SystemUpgrade.!error.backup_files_failed'] = 'Bestandsback-up mislukt. De upgrade kan niet doorgaan zonder een betrouwbare back-up.';
 $lang['SystemUpgrade.!error.download_failed'] = 'Download van het releasebestand mislukt.';
 $lang['SystemUpgrade.!error.environment_fail'] = 'Een of meer omgevingscontroles zijn mislukt. Los de problemen op voordat u de upgrade uitvoert.';
@@ -24,6 +25,7 @@ $lang['SystemUpgrade.!error.signature_missing'] = 'De release bevat geen cryptog
 $lang['SystemUpgrade.!error.upgrade_locked'] = 'Er is al een upgrade aan de gang (gestart door personeels-ID %1$s op %2$s).';
 $lang['SystemUpgrade.!error.upgrader_crashed'] = 'Het upgradeproces lijkt onverwacht te zijn gestopt. Controleer de onderstaande back-uppaden voor herstel.';
 $lang['SystemUpgrade.!error.upgrader_failed'] = 'Het upgradeproces is niet voorbereid of gestart.';
+$lang['SystemUpgrade.!error.workdir_failed'] = 'Het is niet gelukt om een privé-werkmap voor de upgrade aan te maken. Controleer of de instelling voor de tijdelijke map naar een locatie verwijst waar schrijftoegang mogelijk is, en of er niet tegelijkertijd een andere upgrade is gestart.';
 $lang['SystemUpgrade.environment.config_fail'] = 'Configuratie: blesta.php is niet beschrijfbaar.';
 $lang['SystemUpgrade.environment.config_pass'] = 'Configuratie: blesta.php is beschrijfbaar.';
 $lang['SystemUpgrade.environment.disk_pass'] = 'Schijfruimte: %1$s beschikbaar.';
@@ -32,10 +34,12 @@ $lang['SystemUpgrade.environment.exec_fail'] = 'Shell toegang: exec() functie is
 $lang['SystemUpgrade.environment.exec_pass'] = 'Shell toegang: exec() functie is beschikbaar.';
 $lang['SystemUpgrade.environment.mysqldump_fail'] = 'Database back-up: mysqldump commando is niet beschikbaar. Installeer de mysql-client tools.';
 $lang['SystemUpgrade.environment.mysqldump_pass'] = 'Database back-up: mysqldump commando is beschikbaar.';
-$lang['SystemUpgrade.environment.os_fail'] = 'Self-upgrade wordt alleen ondersteund op Linux-omgevingen.';
-$lang['SystemUpgrade.environment.os_pass'] = 'Besturingssysteem: Linux gedetecteerd.';
+$lang['SystemUpgrade.environment.os_fail'] = 'Zelfupgraden wordt alleen ondersteund in Linux- en macOS-omgevingen.';
+$lang['SystemUpgrade.environment.os_pass'] = 'Besturingssysteem: ondersteunde omgeving gedetecteerd.';
 $lang['SystemUpgrade.environment.ownership_fail'] = 'Bestandseigendom: %1$s sleuteldirectories zijn geen eigendom van de webservergebruiker.';
 $lang['SystemUpgrade.environment.ownership_pass'] = 'Bestandseigendom: Alle belangrijke mappen zijn eigendom van de webservergebruiker.';
+$lang['SystemUpgrade.environment.posix_fail'] = 'Controles op bestandsrechten: de PHP POSIX-extensie is niet beschikbaar. Deze is nodig om de eigendomsrechten van de upgradebestanden te controleren.';
+$lang['SystemUpgrade.environment.posix_pass'] = 'Controle op bestandsrechten: de PHP POSIX-extensie is beschikbaar.';
 $lang['SystemUpgrade.environment.rsync_fail'] = 'Bestandssynchronisatie: rsync commando is niet beschikbaar. Installeer rsync.';
 $lang['SystemUpgrade.environment.rsync_pass'] = 'Bestandssynchronisatie: rsync commando is beschikbaar.';
 $lang['SystemUpgrade.environment.setsid_pass'] = 'Proces ontkoppeling: setsid commando is beschikbaar.';

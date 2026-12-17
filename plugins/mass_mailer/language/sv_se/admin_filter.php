@@ -47,5 +47,6 @@ $lang['AdminFilter.index.form.service_statuses'] = 'Status för tjänster';
 $lang['AdminFilter.index.heading.client_filters'] = 'Alternativ för filtrering av klienter';
 $lang['AdminFilter.index.heading.service_filters'] = 'Alternativ för filtrering av tjänster';
 $lang['AdminFilter.index.page_title'] = 'Massutskick > Filter';
+$lang['AdminFilter.index.text.package_keyboard_hint'] = 'Klicka eller använd piltangenterna för att välja paket, tryck på mellanslagstangenten för att markera flera samtidigt och tryck på Enter eller piltangenterna för att flytta dem mellan listorna.';
 $lang['AdminFilter.text.all'] = 'Alla';
 

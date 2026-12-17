@@ -11,6 +11,7 @@
 
 $lang['AdminSettings.!success.settings_updated'] = 'Pengaturan afiliasi telah diperbarui.';
 $lang['AdminSettings.settings.boxtitle_settings'] = 'Pengaturan Umum';
+$lang['AdminSettings.settings.field_allow_currency_selection'] = 'Izinkan Pemilihan Mata Uang Pencairan';
 $lang['AdminSettings.settings.field_commission_amount'] = 'Jumlah Komisi';
 $lang['AdminSettings.settings.field_commission_type'] = 'Jenis Komisi';
 $lang['AdminSettings.settings.field_cookie_tld'] = 'Durasi Cookie (dalam Hari)';
@@ -24,6 +25,7 @@ $lang['AdminSettings.settings.field_withdrawal_currency'] = 'Mata Uang Penarikan
 $lang['AdminSettings.settings.submit_cancel'] = 'Batal';
 $lang['AdminSettings.settings.submit_settings'] = 'Menyimpan Pengaturan';
 $lang['AdminSettings.settings.text_inheritance'] = 'Pengaturan afiliasi perusahaan diwarisi oleh afiliasi yang baru dibuat, tetapi setelah itu akan digantikan oleh pengaturan afiliasi individu';
+$lang['AdminSettings.settings.tooltip_allow_currency_selection'] = 'Apakah mitra afiliasi dapat meminta pembayaran dalam mata uang selain mata uang penarikan mereka. Mata uang hanya dapat dipilih jika telah dikonfigurasi untuk perusahaan ini dan nilai tukarnya berbeda dari mata uang penarikan, karena mata uang yang memiliki nilai tukar yang sama akan dibayarkan dengan rasio 1:1.';
 $lang['AdminSettings.settings.tooltip_commission_type'] = 'Metode perhitungan yang digunakan untuk menentukan komisi rujukan.  Nilai tetap per pesanan atau persentase dari total pesanan.';
 $lang['AdminSettings.settings.tooltip_cookie_tld'] = 'Hari-hari di mana cookie afiliasi tetap berlaku setelah tautan rujukan diikuti.';
 $lang['AdminSettings.settings.tooltip_maturity_days'] = 'Jumlah hari setelah pembayaran, rujukan jatuh tempo dan tersedia untuk pembayaran.';

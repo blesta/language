@@ -10,6 +10,7 @@
  */
 
 $lang['SystemUpgrade.!error.backup_db_failed'] = 'Το backup της βάσης δεδομένων απέτυχε. Η αναβάθμιση δεν μπορεί να προχωρήσει χωρίς αξιόπιστο αντίγραφο ασφαλείας.';
+$lang['SystemUpgrade.!error.backup_dir_unsafe'] = 'Ο κατάλογος αντιγράφων ασφαλείας %1$s δεν είναι ασφαλής για χρήση: πρέπει να ανήκει στον χρήστη του διακομιστή ιστού, ώστε να μπορεί να οριστεί ως ιδιωτικός (τρόπος πρόσβασης 0700).';
 $lang['SystemUpgrade.!error.backup_files_failed'] = 'Το backup αρχείου απέτυχε. Η αναβάθμιση δεν μπορεί να προχωρήσει χωρίς αξιόπιστο αντίγραφο ασφαλείας.';
 $lang['SystemUpgrade.!error.download_failed'] = 'Απέτυχε η λήψη του αρχείου έκδοσης.';
 $lang['SystemUpgrade.!error.environment_fail'] = 'Ένας ή περισσότεροι έλεγχοι περιβάλλοντος απέτυχαν. Επιλύστε τα προβλήματα πριν από την αναβάθμιση.';
@@ -24,6 +25,7 @@ $lang['SystemUpgrade.!error.signature_missing'] = 'Η έκδοση δεν περ
 $lang['SystemUpgrade.!error.upgrade_locked'] = 'Μια αναβάθμιση βρίσκεται ήδη σε εξέλιξη (ξεκίνησε από το προσωπικό με αναγνωριστικό %1$s στο %2$s).';
 $lang['SystemUpgrade.!error.upgrader_crashed'] = 'Η διαδικασία αναβάθμισης φαίνεται να σταμάτησε απροσδόκητα. Ελέγξτε τις παρακάτω διαδρομές δημιουργίας αντιγράφων ασφαλείας για ανάκτηση.';
 $lang['SystemUpgrade.!error.upgrader_failed'] = 'Απέτυχε η προετοιμασία ή η εκκίνηση της διαδικασίας αναβάθμισης.';
+$lang['SystemUpgrade.!error.workdir_failed'] = 'Δεν κατέστη δυνατή η δημιουργία ενός ιδιωτικού καταλόγου εργασίας για την αναβάθμιση. Βεβαιωθείτε ότι η ρύθμιση του προσωρινού καταλόγου παραπέμπει σε μια θέση με δικαιώματα εγγραφής και ότι δεν έχει ξεκινήσει ταυτόχρονα καμία άλλη αναβάθμιση.';
 $lang['SystemUpgrade.environment.config_fail'] = 'Διαμόρφωση: το αρχείο blesta.php δεν είναι εγγράψιμο.';
 $lang['SystemUpgrade.environment.config_pass'] = 'Ρύθμιση παραμέτρων: το αρχείο blesta.php είναι εγγράψιμο.';
 $lang['SystemUpgrade.environment.disk_pass'] = 'Χώρος στο δίσκο: %1$s διαθέσιμος.';
@@ -32,10 +34,12 @@ $lang['SystemUpgrade.environment.exec_fail'] = 'Πρόσβαση στο κέλυ
 $lang['SystemUpgrade.environment.exec_pass'] = 'Πρόσβαση στο κέλυφος: η συνάρτηση exec() είναι διαθέσιμη.';
 $lang['SystemUpgrade.environment.mysqldump_fail'] = 'Δημιουργία αντιγράφων ασφαλείας βάσης δεδομένων: η εντολή mysqldump δεν είναι διαθέσιμη. Εγκαταστήστε τα εργαλεία mysql-client.';
 $lang['SystemUpgrade.environment.mysqldump_pass'] = 'Δημιουργία αντιγράφων ασφαλείας βάσης δεδομένων: η εντολή mysqldump είναι διαθέσιμη.';
-$lang['SystemUpgrade.environment.os_fail'] = 'Η αυτοαναβάθμιση υποστηρίζεται μόνο σε περιβάλλοντα Linux.';
-$lang['SystemUpgrade.environment.os_pass'] = 'Λειτουργικό σύστημα: Linux.';
+$lang['SystemUpgrade.environment.os_fail'] = 'Η αυτόματη αναβάθμιση υποστηρίζεται μόνο σε περιβάλλοντα Linux και macOS.';
+$lang['SystemUpgrade.environment.os_pass'] = 'Λειτουργικό σύστημα: εντοπίστηκε συμβατό περιβάλλον.';
 $lang['SystemUpgrade.environment.ownership_fail'] = 'Ιδιοκτησία αρχείου: Οι βασικοί κατάλογοι %1$s δεν ανήκουν στον χρήστη του διακομιστή ιστού.';
 $lang['SystemUpgrade.environment.ownership_pass'] = 'Ιδιοκτησία αρχείου: Όλοι οι βασικοί κατάλογοι ανήκουν στον χρήστη του διακομιστή ιστού.';
+$lang['SystemUpgrade.environment.posix_fail'] = 'Έλεγχοι ιδιοκτησίας αρχείων: Η επέκταση posix της PHP δεν είναι διαθέσιμη. Απαιτείται για την επαλήθευση της ιδιοκτησίας των αρχείων αναβάθμισης.';
+$lang['SystemUpgrade.environment.posix_pass'] = 'Έλεγχοι ιδιοκτησίας αρχείων: Η επέκταση PHP posix είναι διαθέσιμη.';
 $lang['SystemUpgrade.environment.rsync_fail'] = 'Συγχρονισμός αρχείων: η εντολή rsync δεν είναι διαθέσιμη. Παρακαλούμε εγκαταστήστε το rsync.';
 $lang['SystemUpgrade.environment.rsync_pass'] = 'Συγχρονισμός αρχείων: η εντολή rsync είναι διαθέσιμη.';
 $lang['SystemUpgrade.environment.setsid_pass'] = 'Αποσύνδεση διεργασίας: η εντολή setsid είναι διαθέσιμη.';

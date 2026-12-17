@@ -71,11 +71,14 @@ $lang['AdminCompanyGeneral.humanverification.field_captcha_enabled_forms_client_
 $lang['AdminCompanyGeneral.humanverification.field_captcha_internalcaptcha'] = '内部验证码';
 $lang['AdminCompanyGeneral.humanverification.field_captcha_none'] = '无';
 $lang['AdminCompanyGeneral.humanverification.field_captcha_recaptcha'] = '重新验证';
+$lang['AdminCompanyGeneral.humanverification.field_login_ip_verification'] = '要求从新IP地址登录时提供电子邮件验证码';
 $lang['AdminCompanyGeneral.humanverification.field_recaptcha_pub_key'] = 'reCaptcha 站点密钥';
 $lang['AdminCompanyGeneral.humanverification.field_recaptcha_shared_key'] = 'reCaptcha 共享密钥';
 $lang['AdminCompanyGeneral.humanverification.field_submit'] = '更新设置';
 $lang['AdminCompanyGeneral.humanverification.heading_captcha_provider'] = '验证码提供商';
 $lang['AdminCompanyGeneral.humanverification.heading_enabled_forms'] = '启用表格';
+$lang['AdminCompanyGeneral.humanverification.heading_login_verification'] = '登录验证';
+$lang['AdminCompanyGeneral.humanverification.note_login_ip_verification'] = '适用于未启用双因素认证的员工、客户和联系人。系统会随“账户安全”邮件发送一条验证码，必须输入该验证码才能完成登录。';
 $lang['AdminCompanyGeneral.international.boxtitle_international'] = '国际化';
 $lang['AdminCompanyGeneral.international.confirm_install'] = '您确定要安装 %1$s 语言吗？';
 $lang['AdminCompanyGeneral.international.confirm_uninstall'] = '您确定要卸载 %1$s 语言吗？此语言将被卸载，此语言的所有电子邮件模板将被永久删除。';

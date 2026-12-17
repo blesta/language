@@ -18,6 +18,7 @@ $lang['OrderAffiliatePayouts.!error.payout_id.exists'] = 'Maksutunnus on virheel
 $lang['OrderAffiliatePayouts.!error.requested_amount.format'] = 'Pyydetyn summan on oltava luku.';
 $lang['OrderAffiliatePayouts.!error.requested_amount.valid'] = 'Pyydetty summa ylittää maksurajat.';
 $lang['OrderAffiliatePayouts.!error.requested_currency.length'] = 'Pyydetyn valuuttakoodin on oltava 3 merkkiä pitkä.';
+$lang['OrderAffiliatePayouts.!error.requested_currency.valid'] = 'Pyydettyä valuuttaa ei ole saatavilla maksuja varten.';
 $lang['OrderAffiliatePayouts.!error.status.valid'] = 'Valitse kelvollinen maksun tila.';
 $lang['OrderAffiliatePayouts.bell.payout_requested.message'] = '%1$s pyysi maksua %2$s';
 $lang['OrderAffiliatePayouts.bell.payout_requested.title'] = 'Nostopyyntö';

@@ -1,0 +1,24 @@
+<?php
+/**
+ * Summary
+ *
+ * @package blesta
+ * @subpackage blesta.language.es_es
+ * @copyright Copyright (c) 2026, Phillips Data, Inc.
+ * @license http://www.blesta.com/license/ The Blesta License Agreement
+ * @link http://www.blesta.com/ Blesta
+ */
+
+$lang['Summary.index.box_heading'] = 'Tu carrito';
+$lang['Summary.index.cart_empty'] = 'No hay artículos en tu carrito.';
+$lang['Summary.index.checkout_btn'] = 'Finalizar la compra';
+$lang['Summary.index.coupon'] = 'Cupón';
+$lang['Summary.index.coupon_btn'] = 'Canjear';
+$lang['Summary.index.field_password'] = 'Contraseña';
+$lang['Summary.index.field_username'] = 'Nombre de usuario';
+$lang['Summary.index.have_coupon'] = '¿Tienes algún cupón?';
+$lang['Summary.index.link_resetpassword'] = 'Restablecer mi contraseña';
+$lang['Summary.index.login_btn'] = 'Iniciar sesión';
+$lang['Summary.index.login_customer'] = '¿Ya eres cliente?';
+$lang['Summary.index.login_link'] = 'Iniciar sesión';
+

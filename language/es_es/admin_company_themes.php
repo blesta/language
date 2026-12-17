@@ -12,6 +12,7 @@
 $lang['AdminCompanyThemes.!error.import_file.missing'] = 'Por favor, cargue un tema para importar.';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_admin'] = 'El tema importado no es un tema de interfaz de administración.';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_client'] = 'El tema importado no es un tema de interfaz de cliente.';
+$lang['AdminCompanyThemes.!notice.theme_not_applied'] = 'Actualmente, la plantilla de cliente de Meridian no aplica los colores del tema ni el CSS personalizado, por lo que los colores y el CSS personalizado que se configuren aquí no tendrán ningún efecto en el área de cliente. Para aplicarlos, activa la opción «Aplicar colores del tema y CSS personalizado» en <a href="%1$s">«Aspecto» &gt; «Plantilla</a>».';
 $lang['AdminCompanyThemes.!success.theme_added'] = 'El tema "%1$s" se ha añadido correctamente.';
 $lang['AdminCompanyThemes.!success.theme_deleted'] = 'El tema "%1$s" se ha eliminado correctamente.';
 $lang['AdminCompanyThemes.!success.theme_updated'] = 'El tema "%1$s" se ha actualizado correctamente.';

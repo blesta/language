@@ -13,6 +13,7 @@ $lang['AdminLogin.!error.captcha.invalid'] = 'Den angivna captcha var ogiltig. V
 $lang['AdminLogin.!error.step_up_expired'] = 'Step up-sessionen har löpt ut.';
 $lang['AdminLogin.!error.unknown_user'] = 'Användarnamnet känns inte igen eller lösenordet kan inte återställas.';
 $lang['AdminLogin.!info.otp'] = 'Tvåfaktorsautentisering krävs för den här användaren. Ange ditt OTP (engångslösenord) nedan.';
+$lang['AdminLogin.!info.otp_email'] = 'En inloggning från en ny IP-adress har upptäckts. Ange nedan den verifieringskod som har skickats till din e-postadress.';
 $lang['AdminLogin.!info.reset_password'] = 'Ange ditt användarnamn nedan så får du en tidskänslig länk skickad till dig så att du kan ange ett nytt lösenord.';
 $lang['AdminLogin.!info.step_up'] = 'För att kunna fortsätta måste du verifiera din åtkomst igen genom att ange ditt lösenord nedan.';
 $lang['AdminLogin.!info.step_up_otp'] = 'För att kunna fortsätta måste du verifiera din åtkomst igen genom att ange ditt OTP (engångslösenord) nedan.';

@@ -11,6 +11,7 @@
 
 $lang['SupportManagerDepartments.!error.attachment_types.length'] = 'Ο κατάλογος τύπων συνημμένων δεν μπορεί να υπερβαίνει τους 255 χαρακτήρες σε μήκος.';
 $lang['SupportManagerDepartments.!error.auto_delete.format'] = 'Το αν θα γίνεται αυτόματη διαγραφή των δεδομένων του πεδίου μετά το κλείσιμο ενός εισιτηρίου πρέπει να οριστεί σε 0 ή 1.';
+$lang['SupportManagerDepartments.!error.box_name.exists'] = 'Ο φάκελος του γραμματοκιβωτίου «%1$s » δεν υπάρχει.';
 $lang['SupportManagerDepartments.!error.client_add.format'] = 'Το αν επιτρέπεται η προσθήκη από τον πελάτη πρέπει να οριστεί σε 0 ή 1.';
 $lang['SupportManagerDepartments.!error.clients_only.format'] = 'Το αν θα επιτρέπεται στους πελάτες να ανοίγουν ή να απαντούν σε εισιτήρια πρέπει να οριστεί σε 0 ή 1.';
 $lang['SupportManagerDepartments.!error.close_ticket_interval.format'] = 'Παρακαλούμε επιλέξτε ένα έγκυρο διάστημα κλεισίματος εισιτηρίων.';

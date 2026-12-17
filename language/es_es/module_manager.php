@@ -21,5 +21,6 @@ $lang['ModuleManager.!error.module_rows[].valid'] = 'Una o más de las filas esp
 $lang['ModuleManager.!error.name.empty'] = 'Debe especificar un nombre para el grupo.';
 $lang['ModuleManager.!error.name.valid'] = 'El nombre no es válido.';
 $lang['ModuleManager.!error.type_id.valid'] = 'El ID de tipo no es válido.';
+$lang['ModuleManager.!error.upgrade.exception'] = 'No se ha podido actualizar el módulo « %1$s » para la empresa n.º%2$s: %3$s';
 $lang['ModuleManager.!error.version.valid'] = 'La versión no es válida.';
 

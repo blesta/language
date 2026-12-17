@@ -21,5 +21,6 @@ $lang['ModuleManager.!error.module_rows[].valid'] = 'Uma ou mais das linhas espe
 $lang['ModuleManager.!error.name.empty'] = 'É necessário especificar um nome para o grupo.';
 $lang['ModuleManager.!error.name.valid'] = 'O nome é inválido.';
 $lang['ModuleManager.!error.type_id.valid'] = 'A identificação do tipo é inválida.';
+$lang['ModuleManager.!error.upgrade.exception'] = 'Não foi possível atualizar o módulo « %1$s » para a empresa n.º%2$s: %3$s';
 $lang['ModuleManager.!error.version.valid'] = 'A versão é inválida.';
 

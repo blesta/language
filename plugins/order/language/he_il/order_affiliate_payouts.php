@@ -18,6 +18,7 @@ $lang['OrderAffiliatePayouts.!error.payout_id.exists'] = 'מזהה תשלום ל
 $lang['OrderAffiliatePayouts.!error.requested_amount.format'] = 'הסכום המבוקש חייב להיות מספר.';
 $lang['OrderAffiliatePayouts.!error.requested_amount.valid'] = 'הסכום המבוקש חורג ממגבלות התשלום.';
 $lang['OrderAffiliatePayouts.!error.requested_currency.length'] = 'קוד המטבע המבוקש חייב להכיל 3 תווים.';
+$lang['OrderAffiliatePayouts.!error.requested_currency.valid'] = 'המטבע המבוקש אינו זמין לצורך תשלומים.';
 $lang['OrderAffiliatePayouts.!error.status.valid'] = 'אנא בחר מצב תשלום תקף.';
 $lang['OrderAffiliatePayouts.bell.payout_requested.message'] = '%1$s ביקש תשלום בסך %2$s';
 $lang['OrderAffiliatePayouts.bell.payout_requested.title'] = 'בקשה למשיכה';

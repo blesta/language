@@ -1,0 +1,22 @@
+<?php
+/**
+ * Cart
+ *
+ * @package blesta
+ * @subpackage blesta.language.ru_ru
+ * @copyright Copyright (c) 2026, Phillips Data, Inc.
+ * @license http://www.blesta.com/license/ The Blesta License Agreement
+ * @link http://www.blesta.com/ Blesta
+ */
+
+$lang['Cart.index.checkout_btn'] = 'Оформить заказ';
+$lang['Cart.index.edit_item'] = 'Редактировать';
+$lang['Cart.index.empty_cart'] = 'Ваша корзина пуста. Начните с <a href="%1$s">выбора тарифного плана »</a>';
+$lang['Cart.index.header_cart'] = 'Порядок рассмотрения';
+$lang['Cart.index.order_more_btn'] = 'Заказать ещё товары';
+$lang['Cart.index.remove_item'] = 'Удалить';
+$lang['Cart.index.table_description'] = 'Описание';
+$lang['Cart.index.table_price'] = 'Цена';
+$lang['Cart.index.table_qty'] = 'Количество';
+$lang['Cart.index.table_term'] = 'Срок';
+

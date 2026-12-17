@@ -62,6 +62,7 @@ $lang['AdminCompanyPlugins.settings.event.clients.delete'] = 'Denne begivenhed u
 $lang['AdminCompanyPlugins.settings.event.clients.deletenote'] = 'Denne hændelse udløses, når et kundenotat slettes.';
 $lang['AdminCompanyPlugins.settings.event.clients.edit'] = 'Denne begivenhed udløses, når en klient opdateres.';
 $lang['AdminCompanyPlugins.settings.event.clients.editnote'] = 'Denne hændelse udløses, når et kundenotat opdateres.';
+$lang['AdminCompanyPlugins.settings.event.clientsearch.getresults'] = 'Denne begivenhed udløses, når en kunde foretager en søgning i kundeportalen.';
 $lang['AdminCompanyPlugins.settings.event.companies.add'] = 'Denne begivenhed udløses, når en virksomhed oprettes.';
 $lang['AdminCompanyPlugins.settings.event.companies.delete'] = 'Denne begivenhed udløses, når en virksomhed slettes.';
 $lang['AdminCompanyPlugins.settings.event.companies.edit'] = 'Denne begivenhed udløses, når en virksomhed opdateres.';

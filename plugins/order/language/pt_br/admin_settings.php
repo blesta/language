@@ -11,6 +11,7 @@
 
 $lang['AdminSettings.!success.settings_updated'] = 'As configurações de afiliados foram atualizadas.';
 $lang['AdminSettings.settings.boxtitle_settings'] = 'Configurações gerais';
+$lang['AdminSettings.settings.field_allow_currency_selection'] = 'Permitir a seleção da moeda de pagamento';
 $lang['AdminSettings.settings.field_commission_amount'] = 'Valor da comissão';
 $lang['AdminSettings.settings.field_commission_type'] = 'Tipo de comissão';
 $lang['AdminSettings.settings.field_cookie_tld'] = 'Duração do cookie (em dias)';
@@ -24,6 +25,7 @@ $lang['AdminSettings.settings.field_withdrawal_currency'] = 'Moeda de saque';
 $lang['AdminSettings.settings.submit_cancel'] = 'Cancelar';
 $lang['AdminSettings.settings.submit_settings'] = 'Salvar configurações';
 $lang['AdminSettings.settings.text_inheritance'] = 'As configurações de afiliados da empresa são herdadas por afiliados recém-criados, mas depois são substituídas pelas configurações de afiliados individuais';
+$lang['AdminSettings.settings.tooltip_allow_currency_selection'] = 'Se os afiliados podem solicitar um pagamento em uma moeda diferente da moeda de saque. Uma moeda só pode ser selecionada se estiver configurada para esta empresa e se sua taxa de câmbio for diferente da da moeda de saque, uma vez que as moedas com a mesma taxa de câmbio são pagas na proporção de 1:1.';
 $lang['AdminSettings.settings.tooltip_commission_type'] = 'O método de cálculo usado para determinar a comissão de indicação.  Um valor fixo por pedido ou uma porcentagem do total do pedido.';
 $lang['AdminSettings.settings.tooltip_cookie_tld'] = 'Os dias em que um cookie de afiliado permanece válido depois que um link de referência é seguido.';
 $lang['AdminSettings.settings.tooltip_maturity_days'] = 'O número de dias após o pagamento em que uma indicação vence e fica disponível para pagamento.';

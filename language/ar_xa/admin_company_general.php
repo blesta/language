@@ -71,11 +71,14 @@ $lang['AdminCompanyGeneral.humanverification.field_captcha_enabled_forms_client_
 $lang['AdminCompanyGeneral.humanverification.field_captcha_internalcaptcha'] = 'كلمة التحقق الداخلية';
 $lang['AdminCompanyGeneral.humanverification.field_captcha_none'] = 'لا يوجد';
 $lang['AdminCompanyGeneral.humanverification.field_captcha_recaptcha'] = 'ريكابتشا';
+$lang['AdminCompanyGeneral.humanverification.field_login_ip_verification'] = 'طلب رمز التحقق عبر البريد الإلكتروني عند تسجيل الدخول من عناوين IP جديدة';
 $lang['AdminCompanyGeneral.humanverification.field_recaptcha_pub_key'] = 'مفتاح موقع reCaptcha';
 $lang['AdminCompanyGeneral.humanverification.field_recaptcha_shared_key'] = 'المفتاح المشترك لـ reCaptcha';
 $lang['AdminCompanyGeneral.humanverification.field_submit'] = 'تحديث الإعدادات';
 $lang['AdminCompanyGeneral.humanverification.heading_captcha_provider'] = 'مزود خدمة Captcha';
 $lang['AdminCompanyGeneral.humanverification.heading_enabled_forms'] = 'النماذج الممكّنة';
+$lang['AdminCompanyGeneral.humanverification.heading_login_verification'] = 'التحقق من تسجيل الدخول';
+$lang['AdminCompanyGeneral.humanverification.note_login_ip_verification'] = 'ينطبق هذا على الموظفين والعملاء والأشخاص الذين لا يستخدمون المصادقة الثنائية. يتم إرسال رمز مع رسالة البريد الإلكتروني الخاصة بأمان الحساب، ويجب إدخاله لإتمام عملية تسجيل الدخول.';
 $lang['AdminCompanyGeneral.international.boxtitle_international'] = 'التدويل';
 $lang['AdminCompanyGeneral.international.confirm_install'] = 'هل أنت متأكد من رغبتك في تثبيت اللغة %1$s ؟';
 $lang['AdminCompanyGeneral.international.confirm_uninstall'] = 'هل أنت متأكد من أنك تريد إلغاء تثبيت اللغة %1$s ؟ سيتم إلغاء تثبيت هذه اللغة وسيتم حذف جميع قوالب البريد الإلكتروني بهذه اللغة نهائياً.';

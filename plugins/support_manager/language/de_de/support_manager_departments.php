@@ -11,6 +11,7 @@
 
 $lang['SupportManagerDepartments.!error.attachment_types.length'] = 'Die Liste der Anhangsarten darf maximal 255 Zeichen lang sein.';
 $lang['SupportManagerDepartments.!error.auto_delete.format'] = 'Ob die Felddaten nach dem Schließen eines Tickets automatisch gelöscht werden sollen, muss auf 0 oder 1 gesetzt werden.';
+$lang['SupportManagerDepartments.!error.box_name.exists'] = 'Der Postfachordner „%1$s “ existiert nicht.';
 $lang['SupportManagerDepartments.!error.client_add.format'] = 'Der Wert 0 oder 1 gibt an, ob dem Client das Hinzufügen erlaubt werden soll.';
 $lang['SupportManagerDepartments.!error.clients_only.format'] = 'Die Option, dass Clients Tickets öffnen oder beantworten können, muss auf 0 oder 1 gesetzt werden.';
 $lang['SupportManagerDepartments.!error.close_ticket_interval.format'] = 'Bitte wählen Sie ein gültiges Intervall für den Ticketschluss.';

@@ -19,7 +19,9 @@ $lang['Users.!error.new_password.format_any_no_space'] = 'Ο κωδικός πρ
 $lang['Users.!error.new_password.format_custom'] = 'Ο κωδικός πρόσβασης δεν πληροί τις απαιτήσεις: %2$s';
 $lang['Users.!error.new_password.format_num'] = 'Ο κωδικός πρόσβασης πρέπει να είναι τουλάχιστον %1$s χαρακτήρες και να περιέχει μόνο αριθμούς.';
 $lang['Users.!error.new_password.matches'] = 'Οι κωδικοί πρόσβασης δεν ταιριάζουν.';
+$lang['Users.!error.otp.attempts'] = 'Εντοπίστηκαν πάρα πολλές αποτυχημένες προσπάθειες εισαγωγής κωδικού μίας χρήσης.';
 $lang['Users.!error.otp.auth'] = 'Ο κωδικός πρόσβασης μιας χρήσης που έχει εισαχθεί είναι άκυρος. Το μέγιστο μήκος είναι 16 χαρακτήρες';
+$lang['Users.!error.otp.resend'] = 'Δεν είναι δυνατή η αποστολή νέου κωδικού επαλήθευσης αυτή τη στιγμή. Παρακαλώ περιμένετε ένα λεπτό πριν ξαναδοκιμάσετε.';
 $lang['Users.!error.password_requirement.digit'] = 'ψηφίο';
 $lang['Users.!error.password_requirement.length_between'] = 'μεταξύ των χαρακτήρων %1$s και %2$s ';
 $lang['Users.!error.password_requirement.length_exact'] = 'ακριβώς %1$s χαρακτήρες';
@@ -38,4 +40,6 @@ $lang['Users.!error.username.auth'] = 'Δεν βρέθηκαν αντιστοι�
 $lang['Users.!error.username.company'] = 'Δεν είστε εξουσιοδοτημένοι να συνδεθείτε σε αυτή τη θέση.';
 $lang['Users.!error.username.empty'] = 'Παρακαλώ εισάγετε ένα όνομα χρήστη.';
 $lang['Users.!error.username.unique'] = 'Αυτό το όνομα χρήστη έχει ήδη καταληφθεί.';
+$lang['Users.account_security.device'] = '%1$s στις %2$s';
+$lang['Users.account_security.unknown'] = 'Άγνωστο';
 

@@ -13,5 +13,6 @@ $lang['MessengerManager.!error.company_id.valid'] = 'O ID da empresa é inválid
 $lang['MessengerManager.!error.dir.valid'] = 'O diretório é inválido.';
 $lang['MessengerManager.!error.messenger.missing'] = 'Não está configurado nenhum mensageiro para o tipo indicado.';
 $lang['MessengerManager.!error.name.valid'] = 'O nome é inválido.';
+$lang['MessengerManager.!error.upgrade.exception'] = 'Não foi possível atualizar o Messenger do %1$s para a empresa n.º%2$s: %3$s';
 $lang['MessengerManager.!error.version.valid'] = 'A versão é inválida.';
 

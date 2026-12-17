@@ -21,5 +21,6 @@ $lang['ModuleManager.!error.module_rows[].valid'] = '지정된 행 중 하나 �
 $lang['ModuleManager.!error.name.empty'] = '그룹의 이름을 지정해야 합니다.';
 $lang['ModuleManager.!error.name.valid'] = '이름이 잘못되었습니다.';
 $lang['ModuleManager.!error.type_id.valid'] = '유형 ID가 잘못되었습니다.';
+$lang['ModuleManager.!error.upgrade.exception'] = '회사 #%2$s 에 대해 %1$s 모듈을 업그레이드할 수 없습니다: %3$s';
 $lang['ModuleManager.!error.version.valid'] = '버전이 잘못되었습니다.';
 

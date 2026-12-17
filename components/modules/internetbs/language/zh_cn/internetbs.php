@@ -251,6 +251,7 @@ $lang['Internetbs.tab_whois.section_Admin'] = '管理员';
 $lang['Internetbs.tab_whois.section_Billing'] = '账单';
 $lang['Internetbs.tab_whois.section_Registrant'] = '注册人';
 $lang['Internetbs.tab_whois.section_Technical'] = '技术';
+$lang['Internetbs.transfer.Domain'] = '域名';
 $lang['Internetbs.transfer.transferAuthInfo'] = 'EPP 代码';
 $lang['Internetbs.whois.Admin_City'] = '城市';
 $lang['Internetbs.whois.Admin_CountryCode'] = '国家代码';

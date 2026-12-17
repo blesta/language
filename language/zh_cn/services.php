@@ -47,6 +47,7 @@ $lang['Services.!error.prorate.format'] = '是否按比例分配必须设置为 
 $lang['Services.!error.qty.available'] = '已达到数量限制。如果可能，请选择更少的数量。';
 $lang['Services.!error.qty.format'] = '数量必须是一个数字。';
 $lang['Services.!error.qty.length'] = '数量长度不得超过 10 个字符。';
+$lang['Services.!error.qty.min'] = '数量必须至少为1。';
 $lang['Services.!error.service_id.exists'] = '服务 ID 无效。';
 $lang['Services.!error.service_id.has_children'] = '此服务可能无法删除，因为它有子服务。请取消或删除这些服务并重试。';
 $lang['Services.!error.status.format'] = '状态无效。';

@@ -14,6 +14,7 @@ $lang['AdminCompanyPlugins.settings.event.domains.disable'] = 'Tato událost se 
 $lang['AdminCompanyPlugins.settings.event.domains.enable'] = 'Tato událost se spustí, když je TLD povolena ze Správce domén.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatedomainscompanysettingsafter'] = 'Tato událost se spustí po aktualizaci nastavení společnosti Správce domény.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatepricingafter'] = 'Tato událost se spustí po aktualizaci cen TLD.';
+$lang['OrderPlugin.!error.templates_move_failed'] = 'Přesuňte tyto sady šablon objednávkových formulářů ručně na adresu %2$s, jinak se u všech objednávkových formulářů, které je používají, použije výchozí šablona: %1$s.';
 $lang['OrderPlugin.action_staff_client.affiliates'] = 'Správa partnerských společností';
 $lang['OrderPlugin.admin_affiliates.name'] = 'Partneři';
 $lang['OrderPlugin.admin_affiliates.payment_methods'] = 'Affiliate platební metody';

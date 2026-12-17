@@ -47,6 +47,7 @@ $lang['Services.!error.prorate.format'] = 'Należy ustawić wartość "true" (pr
 $lang['Services.!error.qty.available'] = 'Osiągnięto limit ilości. Jeśli to możliwe, wybierz mniejszą ilość.';
 $lang['Services.!error.qty.format'] = 'Ilość musi być liczbą.';
 $lang['Services.!error.qty.length'] = 'Długość numeru nie może przekraczać 10 znaków.';
+$lang['Services.!error.qty.min'] = 'Ilość musi wynosić co najmniej 1.';
 $lang['Services.!error.service_id.exists'] = 'Nieprawidłowy identyfikator usługi.';
 $lang['Services.!error.service_id.has_children'] = 'Ta usługa nie może zostać usunięta, ponieważ zawiera usługi podrzędne. Anuluj lub usuń te usługi i spróbuj ponownie.';
 $lang['Services.!error.status.format'] = 'Nieprawidłowy status.';

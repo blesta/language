@@ -10,6 +10,7 @@
  */
 
 $lang['SystemUpgrade.!error.backup_db_failed'] = 'Backup af databasen mislykkedes. Opgraderingen kan ikke fortsætte uden en pålidelig backup.';
+$lang['SystemUpgrade.!error.backup_dir_unsafe'] = 'Det er ikke sikkert at bruge sikkerhedskopieringsmappen %1$s: Den skal tilhøre webserverbrugeren, så den kan gøres privat (tilstand 0700).';
 $lang['SystemUpgrade.!error.backup_files_failed'] = 'Sikkerhedskopiering af filer mislykkedes. Opgraderingen kan ikke fortsætte uden en pålidelig sikkerhedskopi.';
 $lang['SystemUpgrade.!error.download_failed'] = 'Det lykkedes ikke at downloade udgivelsesfilen.';
 $lang['SystemUpgrade.!error.environment_fail'] = 'En eller flere miljøkontroller mislykkedes. Løs venligst problemerne, før du opgraderer.';
@@ -24,6 +25,7 @@ $lang['SystemUpgrade.!error.signature_missing'] = 'Udgivelsen indeholder ikke en
 $lang['SystemUpgrade.!error.upgrade_locked'] = 'En opgradering er allerede i gang (startet af personale-ID %1$s på %2$s).';
 $lang['SystemUpgrade.!error.upgrader_crashed'] = 'Opgraderingsprocessen ser ud til at være stoppet uventet. Tjek backup-stierne nedenfor for genoprettelse.';
 $lang['SystemUpgrade.!error.upgrader_failed'] = 'Det lykkedes ikke at forberede eller starte opgraderingsprocessen.';
+$lang['SystemUpgrade.!error.workdir_failed'] = 'Det lykkedes ikke at oprette et privat arbejdsbibliotek til opgraderingen. Kontroller, at indstillingen for midlertidigt bibliotek peger på en placering, hvor der kan skrives, og at der ikke er startet en anden opgradering på samme tid.';
 $lang['SystemUpgrade.environment.config_fail'] = 'Konfiguration: blesta.php er ikke skrivbar.';
 $lang['SystemUpgrade.environment.config_pass'] = 'Konfiguration: blesta.php er skrivbar.';
 $lang['SystemUpgrade.environment.disk_pass'] = 'Diskplads: %1$s tilgængelig.';
@@ -32,10 +34,12 @@ $lang['SystemUpgrade.environment.exec_fail'] = 'Shell-adgang: exec()-funktionen 
 $lang['SystemUpgrade.environment.exec_pass'] = 'Shell-adgang: exec()-funktionen er tilgængelig.';
 $lang['SystemUpgrade.environment.mysqldump_fail'] = 'Databasebackup: Kommandoen mysqldump er ikke tilgængelig. Installer venligst mysql-klientværktøjer.';
 $lang['SystemUpgrade.environment.mysqldump_pass'] = 'Backup af database: Kommandoen mysqldump er tilgængelig.';
-$lang['SystemUpgrade.environment.os_fail'] = 'Selvopgradering understøttes kun i Linux-miljøer.';
-$lang['SystemUpgrade.environment.os_pass'] = 'Operativsystem: Linux opdaget.';
+$lang['SystemUpgrade.environment.os_fail'] = 'Selvopgradering understøttes kun i Linux- og macOS-miljøer.';
+$lang['SystemUpgrade.environment.os_pass'] = 'Operativsystem: Der er fundet et understøttet miljø.';
 $lang['SystemUpgrade.environment.ownership_fail'] = 'Filejerskab: %1$s nøglekataloger ejes ikke af webserverbrugeren.';
 $lang['SystemUpgrade.environment.ownership_pass'] = 'Ejerskab af filer: Alle nøglekataloger ejes af webserverbrugeren.';
+$lang['SystemUpgrade.environment.posix_fail'] = 'Kontrol af filrettigheder: PHP-udvidelsen »posix« er ikke tilgængelig. Den er nødvendig for at kontrollere ejerskabet af opgraderingsfilerne.';
+$lang['SystemUpgrade.environment.posix_pass'] = 'Kontrol af filrettigheder: PHP-udvidelsen posix er tilgængelig.';
 $lang['SystemUpgrade.environment.rsync_fail'] = 'Filsynkronisering: rsync-kommandoen er ikke tilgængelig. Installer venligst rsync.';
 $lang['SystemUpgrade.environment.rsync_pass'] = 'Filsynkronisering: rsync-kommandoen er tilgængelig.';
 $lang['SystemUpgrade.environment.setsid_pass'] = 'Procesafvikling: Kommandoen setsid er tilgængelig.';

@@ -47,6 +47,7 @@ $lang['Services.!error.prorate.format'] = 'Параметр "Пропорцію�
 $lang['Services.!error.qty.available'] = 'Обмеження по кількості досягнуто. Якщо можливо, будь ласка, оберіть меншу кількість.';
 $lang['Services.!error.qty.format'] = 'Кількість має бути числом.';
 $lang['Services.!error.qty.length'] = 'Довжина кількості не може перевищувати 10 символів.';
+$lang['Services.!error.qty.min'] = 'Кількість має становити не менше 1.';
 $lang['Services.!error.service_id.exists'] = 'Невірний ідентифікатор послуги.';
 $lang['Services.!error.service_id.has_children'] = 'Цю послугу не можна видалити, оскільки вона містить послуги для дітей. Будь ласка, скасуйте або видаліть ці послуги і спробуйте ще раз.';
 $lang['Services.!error.status.format'] = 'Недійсний статус.';

@@ -71,11 +71,14 @@ $lang['AdminCompanyGeneral.humanverification.field_captcha_enabled_forms_client_
 $lang['AdminCompanyGeneral.humanverification.field_captcha_internalcaptcha'] = 'Interní Captcha';
 $lang['AdminCompanyGeneral.humanverification.field_captcha_none'] = 'Žádné';
 $lang['AdminCompanyGeneral.humanverification.field_captcha_recaptcha'] = 'reCaptcha';
+$lang['AdminCompanyGeneral.humanverification.field_login_ip_verification'] = 'Vyžadovat ověřovací kód zaslaný e-mailem při přihlášení z nových IP adres';
 $lang['AdminCompanyGeneral.humanverification.field_recaptcha_pub_key'] = 'Klíč k webu reCaptcha';
 $lang['AdminCompanyGeneral.humanverification.field_recaptcha_shared_key'] = 'Sdílený klíč reCaptcha';
 $lang['AdminCompanyGeneral.humanverification.field_submit'] = 'Aktualizace nastavení';
 $lang['AdminCompanyGeneral.humanverification.heading_captcha_provider'] = 'Poskytovatel Captcha';
 $lang['AdminCompanyGeneral.humanverification.heading_enabled_forms'] = 'Povolené formuláře';
+$lang['AdminCompanyGeneral.humanverification.heading_login_verification'] = 'Ověření přihlášení';
+$lang['AdminCompanyGeneral.humanverification.note_login_ip_verification'] = 'Toto platí pro zaměstnance, klienty a kontakty, kteří nemají nastavenou dvoufaktorovou autentizaci. Spolu s e-mailem o zabezpečení účtu je zaslán kód, který je nutné zadat k dokončení přihlášení.';
 $lang['AdminCompanyGeneral.international.boxtitle_international'] = 'Internacionalizace';
 $lang['AdminCompanyGeneral.international.confirm_install'] = 'Opravdu chcete nainstalovat jazyk %1$s?';
 $lang['AdminCompanyGeneral.international.confirm_uninstall'] = 'Opravdu chcete odinstalovat jazyk %1$s? Tento jazyk bude odinstalován a všechny e-mailové šablony v tomto jazyce budou trvale odstraněny.';

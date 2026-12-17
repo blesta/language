@@ -11,4 +11,5 @@
 
 $lang['ClientMaintenance.index.maintenance_heading'] = 'Режим на поддръжка';
 $lang['ClientMaintenance.index.page_title'] = 'Поддръжка';
+$lang['ClientMaintenance.index.refresh'] = 'Опресни страницата';
 

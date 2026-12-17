@@ -21,5 +21,6 @@ $lang['ModuleManager.!error.module_rows[].valid'] = 'Een of meer van de opgegeve
 $lang['ModuleManager.!error.name.empty'] = 'Je moet een naam opgeven voor de groep.';
 $lang['ModuleManager.!error.name.valid'] = 'Naam is ongeldig.';
 $lang['ModuleManager.!error.type_id.valid'] = 'Type ID is ongeldig.';
+$lang['ModuleManager.!error.upgrade.exception'] = 'De module ‘ %1$s ’ kon niet worden bijgewerkt voor bedrijf nr.%2$s: %3$s';
 $lang['ModuleManager.!error.version.valid'] = 'Versie is ongeldig.';
 

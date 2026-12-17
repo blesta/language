@@ -87,6 +87,7 @@ $lang['Invoices.!line_item.service_setup_fee_description'] = '%1$s - דמי הת
 $lang['Invoices.!note_private.line_item'] = '- %1$s @ %2$s: %3$s';
 $lang['Invoices.!note_private.removed_lines'] = 'פריטים שהוסרו:';
 $lang['Invoices.!note_private.service_cancel_date'] = 'שירות מס\'%1$s בוטל %2$s.';
+$lang['Invoices.!note_private.service_cancel_renewal'] = 'השירות מס\'%1$s הוסר, שכן השירות עתיד להתבטל %2$s.';
 $lang['Invoices.cache_methods.json'] = 'JSON';
 $lang['Invoices.cache_methods.json_pdf'] = 'JSON + PDF';
 $lang['Invoices.cache_methods.none'] = 'אין';

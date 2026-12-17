@@ -11,6 +11,7 @@
 
 $lang['Orders.!success.order_canceled'] = 'Поръчката беше успешно анулирана.';
 $lang['Orders.index.boxtitle_orders'] = 'История на поръчките';
+$lang['Orders.index.confirm_cancel'] = 'Сигурен ли сте, че искате да отмените тази поръчка?';
 $lang['Orders.index.heading_date_ordered'] = 'Дата на поръчката';
 $lang['Orders.index.heading_invoice_number'] = 'Фактура #';
 $lang['Orders.index.heading_options'] = 'Действия';
@@ -21,7 +22,7 @@ $lang['Orders.index.heading_total'] = 'Общо';
 $lang['Orders.index.no_results'] = 'Нямате поръчки.';
 $lang['Orders.index.option_cancel'] = 'Отмяна на';
 $lang['Orders.index.option_view'] = 'Вижте';
-$lang['Orders.view.boxtitle_view_order'] = 'Преглед на поръчката';
+$lang['Orders.view.boxtitle_view_order'] = 'Поръчка №%1$s';
 $lang['Orders.view.field_back_order_history'] = 'Назад към историята на поръчките';
 $lang['Orders.view.heading_amount'] = 'Сума';
 $lang['Orders.view.heading_applied'] = 'Приложен';
@@ -46,5 +47,6 @@ $lang['Orders.view.no_services'] = 'С тази поръчка не са свъ�
 $lang['Orders.view.no_transactions'] = 'Няма транзакции, свързани с тази поръчка.';
 $lang['Orders.view.option_manage'] = 'Управление на';
 $lang['Orders.view.option_view'] = 'Вижте';
+$lang['Orders.view.page_title'] = 'Поръчка №%1$s';
 $lang['Orders.view.recurring_term'] = '%1$s %2$s @ %3$s';
 

@@ -10,4 +10,5 @@
  */
 
 $lang['OrderFormController.!notice.items_removed'] = 'Bazı ürünler paket kısıtlamaları nedeniyle sepetinizden çıkarılmıştır';
+$lang['OrderFormController.domain_group.name'] = 'Alan adları';
 

@@ -18,6 +18,7 @@ $lang['OrderAffiliatePayouts.!error.payout_id.exists'] = 'Ongeldig uitbetalings-
 $lang['OrderAffiliatePayouts.!error.requested_amount.format'] = 'Het gevraagde bedrag moet een getal zijn.';
 $lang['OrderAffiliatePayouts.!error.requested_amount.valid'] = 'Het gevraagde bedrag valt buiten de uitbetalingslimieten.';
 $lang['OrderAffiliatePayouts.!error.requested_currency.length'] = 'De gevraagde valutacode moet 3 tekens lang zijn.';
+$lang['OrderAffiliatePayouts.!error.requested_currency.valid'] = 'De gevraagde valuta is niet beschikbaar voor uitbetalingen.';
 $lang['OrderAffiliatePayouts.!error.status.valid'] = 'Selecteer een geldige uitbetalingsstatus.';
 $lang['OrderAffiliatePayouts.bell.payout_requested.message'] = '%1$s verzocht om een uitbetaling van %2$s';
 $lang['OrderAffiliatePayouts.bell.payout_requested.title'] = 'Uitbetaling aangevraagd';

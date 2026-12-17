@@ -11,6 +11,7 @@
 
 $lang['AdminSettings.!success.settings_updated'] = 'Setările de afiliere au fost actualizate.';
 $lang['AdminSettings.settings.boxtitle_settings'] = 'Setări generale';
+$lang['AdminSettings.settings.field_allow_currency_selection'] = 'Permite selectarea monedei de plată';
 $lang['AdminSettings.settings.field_commission_amount'] = 'Suma comisioanelor';
 $lang['AdminSettings.settings.field_commission_type'] = 'Tipul de comisie';
 $lang['AdminSettings.settings.field_cookie_tld'] = 'Durata cookie-ului (în zile)';
@@ -24,6 +25,7 @@ $lang['AdminSettings.settings.field_withdrawal_currency'] = 'Moneda de retragere
 $lang['AdminSettings.settings.submit_cancel'] = 'Anulează';
 $lang['AdminSettings.settings.submit_settings'] = 'Salvați setările';
 $lang['AdminSettings.settings.text_inheritance'] = 'Setările de afiliere ale companiei sunt moștenite de către afiliații nou creați, dar ulterior sunt înlocuite de setările individuale ale afiliaților.';
+$lang['AdminSettings.settings.tooltip_allow_currency_selection'] = 'Dacă afiliații pot solicita o plată într-o monedă diferită de cea utilizată pentru retragere. O monedă poate fi selectată numai dacă este configurată pentru această companie și dacă cursul de schimb al acesteia diferă de cel al monedei de retragere, întrucât monedele care au același curs sunt plătite la un raport de 1:1.';
 $lang['AdminSettings.settings.tooltip_commission_type'] = 'Metoda de calcul utilizată pentru a determina comisionul de recomandare.  Fie o valoare fixă pe comandă, fie un procent din totalul comenzii.';
 $lang['AdminSettings.settings.tooltip_cookie_tld'] = 'Zilele în care un cookie afiliat rămâne valabil după ce este urmat un link de recomandare.';
 $lang['AdminSettings.settings.tooltip_maturity_days'] = 'Numărul de zile de la plată în care o recomandare ajunge la maturitate și devine disponibilă pentru plată.';

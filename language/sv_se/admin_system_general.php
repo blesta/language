@@ -11,8 +11,13 @@
 
 $lang['AdminSystemGeneral.!error.cache_dir'] = 'Cachekatalogen måste vara en befintlig skrivbar katalog.';
 $lang['AdminSystemGeneral.!error.cache_dir_marker'] = 'Ändringen av cachekatalogen kan inte tillämpas eftersom markörfilen i config/cache.dir.php inte kan skrivas eller tas bort. Ge skrivbehörighet till config-katalogen (och till markörfilen, om den finns) och försök igen.';
+$lang['AdminSystemGeneral.!error.dir_not_canonical'] = 'Webbkatalogerna ”upload”, ”temp”, ”log”, ”cache” och ”root” måste vara absoluta sökvägar och får inte innehålla segmenten ”.” eller ”..”.';
 $lang['AdminSystemGeneral.!error.geoip_mbstring_required'] = 'Tillägget mbstring krävs för denna funktion.';
-$lang['AdminSystemGeneral.!error.upload_dir'] = 'Uppladdningskatalogen måste finnas och ligga utanför rotwebbkatalogen.';
+$lang['AdminSystemGeneral.!error.log_dir'] = 'Loggkatalogen måste ligga utanför webbserverns dokumentrot och Blesta-installationskatalogen.';
+$lang['AdminSystemGeneral.!error.root_web_dir'] = 'Webbkatalogen ”root” måste vara webbserverns dokumentrot som innehåller denna installation.';
+$lang['AdminSystemGeneral.!error.root_web_dir_contains_dirs'] = 'Katalogerna ”upload”, ”temp” och ”log” måste ligga utanför webbrotkatalogen.';
+$lang['AdminSystemGeneral.!error.temp_dir'] = 'Den tillfälliga katalogen måste ligga utanför webbserverns dokumentrot och Blesta-installationskatalogen.';
+$lang['AdminSystemGeneral.!error.upload_dir'] = 'Uppladdningsmappen måste finnas och ligga utanför webbserverns dokumentrot och Blesta-installationsmappen.';
 $lang['AdminSystemGeneral.!notice.text_open_basedir_description'] = 'PHP open_basedir är aktiverat. Filåtkomst är begränsad till: %1$s. Kataloger utanför dessa sökvägar är inte åtkomliga.';
 $lang['AdminSystemGeneral.!paymenttypes.is_lang'] = 'Markera endast denna ruta om du har lagt till en språkdefinition för denna betalningstyp i den anpassade språkfilen.';
 $lang['AdminSystemGeneral.!paymenttypes.type'] = 'När den är inställd på debet betraktas transaktioner som använder denna betalningstyp som inkomstbaserade medan kredit är icke-inkomstbaserad.';

@@ -14,6 +14,7 @@ $lang['AdminCompanyPlugins.settings.event.domains.disable'] = 'Deze gebeurtenis 
 $lang['AdminCompanyPlugins.settings.event.domains.enable'] = 'Deze gebeurtenis wordt geactiveerd wanneer een TLD wordt ingeschakeld vanuit Domeinbeheer.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatedomainscompanysettingsafter'] = 'Deze gebeurtenis wordt geactiveerd nadat de bedrijfsinstellingen van Domeinbeheer zijn bijgewerkt.';
 $lang['AdminCompanyPlugins.settings.event.domains.updatepricingafter'] = 'Deze gebeurtenis wordt geactiveerd nadat de prijs van een TLD is bijgewerkt.';
+$lang['OrderPlugin.!error.templates_move_failed'] = 'Verplaats deze sjabloonpakketten voor bestelformulieren handmatig naar %2$s, anders wordt voor elk bestelformulier dat hiervan gebruikmaakt het standaardsjabloon gebruikt: %1$s.';
 $lang['OrderPlugin.action_staff_client.affiliates'] = 'Affiliate beheren';
 $lang['OrderPlugin.admin_affiliates.name'] = 'Filialen';
 $lang['OrderPlugin.admin_affiliates.payment_methods'] = 'Betaalmethoden voor affiliates';

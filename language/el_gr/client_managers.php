@@ -46,6 +46,7 @@ $lang['ClientManagers.index.heading_status'] = 'Κατάσταση';
 $lang['ClientManagers.index.no_results'] = 'Δεν έχετε προσκαλέσει κανέναν χρήστη να διαχειριστεί αυτόν τον λογαριασμό.';
 $lang['ClientManagers.index.option_edit'] = 'Επεξεργασία';
 $lang['ClientManagers.index.option_revoke'] = 'Ανάκληση';
+$lang['ClientManagers.index.page_title'] = 'Διευθυντές';
 $lang['ClientManagers.index.text_status_accepted'] = 'Αποδεκτή';
 $lang['ClientManagers.index.text_status_pending'] = 'Εκκρεμεί';
 $lang['ClientManagers.invite.boxtitle_management_invitation'] = 'Πρόσκληση διαχείρισης';

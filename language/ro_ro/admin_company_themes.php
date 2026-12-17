@@ -12,6 +12,7 @@
 $lang['AdminCompanyThemes.!error.import_file.missing'] = 'Vă rugăm să încărcați o temă pentru a o importa.';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_admin'] = 'Tema importată nu este o temă pentru interfața de administrare.';
 $lang['AdminCompanyThemes.!error.import_file.theme_type_client'] = 'Tema importată nu este o temă de interfață client.';
+$lang['AdminCompanyThemes.!notice.theme_not_applied'] = 'Șablonul clientului Meridian nu aplică în prezent culorile temei sau codul CSS personalizat, astfel încât culorile și codul CSS personalizat setate aici nu au niciun efect în zona clientului. Pentru a le aplica, activați opțiunea „Aplică culorile temei și codul CSS personalizat” din <a href="%1$s">secțiunea Aspect &gt; Șablon</a>.';
 $lang['AdminCompanyThemes.!success.theme_added'] = 'Tema "%1$s" a fost adăugată cu succes.';
 $lang['AdminCompanyThemes.!success.theme_deleted'] = 'Tema "%1$s" a fost ștearsă cu succes.';
 $lang['AdminCompanyThemes.!success.theme_updated'] = 'Tema "%1$s" a fost actualizată cu succes.';

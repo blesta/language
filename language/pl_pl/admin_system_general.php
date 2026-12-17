@@ -11,8 +11,13 @@
 
 $lang['AdminSystemGeneral.!error.cache_dir'] = 'Katalog pamięci podręcznej musi być istniejącym zapisywalnym katalogiem.';
 $lang['AdminSystemGeneral.!error.cache_dir_marker'] = 'Nie można zastosować zmiany katalogu pamięci podręcznej, ponieważ nie można zapisać ani usunąć pliku znacznika w config/cache.dir.php. Nadaj uprawnienia do zapisu w katalogu config (i w pliku znacznika, jeśli istnieje) i spróbuj ponownie.';
+$lang['AdminSystemGeneral.!error.dir_not_canonical'] = 'Ścieżki do katalogów upload, temp, log, cache i katalogu głównego serwisu muszą być ścieżkami bezwzględnymi i nie mogą zawierać segmentów „.” ani „..”.';
 $lang['AdminSystemGeneral.!error.geoip_mbstring_required'] = 'Dla tej funkcji wymagane jest rozszerzenie mbstring.';
-$lang['AdminSystemGeneral.!error.upload_dir'] = 'Katalog przesyłania musi istnieć i znajdować się poza głównym katalogiem internetowym.';
+$lang['AdminSystemGeneral.!error.log_dir'] = 'Katalog logów musi znajdować się poza katalogiem głównym serwera WWW oraz katalogiem instalacyjnym Blesty.';
+$lang['AdminSystemGeneral.!error.root_web_dir'] = 'Katalog główny serwisu musi być katalogiem głównym serwera WWW, w którym znajduje się ta instalacja.';
+$lang['AdminSystemGeneral.!error.root_web_dir_contains_dirs'] = 'Katalogi „upload”, „temp” i „log” muszą znajdować się poza głównym katalogiem serwisu.';
+$lang['AdminSystemGeneral.!error.temp_dir'] = 'Katalog tymczasowy musi znajdować się poza katalogiem głównym serwera WWW oraz katalogiem instalacyjnym Blesty.';
+$lang['AdminSystemGeneral.!error.upload_dir'] = 'Katalog do przesyłania plików musi istnieć i znajdować się poza katalogiem głównym serwera WWW oraz katalogiem instalacyjnym Blesta.';
 $lang['AdminSystemGeneral.!notice.text_open_basedir_description'] = 'PHP open_basedir jest włączone. Dostęp do plików jest ograniczony do: %1$s. Dostęp do katalogów spoza tych ścieżek nie jest możliwy.';
 $lang['AdminSystemGeneral.!paymenttypes.is_lang'] = 'To pole należy zaznaczyć tylko w przypadku dodania definicji języka dla tego typu płatności w niestandardowym pliku językowym.';
 $lang['AdminSystemGeneral.!paymenttypes.type'] = 'Po ustawieniu na debet, transakcje przy użyciu tego typu płatności są uważane za oparte na dochodach, podczas gdy kredyt nie jest oparty na dochodach.';

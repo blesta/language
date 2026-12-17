@@ -11,4 +11,5 @@
 
 $lang['ClientMaintenance.index.maintenance_heading'] = 'Onderhoudsmodus';
 $lang['ClientMaintenance.index.page_title'] = 'Onderhoud';
+$lang['ClientMaintenance.index.refresh'] = 'Pagina vernieuwen';
 

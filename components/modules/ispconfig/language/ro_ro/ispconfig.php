@@ -10,7 +10,9 @@
  */
 
 $lang['Ispconfig.!error.account_limit_valid'] = 'Account Limit (Limita contului) trebuie lăsată în alb (pentru conturi nelimitate) sau setată la o valoare întreagă.';
+$lang['Ispconfig.!error.api.client_not_found'] = 'Nu s-a găsit clientul ISPConfig „%1$s ”.';
 $lang['Ispconfig.!error.api.internal'] = 'A apărut o eroare internă sau serverul nu a răspuns la cerere.';
+$lang['Ispconfig.!error.api.shared_client'] = 'Clientul ISPConfig „%1$s ” este utilizat de un alt serviciu, astfel încât modificarea șablonului său de limite ar afecta ambele servicii. Modificați limitele în ISPConfig sau modificați pachetul fără a utiliza modulul.';
 $lang['Ispconfig.!error.host_name_valid'] = 'Numele de gazdă pare a fi invalid.';
 $lang['Ispconfig.!error.ispconfig_domain.format'] = 'Vă rugăm să introduceți un nume de domeniu valid, de exemplu, domain.com.';
 $lang['Ispconfig.!error.ispconfig_domain.test'] = 'Numele de domeniu nu poate începe cu "test".';

@@ -10,7 +10,9 @@
  */
 
 $lang['Ispconfig.!error.account_limit_valid'] = 'Limit účtu musí zůstat prázdný (pro neomezený počet účtů) nebo musí být nastaven na nějakou celočíselnou hodnotu.';
+$lang['Ispconfig.!error.api.client_not_found'] = 'Klient ISPConfig „%1$s “ nebyl nalezen.';
 $lang['Ispconfig.!error.api.internal'] = 'Došlo k interní chybě nebo server na požadavek neodpověděl.';
+$lang['Ispconfig.!error.api.shared_client'] = 'Klient ISPConfig „%1$s “ je využíván jinou službou, takže změna jeho šablony limitů by měla dopad na obě služby. Místo toho změňte limity přímo v ISPConfigu nebo upravte balíček bez použití tohoto modulu.';
 $lang['Ispconfig.!error.host_name_valid'] = 'Název hostitele se zdá být neplatný.';
 $lang['Ispconfig.!error.ispconfig_domain.format'] = 'Zadejte platný název domény, např. domain.com.';
 $lang['Ispconfig.!error.ispconfig_domain.test'] = 'Název domény nemůže začínat na \'test\'.';

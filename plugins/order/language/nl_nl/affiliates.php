@@ -16,6 +16,7 @@ $lang['Affiliates.index.boxtitle_affiliates'] = 'Overzicht Affiliates';
 $lang['Affiliates.index.commission_type'] = 'Uitbetalingsniveau';
 $lang['Affiliates.index.conversion_fraction'] = '%1$s/%2$s gemiddeld';
 $lang['Affiliates.index.conversion_rate'] = 'Omrekeningskoers';
+$lang['Affiliates.index.copy_referral_link'] = 'Naar klembord kopiëren';
 $lang['Affiliates.index.field.commission_fixed'] = '%1$s eenmalig voor elke gerijpte verwijzing';
 $lang['Affiliates.index.field.commission_percentage'] = '%1$s van elke gerijpte verwijzing';
 $lang['Affiliates.index.inactive'] = 'Deze partner is gemarkeerd als inactief.';

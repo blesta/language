@@ -21,5 +21,6 @@ $lang['ModuleManager.!error.module_rows[].valid'] = 'Satu atau beberapa baris ya
 $lang['ModuleManager.!error.name.empty'] = 'Anda harus menentukan nama untuk grup.';
 $lang['ModuleManager.!error.name.valid'] = 'Nama tidak valid.';
 $lang['ModuleManager.!error.type_id.valid'] = 'Jenis ID tidak valid.';
+$lang['ModuleManager.!error.upgrade.exception'] = 'Modul %1$s tidak dapat ditingkatkan untuk perusahaan #%2$s: %3$s';
 $lang['ModuleManager.!error.version.valid'] = 'Versi tidak valid.';
 

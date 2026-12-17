@@ -21,5 +21,6 @@ $lang['ModuleManager.!error.module_rows[].valid'] = 'Unul sau mai multe dintre r
 $lang['ModuleManager.!error.name.empty'] = 'Trebuie să specificați un nume pentru grup.';
 $lang['ModuleManager.!error.name.valid'] = 'Numele este invalid.';
 $lang['ModuleManager.!error.type_id.valid'] = 'ID-ul tipului nu este valid.';
+$lang['ModuleManager.!error.upgrade.exception'] = 'Modulul „ %1$s ” nu a putut fi actualizat pentru compania nr.%2$s: %3$s';
 $lang['ModuleManager.!error.version.valid'] = 'Versiunea nu este valabilă.';
 

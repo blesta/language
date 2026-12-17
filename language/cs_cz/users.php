@@ -19,7 +19,9 @@ $lang['Users.!error.new_password.format_any_no_space'] = 'Heslo musí obsahovat 
 $lang['Users.!error.new_password.format_custom'] = 'Heslo nesplňuje požadavky: %2$s';
 $lang['Users.!error.new_password.format_num'] = 'Heslo musí mít alespoň %1$s znaků a obsahovat pouze čísla.';
 $lang['Users.!error.new_password.matches'] = 'Hesla se neshodují.';
+$lang['Users.!error.otp.attempts'] = 'Bylo zaznamenáno příliš mnoho neúspěšných pokusů o zadání jednorázového hesla.';
 $lang['Users.!error.otp.auth'] = 'Zadané jednorázové heslo je neplatné. Maximální délka je 16 znaků';
+$lang['Users.!error.otp.resend'] = 'V tuto chvíli nelze odeslat nový ověřovací kód. Počkejte prosím chvíli a zkuste to znovu.';
 $lang['Users.!error.password_requirement.digit'] = 'číslice';
 $lang['Users.!error.password_requirement.length_between'] = 'mezi %1$s a %2$s znaky';
 $lang['Users.!error.password_requirement.length_exact'] = 'přesně %1$s znaků';
@@ -38,4 +40,6 @@ $lang['Users.!error.username.auth'] = 'Pro tuto kombinaci uživatel/heslo nebyla
 $lang['Users.!error.username.company'] = 'V tomto místě nejste oprávněni se přihlásit.';
 $lang['Users.!error.username.empty'] = 'Zadejte prosím uživatelské jméno.';
 $lang['Users.!error.username.unique'] = 'Toto uživatelské jméno již bylo obsazeno.';
+$lang['Users.account_security.device'] = '%1$s na %2$s';
+$lang['Users.account_security.unknown'] = 'Neznámé';
 

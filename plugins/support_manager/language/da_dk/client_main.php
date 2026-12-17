@@ -10,6 +10,7 @@
  */
 
 $lang['ClientMain.index.any'] = 'Enhver';
+$lang['ClientMain.index.boxtitle_recent_tickets'] = 'Seneste supportanmodninger';
 $lang['ClientMain.index.boxtitle_tickets'] = 'Billetter';
 $lang['ClientMain.index.category_closed'] = 'Lukket';
 $lang['ClientMain.index.category_open'] = 'Åben';
@@ -32,5 +33,6 @@ $lang['ClientMain.index.minutes'] = '%1$s minutter';
 $lang['ClientMain.index.no_results'] = 'Der er i øjeblikket ingen billetter med denne status.';
 $lang['ClientMain.index.option_close'] = 'Luk';
 $lang['ClientMain.index.option_reply'] = 'Svar';
+$lang['ClientMain.index.option_view'] = 'Vis';
 $lang['ClientMain.index.page_title'] = 'Support > Billetter';
 

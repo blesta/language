@@ -16,6 +16,7 @@ $lang['Affiliates.index.boxtitle_affiliates'] = 'Kumppaniohjelman yleiskatsaus';
 $lang['Affiliates.index.commission_type'] = 'Maksutaso';
 $lang['Affiliates.index.conversion_fraction'] = '%1$s/ keskimäärin%2$s ';
 $lang['Affiliates.index.conversion_rate'] = 'Muuntokurssi';
+$lang['Affiliates.index.copy_referral_link'] = 'Kopioi leikepöydälle';
 $lang['Affiliates.index.field.commission_fixed'] = '%1$s kertamaksu jokaisesta erääntyneestä suosituksesta';
 $lang['Affiliates.index.field.commission_percentage'] = '%1$s jokaisesta erääntyneestä suosituksesta';
 $lang['Affiliates.index.inactive'] = 'Tämä kumppani on merkitty passiiviseksi.';

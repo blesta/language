@@ -9,6 +9,7 @@
  * @link http://www.blesta.com/ Blesta
  */
 
+$lang['AdminCompose.!error.draft_changed'] = 'Isi surat telah berubah sejak pratinjau ini dimuat. Silakan periksa pratinjau yang telah diperbarui sebelum mengirim.';
 $lang['AdminCompose.!error.parse_error'] = 'Kesalahan penguraian templat: %1$s';
 $lang['AdminCompose.!tooltip.log'] = 'Jika dicentang, semua email yang dikirim akan dicatat di Blesta.';
 $lang['AdminCompose.index.boxtitle'] = 'Menulis Surat';
@@ -23,6 +24,9 @@ $lang['AdminCompose.index.heading_client_tags'] = 'Tag Klien';
 $lang['AdminCompose.index.heading_service_tags'] = 'Tag Layanan';
 $lang['AdminCompose.index.link_back'] = 'Kembali';
 $lang['AdminCompose.index.page_title'] = 'Surat Massal > Menulis';
+$lang['AdminCompose.index.text_copied'] = 'Disalin';
+$lang['AdminCompose.index.text_copy_tag'] = 'Salin tag ke papan klip';
+$lang['AdminCompose.index.text_tags'] = 'Tag yang Tersedia';
 $lang['AdminCompose.index.text.note'] = 'Jika tidak ada versi Teks yang ditetapkan, maka akan dihasilkan secara otomatis dari versi HTML.';
 $lang['AdminCompose.preview.boxtitle'] = 'Pratinjau Surat';
 $lang['AdminCompose.preview.email_total'] = 'Total kontak yang akan dikirimi email: %1$s';

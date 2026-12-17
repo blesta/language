@@ -11,6 +11,7 @@
 
 $lang['SupportManagerDepartments.!error.attachment_types.length'] = 'Длина списка типов вложений не должна превышать 255 символов.';
 $lang['SupportManagerDepartments.!error.auto_delete.format'] = 'Для параметра автоматического удаления данных поля после закрытия билета необходимо установить значение 0 или 1.';
+$lang['SupportManagerDepartments.!error.box_name.exists'] = 'Папка почтового ящика «%1$s » не существует.';
 $lang['SupportManagerDepartments.!error.client_add.format'] = 'Разрешить ли клиенту добавлять, должно быть установлено значение 0 или 1.';
 $lang['SupportManagerDepartments.!error.clients_only.format'] = 'Разрешать ли клиентам открывать билеты или отвечать на них, должно быть установлено значение 0 или 1.';
 $lang['SupportManagerDepartments.!error.close_ticket_interval.format'] = 'Пожалуйста, выберите действительный интервал закрытия билетов.';
